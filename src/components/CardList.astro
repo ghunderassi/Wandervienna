@@ -1,0 +1,96 @@
+---
+// Renders a comparison article's cards from its JSON card set (src/content/cards/<id>.json).
+// mode="hero": one line per option (the list right above card #1).
+// mode="cards": the full cards.
+import { dims } from '../lib/html';
+import { affiliateUrl, affiliateRel, partnerOf } from '../lib/affiliate';
+
+interface Props { set: any; slug: string; mode: 'hero' | 'cards' }
+const { set, slug, mode } = Astro.props;
+const cards = set.data.cards as any[];
+const money = (n: number, c: string) => (c === 'EUR' ? `€${n % 1 ? n.toFixed(2) : n}` : `${n} ${c}`);
+const icon: Record<string, string> = {
+  GetYourGuide: '/images/getyourguide-icon-bffd9e8c.png',
+  Viator: '/images/viator-icon-bffd9e8d.png',
+  Tripadvisor: '/images/tripadvisor-icon-bffd9e8b.png',
+};
+const fmt = (n: number) => n.toLocaleString('en-US');
+const link = (url: string, campaign: string) => (partnerOf(url) ? affiliateUrl(url, campaign) : url);
+const relFor = (url: string) => (partnerOf(url) ? affiliateRel : 'nofollow noopener');
+---
+{mode === 'hero' && (
+  <section class="hero-list" aria-labelledby="hero-list-heading">
+    <h2 id="hero-list-heading">{set.data.heading}</h2>
+    <ol>
+      {cards.map((c, i) => (
+        <li>
+          <a href={`#${c.id}`}><strong>{c.title}</strong></a>
+          <span class="hl-kicker">{c.kicker}</span>
+          <span class="hl-price">from {money(c.price.from, c.price.currency)}</span>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
+{mode === 'cards' && (
+  <div class="picks">
+    {cards.map((c, i) => {
+      const n = i + 1;
+      const book = link(c.book.url, `${slug}-card${n}`);
+      return (
+        <article class="pick" id={c.id} data-card={n}>
+          <div class="pick-gallery-wrap">
+            <span class="pick-rank" aria-hidden="true">#{n}</span>
+            <div class="pick-gallery" tabindex="0" aria-label={`Photos: ${c.title}`}>
+              {c.photos.map((p: any, j: number) => {
+                const d = dims(p.src);
+                return <img src={p.src} alt={p.alt} width={d?.width} height={d?.height} loading={i === 0 && j === 0 ? 'eager' : 'lazy'} decoding="async" />;
+              })}
+            </div>
+            <span class="pick-count" aria-hidden="true">{c.photos.length} photos ›</span>
+          </div>
+          <div class="pick-body">
+            <p class="pick-kicker">{c.kicker}</p>
+            <h3 class="pick-title">{c.title}</h3>
+            <p class="pick-operator">{c.operator}</p>
+            <ul class="pick-ratings">
+              {c.ratings.map((r: any) => (
+                <li>
+                  <a href={link(r.url, `${slug}-card${n}-rating`)} target="_blank" rel={relFor(r.url)}>
+                    <img src={icon[r.site]} alt="" width="18" height="18" loading="lazy" />
+                    <span class="score">★ {r.score.toFixed(1)}</span>
+                    <span class="count">({fmt(r.count)}) {r.site}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <ul class="pick-pills">
+              {c.pills.map((p: any) => (
+                <li>
+                  <details>
+                    <summary><span aria-hidden="true">{p.icon}</span> {p.label}</summary>
+                    <p>{p.detail}</p>
+                  </details>
+                </li>
+              ))}
+            </ul>
+            <p class="pick-line pick-yes"><strong>Pick it if:</strong> {c.pick}</p>
+            <p class="pick-line pick-no"><strong>Skip it if:</strong> {c.skip}</p>
+            <div class="pick-why" set:html={c.why} />
+            <details class="pick-faq">
+              <summary>{c.questions.length} questions travellers ask</summary>
+              <dl>
+                {c.questions.map((q: any) => (<><dt>{q.q}</dt><dd set:html={q.a} /></>))}
+              </dl>
+            </details>
+          </div>
+          <div class="pick-cta">
+            <p class="pick-price"><span class="from">from</span> {money(c.price.from, c.price.currency)} <span class="unit">{c.price.unit}</span></p>
+            <a class="btn btn-book" href={book} target="_blank" rel={affiliateRel} data-cta={`card${n}`}>{c.book.label} →</a>
+            {c.review && <a class="pick-review" href={c.review}>Read my full review</a>}
+          </div>
+        </article>
+      );
+    })}
+  </div>
+)}

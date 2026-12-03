@@ -1,10 +1,11 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
+import CardList from '../components/CardList.astro';
 import Base from '../layouts/Base.astro';
 import ComparisonTable from '../components/ComparisonTable.astro';
 import AuthorBox from '../components/AuthorBox.astro';
 import { enhance, splitPlaceholders, toc } from '../lib/html';
-import { article, breadcrumbs } from '../lib/schema';
+import { article, breadcrumbs, itemList, faqPage } from '../lib/schema';
 import { dims } from '../lib/html';
 
 export async function getStaticPaths() {
@@ -22,10 +23,15 @@ const before = tocIndex === -1 ? parts : parts.slice(0, tocIndex);
 const after = tocIndex === -1 ? [] : parts.slice(tocIndex + 1);
 const tocItems = toc(after.map((p) => (p.type === 'html' ? p.value : '')).join(''));
 const hero = dims(d.hero);
+const set = d.cards ? await getEntry('cards', d.cards) : undefined;
+if (d.cards && !set) throw new Error(`Card set "${d.cards}" not found for ${g.id}`);
 const jsonLd = [
   article({ path, headline: d.title, description: d.description, image: d.ogImage || d.hero, author: d.author, published: d.datePublished, modified: d.dateModified }),
   breadcrumbs([{ name: 'Home', path: '/' }, { name: d.title, path }]),
+  ...(set ? [itemList(path, set.data.cards.map((c: any) => ({ name: c.title, id: c.id })))] : []),
+  ...(d.faq.length ? [faqPage(d.faq)] : []),
 ];
+
 ---
 <Base title={d.seoTitle} description={d.description} ogImage={d.ogImage || d.hero} ogType="article" jsonLd={jsonLd}>
   <div class="progress" aria-hidden="true"><span></span></div>
@@ -38,7 +44,10 @@ const jsonLd = [
     </header>
     <div class="prose container-narrow intro">
       {before.map((p) =>
-        p.type === 'html' ? <Fragment set:html={p.value} /> : p.value === 'comparison-table' && d.tours ? <ComparisonTable tours={d.tours} /> : null,
+        p.type === 'html' ? <Fragment set:html={p.value} />
+        : p.value === 'comparison-table' && d.tours ? <ComparisonTable tours={d.tours} />
+        : (p.value === 'hero-list' || p.value === 'cards') && set ? <CardList set={set} slug={g.id} mode={p.value === 'hero-list' ? 'hero' : 'cards'} />
+        : null,
       )}
     </div>
     {after.length > 0 && (
@@ -65,7 +74,13 @@ const jsonLd = [
           </div>
         </aside>
         <div class="prose article-body">
-          {after.map((p) => (p.type === 'html' ? <Fragment set:html={p.value} /> : null))}
+          {after.map((p) =>
+            p.type === 'html' ? <Fragment set:html={p.value} />
+            : (p.value === 'hero-list' || p.value === 'cards') && set ? <CardList set={set} slug={g.id} mode={p.value === 'hero-list' ? 'hero' : 'cards'} />
+            : p.value === 'faq' && d.faq.length ? (
+              <dl class="faq-list">{d.faq.map((f) => (<><dt>{f.q}</dt><dd set:html={f.a} /></>))}</dl>
+            ) : null,
+          )}
         </div>
       </div>
     )}

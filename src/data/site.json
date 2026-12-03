@@ -6,6 +6,29 @@
   "googleAnalyticsId": "G-458628EJZ7",
   "googleAdsId": "AW-16993438123",
   "getYourGuidePartnerId": "AJ9XADG",
+  "affiliates": {
+    "gyg": {
+      "label": "GetYourGuide",
+      "params": {
+        "partner_id": "AJ9XADG",
+        "utm_medium": "online_publisher",
+        "mkt_cmp": "true"
+      },
+      "campaignParam": "cmp"
+    },
+    "viator": {
+      "label": "Viator",
+      "params": {
+        "pid": "P00240484",
+        "mcid": "42383",
+        "medium": "link"
+      },
+      "campaignParam": "campaign"
+    },
+    "rel": "nofollow sponsored noopener",
+    "preferred": "gyg",
+    "note": "When both partners sell the same product, the main button goes to the partner with the higher commission (GetYourGuide by default)."
+  },
   "googleSiteVerification": "jPygzQl3dLYHsZI7XMPOqvcxGUVZtEr6WiuGN_O2xjo",
   "footerText": "WanderVienna.com is your free guide to help choose the best day trips around Vienna. We test, evaluate and review daytrips in the most popular locations around Vienna for your benefit.",
   "footerDaytrips": [

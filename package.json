@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "qc": "node scripts/qc.mjs"
   },
   "dependencies": {
     "astro": "^7.4.13",

@@ -1,0 +1,157 @@
+---
+title: 'Best Hop-On Hop-Off Bus in Vienna: 6 Tickets Compared'
+seoTitle: 'Best Hop-On Hop-Off Bus in Vienna (2026): 6 Tickets Compared'
+description: Big Bus or Vienna Sightseeing? I timed every wait on a full day of hop-on hop-off in Vienna. Prices, routes, frequency and which ticket fits your trip.
+ogImage: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
+datePublished: '2026-12-03'
+dateModified: '2026-12-03'
+hero: /images/best-hop-on-hop-off-bus-vienna/big-bus-vienna-electric-double-decker.webp
+heroAlt: Red Big Bus Vienna electric double-decker at a stop
+author: Lucija Kranjec
+cards: best-hop-on-hop-off-bus-vienna
+related:
+  - title: 5 Best Vienna to Hallstatt Day Trip Tours
+    href: /vienna-to-hallstatt-day-trip
+    image: /images/hero-e2e3cd5f.webp
+  - title: How to get to Hallstatt from Vienna
+    href: /how-to-get-to-hallstatt-from-vienna
+    image: /images/vienna-to-hallstatt-day-trip-horizontal-1-aa9c4c3b.webp
+faq:
+  - q: Which is better in Vienna, Big Bus or Vienna Sightseeing?
+    a: Big Bus is better for a first, short visit, with punctual electric buses and a live tracker in its app. Vienna Sightseeing is better for 2 to 3 days, Schönbrunn plus the Danube, or commentary in more than 9 languages.
+  - q: How much is the hop-on hop-off bus in Vienna?
+    a: A 24-hour adult ticket costs from about €37 with Vienna Sightseeing and from about €38 with Big Bus. Multi-day tickets and combos with a boat or the Giant Ferris Wheel cost more.
+  - q: Is the hop-on hop-off bus in Vienna worth it?
+    a: Yes if it is your first visit and you have one or two days, especially with Schönbrunn on your list, which is outside the centre. If you only want the Ringstrasse, a public transport day ticket and tram 1 or 2 cost far less.
+  - q: Does the hop-on hop-off bus go to Schönbrunn?
+    a: Yes. Big Bus stops there on its Blue (Palace) route and Vienna Sightseeing on its Yellow route, about 35 minutes from the State Opera.
+  - q: What time does the hop-on hop-off bus start in Vienna?
+    a: The first buses leave around 9:15 to 9:45 from the State Opera, and the last loops start between 16:30 and 17:30 depending on operator and route.
+  - q: Are the buses open-top?
+    a: The upper decks have a transparent roof with open sides. On windy days the first rows upstairs are best, as they sit behind glass panels.
+  - q: Can I take my dog on the hop-on hop-off bus?
+    a: On Big Bus, yes, and larger dogs need a muzzle. Vienna Sightseeing only allows assistance dogs.
+  - q: Is the Vienna City Card worth it for the bus?
+    a: The Vienna City Card can add a hop-on hop-off ticket for either operator. It is worth it if you also use the U-Bahn and trams a lot during the same days.
+---
+
+If it's your first time in Vienna, book the **[Big Bus 24-hour ticket from €38 and start at Stop 1 behind the State Opera](#big-bus)** before 10:00. Buses on both routes came every 20 to 30 minutes when I timed them, the live tracker in the app was right to the minute, and on a windy day the first rows upstairs sit behind glass while the rest of the deck is open.
+
+**I spent a full day on the Big Bus, riding 10 different buses** and timing every wait. Below are all 6 hop-on hop-off tickets worth booking in Vienna and who each suits, from a €35 evening loop to a €103 Vienna PASS with 90 sights. Leaving the city for a day? See the best [day trips from Vienna to Hallstatt](/vienna-to-hallstatt-day-trip), or [how to get to Hallstatt on your own](/how-to-get-to-hallstatt-from-vienna).
+
+{{hero-list}}
+
+{{cards}}
+
+{{toc}}
+
+## Side-by-side: what each ticket really gets you
+
+| | Big Bus | Vienna Sightseeing |
+| --- | --- | --- |
+| 24h adult | from €38 | from €37 |
+| 48h / 72h adult | 48h and 72h available | from €45 / €53 |
+| Routes | 2 (Red City, Blue Palace) | 3, 4 in summer (Red, Yellow, Blue, Green) |
+| Bus every | 20-30 min (timed in July) | 20-30 min (Red 30) |
+| Full loop | about 2 h on Red, traffic permitting | 60 min Red, 90 min Yellow, 120 min Blue |
+| First bus | 9:30, Stop 1 Opera | 9:15 to 9:30, State Opera |
+| Audio | 9 languages | 19 languages + kids' channel |
+| Live tracker | App, accurate to the minute | Website |
+| Kids ride free | 4 and under | Under 6 |
+| Dogs | Yes, large dogs muzzled | Assistance dogs only |
+| Evening tour | 18:00, 80-90 min | 1 h night tour |
+| Free cancellation | Up to 24 h before | Up to 24 h before |
+
+**Price per day** is where the multi-day tickets win: the Vienna Sightseeing 72h ticket works out at about €18 a day, against €37 for one day. If you will ride on day two and three, buy the longer ticket up front.
+
+**Time on the bus vs time at the sights:** a full loop of the Big Bus Red route or the Vienna Sightseeing Blue route takes about 2 hours. With a 9:30 start and a last bus around 16:30 to 17:30, you realistically fit one full loop plus 3 or 4 stops of 60 to 90 minutes in one day.
+
+## Which ticket should you book?
+
+- **One day, first visit:** [Big Bus 24h](#big-bus). Start by 10:00, ride the Red route once without getting off, then hop off on the second lap.
+- **Schönbrunn is the priority:** [Vienna Sightseeing](#vienna-sightseeing), Yellow route, about 35 minutes from the Opera.
+- **Three days:** [Vienna Sightseeing 72h + City Cruise](#vienna-sightseeing-72h-cruise), the lowest price per day here.
+- **Bus, Ferris wheel and boat in one day:** [Big Bus combo](#big-bus-riesenrad-cruise), but start early.
+- **Arriving in the evening, October to March:** [Big Bus Evening Tour](#big-bus-evening).
+- **Museums and palaces every day:** [Vienna PASS](#vienna-pass), only if you visit about three paid sights a day.
+- **Travelling with a dog:** Big Bus is the only option that takes pets.
+
+## What it's really like on board the Big Bus
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-seats-ringstrasse.webp" alt="Upper deck seats of the Big Bus driving along the Ringstrasse towards Parliament"><figcaption>Upper deck on the Ringstrasse: transparent roof, open sides.</figcaption></figure>
+
+**Upper deck or lower deck?** Upstairs, every time. The transparent roof is scratched in places from tree branches, but you still see far more than from below. On a hot July day the outer seats get full sun, so bring sunscreen and a hat. On a cool or windy day, take the **first few rows upstairs**: they are surrounded by glass panels, while the back is completely open. The upper deck was always busier, but people get on and off at every stop, so I never had to stand.
+
+**Electric or diesel?** Out of the 10 buses I rode, 8 were fully electric. The difference is bigger than I expected: the electric buses are quieter and their lower deck is air-conditioned, while the diesel ones get warm downstairs in summer. On one electric bus I counted 18 seats plus 2 wheelchair or stroller spaces downstairs and 48 seats upstairs. Seats are plastic and unpadded, but comfortable enough for a loop.
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-seat-audio-unit.webp" alt="Big Bus seat back with its own audio unit and headphone socket"><figcaption>Every seat has its own audio socket.</figcaption></figure>
+
+**The audio guide works, I checked.** I had read reviews saying the headphones did not always work, so I tried at least 7 sockets on every bus. All of them worked. Sometimes there is a crackle when you plug in; turning the jack slightly fixes it. The free headphones sit in a box next to the driver, new and sealed. The commentary starts automatically and is timed by GPS, with soft Viennese music underneath. The English narration is slow and clear. You can use your own wired headphones (3.5 mm plug), but bluetooth ones will not connect, and you can keep the same pair all day.
+
+**Charge your phone with a USB-A cable.** The electric buses have USB-A and USB-C ports on the lower deck, but the diesel buses only have USB-A. I learned this the hard way: my phone was at 2% on a diesel bus and I only had a USB-C cable. I hopped off at Red route stop 7, where Big Bus has a souvenir shop, and the two staff let me charge there while I waited. The next bus came after **26 minutes**, and my phone was at 40%.
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-souvenir-shop-stop-7.webp" alt="Big Bus souvenir and ticket shop next to stop 7 on the Red route"><figcaption>The Big Bus shop at Red route stop 7 sells tickets and souvenirs.</figcaption></figure>
+
+**WiFi is genuinely usable.** You accept the terms once, then it reconnects on every bus. Heavy websites and videos loaded without a problem. There is no toilet on board, so plan your stops around cafés.
+
+**Getting on the first time.** I bought my ticket online and exchanged it for a paper ticket at my first stop: the staff scan the QR code and print it, along with a map. If no staff member is at the stop, the driver prints it. You show this paper ticket every time you get on. Stops are marked with a red or blue circle and a number, and the bigger ones have Big Bus flags and staff in brown shirts.
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-ticket-stand-kunsthistorisches-museum.webp" alt="Big Bus ticket stand with flag outside the Kunsthistorisches Museum"><figcaption>Staffed stand at the Kunsthistorisches Museum.</figcaption></figure>
+
+## The Big Bus app: the best part of the ticket
+
+Big Bus promises a bus every 20 to 30 minutes on each route. **I tested it: I hopped off five times and started a stopwatch each time.** Every bus came between 20 and 30 minutes, never earlier and never later. The app's live arrival times were accurate to the minute, so I spent the waits in cafés instead of at the pole.
+
+- **Download it before you go.** The map works offline, but live tracking needs data.
+- **"Show Stop"** displays a photo of the exact stop, which helps at the less obvious ones.
+- **Nearby stops** shows the closest stop to where you are walking.
+- **First and last bus** are listed per stop: some routes finish earlier than others.
+
+## Routes and the stops worth getting off at
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-front-schonbrunn.webp" alt="View from the front of the upper deck arriving at Schönbrunn Palace"><figcaption>Arriving at Schönbrunn from the front row upstairs.</figcaption></figure>
+
+Both companies start at the State Opera and share the Ringstrasse sights: Hofburg, Parliament, Burgtheater, City Hall and Votivkirche. The difference is what comes after.
+
+- **Big Bus Red (City) route:** the Ring, then the Prater and the Giant Ferris Wheel, Danube Island and the Donau City skyline.
+- **Big Bus Blue (Palace) route:** Belvedere, Hundertwasserhaus and Schönbrunn.
+- **Vienna Sightseeing Yellow:** Schönbrunn and Belvedere on one loop, about 90 minutes.
+- **Vienna Sightseeing Blue:** Prater, KunstHausWien, Danube Tower, UNO City, about 2 hours.
+- **Vienna Sightseeing Green:** Grinzing and Cobenzl in the wine hills, summer only.
+
+**Worth the hop-off:** Schönbrunn (give it at least 2 hours with the gardens), the Hofburg and Heldenplatz, the Kunsthistorisches Museum, the Prater for the Riesenrad, and Belvedere for Klimt. The stops sit right at the entrances, so you do not lose time walking.
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp" alt="Flowerbeds and a fountain in the Schönbrunn Palace gardens"><figcaption>The Schönbrunn gardens are free to walk; the palace needs a ticket.</figcaption></figure>
+
+## Is the walking tour worth adding?
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-walking-tour-hofburg-michaelertor.webp" alt="Guided walking tour group at the Hofburg Michaelertor"><figcaption>The guided walk ends in the old town after the Hofburg.</figcaption></figure>
+
+My 48-hour ticket in July 2025 included the Big Bus guided walking tour, and I joined it: a licensed guide takes you from the Albertina past the Hofburg, Michaelerplatz and the Graben to St. Stephen's Cathedral. **Today the guided walk comes only with the 72-hour Big Bus ticket** (11:30 daily from Stop 1, about 90 minutes in English). If that walk is the reason you want the extras, buy the 72h ticket; otherwise the 48h ticket now gets two self-guided app walks instead.
+
+## Is a hop-on hop-off bus worth it in Vienna?
+
+It is worth it if this is your first visit, you have one or two days, and Schönbrunn or the Prater is on your list: both are a long walk or a tram change from the centre, and the bus drops you at the entrance with commentary on the way.
+
+It is not worth it if you only want the Ringstrasse. Trams 1 and 2 run along most of the Ring, and a public transport day ticket costs a fraction of a bus ticket. The bus also crawls in traffic around midday, so start before 10:00.
+
+**With the Vienna City Card:** the card can add a hop-on hop-off ticket for either Big Bus or Vienna Sightseeing (24h card €19, bus add-on €34). That combination makes sense if you will also use the U-Bahn and trams heavily on the same days.
+
+<figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-rainy-day-tegetthoff-column.webp" alt="Tegetthoff column at Praterstern seen through a rainy bus window"><figcaption>Praterstern on a rainy afternoon, seen from the bus.</figcaption></figure>
+
+## Tips for your first ride
+
+- Bring a **USB-A cable** and **wired headphones**.
+- Pack **sun protection or a windproof layer**, depending on the day.
+- **Keep your headphones** between buses instead of taking a new pair each time.
+- **Sit upstairs**, front rows when it is windy.
+- **Dogs:** allowed on Big Bus (large ones muzzled), not on Vienna Sightseeing.
+- Look at the **seat backs**: some carry discount codes for Vienna attractions.
+
+## How I compared
+
+I rode the Big Bus on 21 July 2025 with a 48-hour ticket, on 10 buses across both routes, and timed five waits at the stops. For the other tickets I compared the exact products you can book from this page: price, routes, frequency, first and last bus, languages, children and pet rules, inclusions and cancellation terms, checked on 3 December 2026. Prices are adult prices on a normal date; they change with season and promotions.
+
+## FAQ
+
+{{faq}}

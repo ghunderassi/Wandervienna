@@ -1,4 +1,12 @@
 {
   "_note": "The ONLY source for 'I tried it' claims. Add an entry only when Balázs confirms he used the exact product. Cards set \"tested\": true only if their id is listed here (the QC script checks this).",
-  "items": []
+  "items": [
+    {
+      "id": "big-bus",
+      "product": "Big Bus Vienna hop-on hop-off, 48h ticket incl. guided walking tour",
+      "tester": "Lucija Kranjec",
+      "date": "2025-07-21",
+      "source": "Lucija's emails to Balázs, 2026-12-03, and her trip article (big.pdf)"
+    }
+  ]
 }

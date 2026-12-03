@@ -64,6 +64,43 @@ If it's your first time in Vienna, book the **[Vienna Sightseeing 24-hour ticket
 
 **Verdict:** each company wins 5 rows, so the weights decide it. Vienna Sightseeing wins the rows that cost or save you money and sights: price, routes, languages and free rides for kids. That makes it the better ticket for most trips, especially 2 or 3 days or anyone who wants Schönbrunn, the Danube Tower and the wine hills on one pass. Big Bus is the better ride: more punctual, a tracker you can trust, and a better-rated product. If you only have one day and hate waiting at stops, take the Big Bus.
 
+## What other travellers praise and complain about
+
+One sunny day in July can't tell you what the buses are like in November. So I read the recent guest reviews of both main tickets: the 4- and 5-star ones, and every 1- to 3-star review from September to early December 2026.
+
+### Big Bus: pros and cons from guests
+
+**Pros**
+
+- Frequent buses and a live tracker that make hopping on and off easy.
+- Clear commentary and friendly staff at the stops.
+- A good overview of the city if you only have one day.
+
+**Cons**
+
+- **The 24h ticket in winter.** The last bus leaves around 16:30. One guest activated the ticket at 10:50, so day two left them barely an hour of riding. From November to March, start early or buy 48h.
+- **Audio.** Several guests had to change seats to find a working headphone jack, and some say engine noise drowned the commentary. Others disliked the music between the commentary.
+- **Demonstration days.** On days with protests in the centre, loops ran long, stops were moved and the app was slow to show it.
+- **What's included.** The Swarovski gift and the app walks come with 48h and 72h only, and Schönbrunn entry is never part of the ticket.
+
+### Vienna Sightseeing: pros and cons from guests
+
+**Pros**
+
+- Choice of routes and easy changes between them. One guest: "you can get practically anywhere".
+- A bus every 20 minutes on Blue and Yellow in summer, clean buses and helpful staff.
+- Commentary that matches where you are, in more languages than anyone else.
+
+**Cons**
+
+- **Long waits out of season.** Several autumn reviews report 55 to 60 minutes at a stop, and one says the live tracker did not match the bus.
+- **Stops are hard to spot.** Three recent reviews say the stops are poorly marked. Check where your stop is before you set off.
+- **The last bus of the day.** One guest's last bus ended its run before the final stops, far from where they wanted to go. Don't count on the last bus to bring you back.
+- **The paper voucher.** Keep the paper voucher staff hand you; the QR code from your booking does not scan again.
+- **Small things.** The glass roof gets hot in summer, and the Red and Blue lines share most of their stops in the centre.
+
+**What this changes:** both companies get the same complaints about traffic and dead headphone jacks, so bring your own wired headphones. The real difference is reliability out of season: the reviews about hour-long waits are about Vienna Sightseeing. If you visit between November and March with only one day, that tips it towards [Big Bus](#big-bus). From spring to autumn, and for 2 or 3 days, [Vienna Sightseeing](#vienna-sightseeing) stays my #1.
+
 ## How I scored them
 
 Every ticket got a score from 1 to 10 on six criteria that decide whether a hop-on hop-off day goes well. The overall score is the weighted average; the highest score in each row is in bold green.
@@ -77,7 +114,7 @@ Every ticket got a score from 1 to 10 on six criteria that decide whether a hop-
 ## Which ticket should you book?
 
 - **Most visitors, 1 to 3 days:** [Vienna Sightseeing](#vienna-sightseeing), our #1. Buy 48h or 72h if you will ride on day two.
-- **One day and you hate waiting:** [Big Bus 24h](#big-bus). Start by 10:00, ride the Red route once without getting off, then hop off on the second lap.
+- **One day, or a winter visit, and you hate waiting:** [Big Bus 24h](#big-bus). Start by 10:00, ride the Red route once without getting off, then hop off on the second lap.
 - **Three days:** [Vienna Sightseeing 72h + City Cruise](#vienna-sightseeing-72h-cruise), the lowest price per day here.
 - **Bus, Ferris wheel and boat in one day:** [Big Bus combo](#big-bus-riesenrad-cruise), but start early.
 - **Arriving in the evening, October to March:** [Big Bus Evening Tour](#big-bus-evening).

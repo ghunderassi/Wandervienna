@@ -122,6 +122,7 @@ Example shape:
 - **Pick / Skip line**: who should book it, who should not - specific, never "great for everyone".
 - How it beats the alternatives and what the price buys.
 - Exactly 5 "questions travellers ask" per card.
+- **Ranked, not just listed** (owner rule, 2026-12-03): every comparison is an explicit ranking. Define weighted criteria in the card set (`criteria`, weights sum to 100), score every card 1-10 per criterion, order cards by the weighted score, and show the ranked hero list with scores, a score matrix (`{{scores}}`) and a head-to-head table with a winner per row and a verdict. Weights are set before scoring and never tuned to push a favourite (e.g. the tested product) to #1. QC checks the order.
 
 ### 6d. The body sells
 

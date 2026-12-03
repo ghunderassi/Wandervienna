@@ -257,3 +257,30 @@ h4 { font-size: 20px; margin: 1.2em 0 .4em; }
 }
 .faq-list dt { font: 700 18px var(--head); margin-top: 18px; }
 .faq-list dd { margin: 4px 0 0; }
+
+/* Ranking */
+.prose .rank-list { list-style: none; padding: 0; margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.rank-list li { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 14px; margin: 0; border-top: 1px solid var(--line); }
+.rank-list li:first-child { border-top: 0; }
+.rank-list li.rank-1 { background: #fff6f3; }
+.rl-rank { font: 700 18px var(--head); color: var(--accent); }
+.rl-main a { color: var(--text); text-decoration: none; }
+.rl-main a:hover { color: var(--accent); }
+.rl-kicker { display: block; font-size: 14px; color: var(--muted); line-height: 1.35; }
+.rl-score { font: 700 16px var(--head); color: #fff; background: var(--green-dark); border-radius: 8px; padding: 4px 8px; }
+.pick-score { margin-left: 8px; padding: 2px 8px; border-radius: 100px; background: var(--green-dark); color: #fff; letter-spacing: 0; }
+.pick-scores { margin: 10px 0 0; font-size: 15px; }
+.pick-scores summary { cursor: pointer; font-weight: 600; color: var(--green-dark); }
+.prose .pick-scores ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.pick-scores li { display: grid; grid-template-columns: 150px 1fr 28px; gap: 8px; align-items: center; margin: 2px 0; }
+.pick-scores .bar { height: 8px; background: var(--grey); border-radius: 4px; overflow: hidden; }
+.pick-scores .bar i { display: block; height: 100%; background: var(--green); }
+.pick-scores b { text-align: right; }
+.score-matrix td, .score-matrix th { text-align: center; }
+.score-matrix td:first-child, .score-matrix th:first-child { text-align: left; }
+.score-matrix th a { color: var(--text); text-decoration: none; }
+.sm-sub { font-weight: 400; text-transform: none; color: var(--muted); font-size: 12px; }
+.score-matrix td.sm-best { font-weight: 700; color: var(--green-dark); }
+.sm-total td { border-top: 2px solid var(--line); }
+.sm-explain { font-size: 16px; }
+.article-grid > * { min-width: 0; }

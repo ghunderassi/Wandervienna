@@ -46,7 +46,7 @@ const jsonLd = [
       {before.map((p) =>
         p.type === 'html' ? <Fragment set:html={p.value} />
         : p.value === 'comparison-table' && d.tours ? <ComparisonTable tours={d.tours} />
-        : (p.value === 'hero-list' || p.value === 'cards') && set ? <CardList set={set} slug={g.id} mode={p.value === 'hero-list' ? 'hero' : 'cards'} />
+        : (p.value === 'hero-list' || p.value === 'cards' || p.value === 'scores') && set ? <CardList set={set} slug={g.id} mode={p.value === 'hero-list' ? 'hero' : p.value === 'scores' ? 'scores' : 'cards'} />
         : null,
       )}
     </div>
@@ -76,7 +76,7 @@ const jsonLd = [
         <div class="prose article-body">
           {after.map((p) =>
             p.type === 'html' ? <Fragment set:html={p.value} />
-            : (p.value === 'hero-list' || p.value === 'cards') && set ? <CardList set={set} slug={g.id} mode={p.value === 'hero-list' ? 'hero' : 'cards'} />
+            : (p.value === 'hero-list' || p.value === 'cards' || p.value === 'scores') && set ? <CardList set={set} slug={g.id} mode={p.value === 'hero-list' ? 'hero' : p.value === 'scores' ? 'scores' : 'cards'} />
             : p.value === 'faq' && d.faq.length ? (
               <dl class="faq-list">{d.faq.map((f) => (<><dt>{f.q}</dt><dd set:html={f.a} /></>))}</dl>
             ) : null,

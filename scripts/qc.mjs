@@ -82,6 +82,14 @@ function check(slug) {
       if (!c.ratings.length) warn.push(`${n}: no ratings`);
       if (!/getyourguide|viator/.test(c.book.url)) fail(`${n}: main button is not a partner link`);
     });
+    // Ranking: cards must be ordered by their weighted score, highest first.
+    if (set.criteria?.length) {
+      const tw = set.criteria.reduce((t, k) => t + k.weight, 0);
+      const sc = set.cards.map((c) => set.criteria.reduce((t, k) => t + (c.scores?.[k.key] ?? 0) * k.weight, 0) / tw);
+      set.cards.forEach((c, i) => { if (set.criteria.some((k) => c.scores?.[k.key] == null)) fail(`card ${i + 1} (${c.id}): missing a criterion score`); });
+      if (sc.some((v, i) => i && v > sc[i - 1])) fail(`cards not in score order: ${sc.map((v) => v.toFixed(2)).join(', ')}`);
+      if (tw !== 100) fail(`criteria weights sum to ${tw}, not 100`);
+    }
   } else warn.push(`no card set at ${setFile}`);
 
   // JSON-LD parses and has Article + ItemList + FAQPage.

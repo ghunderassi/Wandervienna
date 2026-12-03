@@ -44,6 +44,8 @@ const cards = defineCollection({
   schema: z.object({
     heading: z.string(),
     checked: z.coerce.date(),
+    /** Ranking criteria with weights (sum 100). Each card scores 1-10 per criterion; overall = weighted average. */
+    criteria: z.array(z.object({ key: z.string(), label: z.string(), weight: z.number(), explain: z.string() })).default([]),
     cards: z
       .array(
         z.object({
@@ -52,6 +54,7 @@ const cards = defineCollection({
           kicker: z.string(),
           operator: z.string(),
           summary: z.string(),
+          scores: z.record(z.string(), z.number()).default({}),
           tested: z.boolean().default(false),
           photos: z.array(z.object({ src: z.string(), alt: z.string(), own: z.boolean().default(false) })).min(1),
           price: z.object({ from: z.number(), currency: z.string().default('EUR'), unit: z.string() }),

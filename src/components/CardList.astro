@@ -5,9 +5,14 @@
 import { dims } from '../lib/html';
 import { affiliateUrl, affiliateRel, partnerOf } from '../lib/affiliate';
 
-interface Props { set: any; slug: string; mode: 'hero' | 'cards' }
+interface Props { set: any; slug: string; mode: 'hero' | 'cards' | 'scores' }
 const { set, slug, mode } = Astro.props;
 const cards = set.data.cards as any[];
+const criteria = set.data.criteria as { key: string; label: string; weight: number; explain: string }[];
+// Overall score = weighted average of the per-criterion scores (1 decimal).
+const overall = (c: any) =>
+  criteria.length ? Math.round((criteria.reduce((t, k) => t + (c.scores[k.key] ?? 0) * k.weight, 0) / criteria.reduce((t, k) => t + k.weight, 0)) * 10) / 10 : null;
+const best = (key: string) => Math.max(...cards.map((c) => c.scores[key] ?? 0));
 const money = (n: number, c: string) => (c === 'EUR' ? `€${n % 1 ? n.toFixed(2) : n}` : `${n} ${c}`);
 const icon: Record<string, string> = {
   GetYourGuide: '/images/getyourguide-icon-bffd9e8c.png',
@@ -21,12 +26,15 @@ const relFor = (url: string) => (partnerOf(url) ? affiliateRel : 'nofollow noope
 {mode === 'hero' && (
   <section class="hero-list" aria-labelledby="hero-list-heading">
     <h2 id="hero-list-heading">{set.data.heading}</h2>
-    <ol>
+    <ol class="rank-list">
       {cards.map((c, i) => (
-        <li>
-          <a href={`#${c.id}`}><strong>{c.title}</strong></a>
-          <span class="hl-kicker">{c.kicker}</span>
-          <span class="hl-price">from {money(c.price.from, c.price.currency)}</span>
+        <li class={i === 0 ? 'rank-1' : ''}>
+          <span class="rl-rank">#{i + 1}</span>
+          <span class="rl-main">
+            <a href={`#${c.id}`}><strong>{c.title}</strong></a>
+            <span class="rl-kicker">{c.kicker} · from {money(c.price.from, c.price.currency)}</span>
+          </span>
+          {overall(c) !== null && <span class="rl-score" aria-label={`Score ${overall(c)} out of 10`}>{overall(c)!.toFixed(1)}</span>}
         </li>
       ))}
     </ol>
@@ -50,7 +58,7 @@ const relFor = (url: string) => (partnerOf(url) ? affiliateRel : 'nofollow noope
             <span class="pick-count" aria-hidden="true">{c.photos.length} photos ›</span>
           </div>
           <div class="pick-body">
-            <p class="pick-kicker">{c.kicker}</p>
+            <p class="pick-kicker">#{n} · {c.kicker}{overall(c) !== null && <span class="pick-score">{overall(c)!.toFixed(1)}/10</span>}</p>
             <h3 class="pick-title">{c.title}</h3>
             <p class="pick-operator">{c.operator}</p>
             <ul class="pick-ratings">
@@ -77,6 +85,16 @@ const relFor = (url: string) => (partnerOf(url) ? affiliateRel : 'nofollow noope
             <p class="pick-line pick-yes"><strong>Pick it if:</strong> {c.pick}</p>
             <p class="pick-line pick-no"><strong>Skip it if:</strong> {c.skip}</p>
             <div class="pick-why" set:html={c.why} />
+            {criteria.length > 0 && (
+              <details class="pick-scores">
+                <summary>How it scored: {overall(c)!.toFixed(1)}/10</summary>
+                <ul>
+                  {criteria.map((k) => (
+                    <li><span>{k.label}</span><span class="bar" aria-hidden="true"><i style={`width:${(c.scores[k.key] ?? 0) * 10}%`} /></span><b>{c.scores[k.key] ?? '-'}</b></li>
+                  ))}
+                </ul>
+              </details>
+            )}
             <details class="pick-faq">
               <summary>{c.questions.length} questions travellers ask</summary>
               <dl>
@@ -92,5 +110,25 @@ const relFor = (url: string) => (partnerOf(url) ? affiliateRel : 'nofollow noope
         </article>
       );
     })}
+  </div>
+)}
+{mode === 'scores' && criteria.length > 0 && (
+  <div class="score-matrix">
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Criterion (weight)</th>{cards.map((c, i) => <th><a href={`#${c.id}`}>#{i + 1} {c.operator}</a><br /><span class="sm-sub">{c.kicker}</span></th>)}</tr>
+        </thead>
+        <tbody>
+          {criteria.map((k) => (
+            <tr><td><strong>{k.label}</strong> ({k.weight}%)</td>{cards.map((c) => <td class={(c.scores[k.key] ?? 0) === best(k.key) ? 'sm-best' : ''}>{c.scores[k.key] ?? '-'}</td>)}</tr>
+          ))}
+          <tr class="sm-total"><td><strong>Overall</strong></td>{cards.map((c) => <td><strong>{overall(c)!.toFixed(1)}</strong></td>)}</tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="sm-explain">
+      {criteria.map((k) => <li><strong>{k.label} ({k.weight}%):</strong> {k.explain}</li>)}
+    </ul>
   </div>
 )}

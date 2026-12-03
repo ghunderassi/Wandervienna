@@ -1,7 +1,7 @@
 ---
-title: 'Best Hop-On Hop-Off Bus in Vienna: 6 Tickets Compared'
-seoTitle: 'Best Hop-On Hop-Off Bus in Vienna (2026): 6 Tickets Compared'
-description: Big Bus or Vienna Sightseeing? I timed every wait on a full day of hop-on hop-off in Vienna. Prices, routes, frequency and which ticket fits your trip.
+title: 'Best Hop-On Hop-Off Bus in Vienna: 6 Tickets Ranked'
+seoTitle: 'Best Hop-On Hop-Off Bus in Vienna (2026): 6 Tickets Ranked'
+description: Big Bus or Vienna Sightseeing? 6 Vienna hop-on hop-off tickets ranked on price, frequency, routes and ratings, plus a full day of timed rides.
 ogImage: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
 datePublished: '2026-12-03'
 dateModified: '2026-12-03'
@@ -18,7 +18,7 @@ related:
     image: /images/vienna-to-hallstatt-day-trip-horizontal-1-aa9c4c3b.webp
 faq:
   - q: Which is better in Vienna, Big Bus or Vienna Sightseeing?
-    a: Big Bus is better for a first, short visit, with punctual electric buses and a live tracker in its app. Vienna Sightseeing is better for 2 to 3 days, Schönbrunn plus the Danube, or commentary in more than 9 languages.
+    a: Vienna Sightseeing wins overall (8.7 vs 8.5 out of 10) thanks to a lower price per day, up to 4 routes and 19 languages. Big Bus wins on punctuality, its live-tracking app and comfort, and is the better pick for a single day.
   - q: How much is the hop-on hop-off bus in Vienna?
     a: A 24-hour adult ticket costs from about €37 with Vienna Sightseeing and from about €38 with Big Bus. Multi-day tickets and combos with a boat or the Giant Ferris Wheel cost more.
   - q: Is the hop-on hop-off bus in Vienna worth it?
@@ -35,9 +35,9 @@ faq:
     a: The Vienna City Card can add a hop-on hop-off ticket for either operator. It is worth it if you also use the U-Bahn and trams a lot during the same days.
 ---
 
-If it's your first time in Vienna, book the **[Big Bus 24-hour ticket from €38 and start at Stop 1 behind the State Opera](#big-bus)** before 10:00. Buses on both routes came every 20 to 30 minutes when I timed them, the live tracker in the app was right to the minute, and on a windy day the first rows upstairs sit behind glass while the rest of the deck is open.
+If it's your first time in Vienna, book the **[Vienna Sightseeing 24-hour ticket from €37, starting at the State Opera](#vienna-sightseeing)**. It wins our ranking because it covers the most for the least: up to 4 routes, Schönbrunn about 35 minutes from the Opera on the Yellow route, and commentary in 19 languages. Staying three days? The 72-hour ticket brings it down to about €18 a day.
 
-**I spent a full day on the Big Bus, riding 10 different buses** and timing every wait. Below are all 6 hop-on hop-off tickets worth booking in Vienna and who each suits, from a €35 evening loop to a €103 Vienna PASS with 90 sights. Leaving the city for a day? See the best [day trips from Vienna to Hallstatt](/vienna-to-hallstatt-day-trip), or [how to get to Hallstatt on your own](/how-to-get-to-hallstatt-from-vienna).
+**I rode the runner-up, Big Bus, for a full day on 10 different buses and timed every wait.** It beat Vienna Sightseeing on punctuality, its app and comfort, and lost only on price and route count. Below are all 6 tickets ranked by score, from a €35 evening loop to a €103 Vienna PASS with 90 sights. Leaving the city for a day? See the best [day trips from Vienna to Hallstatt](/vienna-to-hallstatt-day-trip), or [how to get to Hallstatt on your own](/how-to-get-to-hallstatt-from-vienna).
 
 {{hero-list}}
 
@@ -45,22 +45,30 @@ If it's your first time in Vienna, book the **[Big Bus 24-hour ticket from €38
 
 {{toc}}
 
-## Side-by-side: what each ticket really gets you
+## Big Bus vs Vienna Sightseeing: who wins on what
 
-| | Big Bus | Vienna Sightseeing |
-| --- | --- | --- |
-| 24h adult | from €38 | from €37 |
-| 48h / 72h adult | 48h and 72h available | from €45 / €53 |
-| Routes | 2 (Red City, Blue Palace) | 3, 4 in summer (Red, Yellow, Blue, Green) |
-| Bus every | 20-30 min (timed in July) | 20-30 min (Red 30) |
-| Full loop | about 2 h on Red, traffic permitting | 60 min Red, 90 min Yellow, 120 min Blue |
-| First bus | 9:30, Stop 1 Opera | 9:15 to 9:30, State Opera |
-| Audio | 9 languages | 19 languages + kids' channel |
-| Live tracker | App, accurate to the minute | Website |
-| Kids ride free | 4 and under | Under 6 |
-| Dogs | Yes, large dogs muzzled | Assistance dogs only |
-| Evening tour | 18:00, 80-90 min | 1 h night tour |
-| Free cancellation | Up to 24 h before | Up to 24 h before |
+| | Big Bus | Vienna Sightseeing | Winner |
+| --- | --- | --- | --- |
+| 24h adult | from €38 | from €37 | Vienna Sightseeing |
+| 72h adult | available | from €53 (about €18 a day) | Vienna Sightseeing |
+| Routes | 2 (Red City, Blue Palace) | 3, 4 in summer (Red, Yellow, Blue, Green) | Vienna Sightseeing |
+| Bus every | 20-30 min (5 waits timed in July) | 20-30 min (Red route 30) | Big Bus |
+| Full loop | about 2 h on Red, traffic permitting | 60 min Red, 90 min Yellow, 120 min Blue | Tie |
+| Audio | 9 languages | 19 languages + kids' channel | Vienna Sightseeing |
+| Live tracker | App, accurate to the minute | Website | Big Bus |
+| On board | Mostly electric, AC lower deck, USB-A/C, WiFi | Electric fleet, WiFi | Big Bus |
+| Kids ride free | 4 and under | Under 6 | Vienna Sightseeing |
+| Dogs | Yes, large dogs muzzled | Assistance dogs only | Big Bus |
+| Traveller rating | 4.4 (4,266 reviews) | 4.3 (5,206 reviews) | Big Bus |
+| Evening tour | 18:00, 80-90 min | 1 h night tour | Tie |
+
+**Verdict:** each company wins 5 rows, so the weights decide it. Vienna Sightseeing wins the rows that cost or save you money and sights: price, routes, languages and free rides for kids. That makes it the better ticket for most trips, especially 2 or 3 days or anyone who wants Schönbrunn, the Danube Tower and the wine hills on one pass. Big Bus is the better ride: more punctual, a tracker you can trust, and a better-rated product. If you only have one day and hate waiting at stops, take the Big Bus.
+
+## How I scored them
+
+Every ticket got a score from 1 to 10 on six criteria that decide whether a hop-on hop-off day goes well. The overall score is the weighted average; the highest score in each row is in bold green.
+
+{{scores}}
 
 **Price per day** is where the multi-day tickets win: the Vienna Sightseeing 72h ticket works out at about €18 a day, against €37 for one day. If you will ride on day two and three, buy the longer ticket up front.
 
@@ -68,8 +76,8 @@ If it's your first time in Vienna, book the **[Big Bus 24-hour ticket from €38
 
 ## Which ticket should you book?
 
-- **One day, first visit:** [Big Bus 24h](#big-bus). Start by 10:00, ride the Red route once without getting off, then hop off on the second lap.
-- **Schönbrunn is the priority:** [Vienna Sightseeing](#vienna-sightseeing), Yellow route, about 35 minutes from the Opera.
+- **Most visitors, 1 to 3 days:** [Vienna Sightseeing](#vienna-sightseeing), our #1. Buy 48h or 72h if you will ride on day two.
+- **One day and you hate waiting:** [Big Bus 24h](#big-bus). Start by 10:00, ride the Red route once without getting off, then hop off on the second lap.
 - **Three days:** [Vienna Sightseeing 72h + City Cruise](#vienna-sightseeing-72h-cruise), the lowest price per day here.
 - **Bus, Ferris wheel and boat in one day:** [Big Bus combo](#big-bus-riesenrad-cruise), but start early.
 - **Arriving in the evening, October to March:** [Big Bus Evening Tour](#big-bus-evening).

@@ -5,8 +5,8 @@ description: Big Bus or Vienna Sightseeing? 6 Vienna hop-on hop-off tickets rank
 ogImage: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
 datePublished: '2026-12-03'
 dateModified: '2026-12-03'
-hero: /images/best-hop-on-hop-off-bus-vienna/big-bus-vienna-electric-double-decker.webp
-heroAlt: Red Big Bus Vienna electric double-decker at a stop
+hero: /images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-stop-staatsoper.webp
+heroAlt: Vienna Sightseeing hop-on hop-off bus at the State Opera stop
 author: Lucija Kranjec
 cards: best-hop-on-hop-off-bus-vienna
 related:

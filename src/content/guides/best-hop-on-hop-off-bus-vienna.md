@@ -81,7 +81,7 @@ One sunny day in July can't tell you what the buses are like in November. So I r
 - **The 24h ticket in winter.** The last bus leaves around 16:30. One guest activated the ticket at 10:50, so day two left them barely an hour of riding. From November to March, start early or buy 48h.
 - **Audio.** Several guests had to change seats to find a working headphone jack, and some say engine noise drowned the commentary. Others disliked the music between the commentary.
 - **Demonstration days.** On days with protests in the centre, loops ran long, stops were moved and the app was slow to show it.
-- **What's included.** The Swarovski gift and the app walks come with 48h and 72h only, and Schönbrunn entry is never part of the ticket.
+- **What's included.** The free Viennese sausage plate (a hot dog at the ZUM KAISER stand near Stop 1), the Swarovski gift and the app walks come with 48h and 72h only, and Schönbrunn entry is never part of the ticket.
 
 ### Vienna Sightseeing: pros and cons from guests
 
@@ -99,7 +99,7 @@ One sunny day in July can't tell you what the buses are like in November. So I r
 - **The paper voucher.** Keep the paper voucher staff hand you; the QR code from your booking does not scan again.
 - **Small things.** The glass roof gets hot in summer, and the Red and Blue lines share most of their stops in the centre.
 
-**What this changes:** both companies get the same complaints about traffic and dead headphone jacks, so bring your own wired headphones. The real difference is reliability out of season: the reviews about hour-long waits are about Vienna Sightseeing. If you visit between November and March with only one day, that tips it towards [Big Bus](#big-bus). From spring to autumn, and for 2 or 3 days, [Vienna Sightseeing](#vienna-sightseeing) stays my #1.
+**What this changes:** not the ranking. Both companies get the same complaints about traffic, demonstration days and dead headphone jacks, so bring your own wired headphones. Both also stop early in winter: the Big Bus Red route runs until about 16:30, and Vienna Sightseeing's lines run until about 17:00 to 17:30. Long waits show up in reviews of both, a little more often for Vienna Sightseeing in autumn, but too rarely to change the scores. From November to March, whichever you pick, board by 10:00, and buy 48h rather than 24h if you can only start after lunch. [Vienna Sightseeing](#vienna-sightseeing) stays my #1 all year.
 
 ## How I scored them
 
@@ -114,7 +114,7 @@ Every ticket got a score from 1 to 10 on six criteria that decide whether a hop-
 ## Which ticket should you book?
 
 - **Most visitors, 1 to 3 days:** [Vienna Sightseeing](#vienna-sightseeing), our #1. Buy 48h or 72h if you will ride on day two.
-- **One day, or a winter visit, and you hate waiting:** [Big Bus 24h](#big-bus). Start by 10:00, ride the Red route once without getting off, then hop off on the second lap.
+- **One day and you hate waiting:** [Big Bus 24h](#big-bus). Start by 10:00, ride the Red route once without getting off, then hop off on the second lap.
 - **Three days:** [Vienna Sightseeing 72h + City Cruise](#vienna-sightseeing-72h-cruise), the lowest price per day here.
 - **Bus, Ferris wheel and boat in one day:** [Big Bus combo](#big-bus-riesenrad-cruise), but start early.
 - **Arriving in the evening, October to March:** [Big Bus Evening Tour](#big-bus-evening).

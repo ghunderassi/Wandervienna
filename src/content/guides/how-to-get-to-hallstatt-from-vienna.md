@@ -15,6 +15,9 @@ related:
   - title: Top 5 Hallstatt daytrips from Vienna
     href: /vienna-to-hallstatt-day-trip#packages
     image: /images/untitled-design-2-7817433a.webp
+  - title: Best Hop-On Hop-Off Bus in Vienna
+    href: /best-hop-on-hop-off-bus-vienna
+    image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
 ---
 
 Planning your trip to the **magical** village of **Hallstatt**? Whether you’re short on time, on a budget, or looking for maximum flexibility,
@@ -89,7 +92,7 @@ Since we didn’t opt for the hotel pickup, we arrived at **7:45 AM at Albertina
 -   ⏰ The **tour bus** departs at **8:00 AM sharp**
 -   💺**seating is first come, first served**
 
-so **arriving on time** is worth it.
+so **arriving on time** is worth it. Albertinaplatz is also a short walk from Stop 1 of the [Vienna hop-on hop-off buses](/best-hop-on-hop-off-bus-vienna) at the State Opera, if you want to see the city on your other day.
 
 #### The Bus 🚍
 

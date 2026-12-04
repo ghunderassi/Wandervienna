@@ -1,0 +1,718 @@
+{
+  "heading": "The ranking: 6 hop-on hop-off tickets, scored",
+  "checked": "2026-12-03",
+  "cards": [
+    {
+      "id": "vienna-sightseeing",
+      "title": "Vienna Sightseeing Hop-On Hop-Off (24h, 48h or 72h)",
+      "kicker": "Best overall",
+      "operator": "Vienna Sightseeing Tours",
+      "summary": "Up to 4 routes, 19 languages plus a kids' channel",
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-yellow-line-bus-opera.webp",
+          "alt": "Yellow Line Vienna Sightseeing double-decker at the State Opera",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-side-staatsoper.webp",
+          "alt": "Yellow and green Vienna Sightseeing hop-on hop-off bus beside the Vienna State Opera",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-e-mobility-bus.webp",
+          "alt": "White Vienna Sightseeing e-mobility double-decker on the Ring",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-stop-staatsoper.webp",
+          "alt": "Vienna Sightseeing bus at the main State Opera stop with passengers waiting",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-stop-6-votivkirche.webp",
+          "alt": "Hop-on hop-off stop at Votivkirche with a Vienna Sightseeing ticket cart",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 37,
+        "currency": "EUR",
+        "unit": "adult, 24h"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/hop-on-hop-off-tour-through-vienna-t7663/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.3,
+          "count": 5206,
+          "url": "https://www.getyourguide.com/vienna-l7/hop-on-hop-off-tour-through-vienna-t7663/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🗺️",
+          "label": "4 routes in summer",
+          "detail": "Red (Ring, about 60 min), Yellow (Schönbrunn and Belvedere, about 90 min), Blue (Prater, Danube Tower, UNO City, about 120 min) and Green (Grinzing and Cobenzl wine area, summer only, about 60 min)."
+        },
+        {
+          "icon": "⏱️",
+          "label": "Every 20-30 min",
+          "detail": "Blue every 20 min, Yellow every 20-25 min, Red every 30 min, Green every 60 min. Service roughly 9:15 to 17:30, depending on the route."
+        },
+        {
+          "icon": "🎧",
+          "label": "19 languages + kids",
+          "detail": "Audio commentary in 19 languages including Hungarian, Czech, Polish, Japanese, Chinese and Korean, plus a children's channel in German and English."
+        },
+        {
+          "icon": "🏰",
+          "label": "Schönbrunn in 35 min",
+          "detail": "The Yellow route reaches Schönbrunn about 35 minutes after leaving the State Opera, with Belvedere on the same loop."
+        },
+        {
+          "icon": "🎟️",
+          "label": "24h, 48h or 72h",
+          "detail": "Valid for 24, 48 or 72 hours from the first scan. Free cancellation up to 24 hours before. The voucher is exchanged for a paper ticket by staff in yellow: keep it for every boarding."
+        },
+        {
+          "icon": "📶",
+          "label": "WiFi + live tracking",
+          "detail": "WiFi on all buses and GPS live tracking via the website. Ticket includes a self-guided walking tour app. In Advent the ticket gets you €1 off punch at the Christmas markets at Riesenradplatz and the Belvedere."
+        },
+        {
+          "icon": "🐕",
+          "label": "No pets",
+          "detail": "Only assistance dogs are allowed on board. Children under 6 ride free; the child ticket covers ages 6 to 16."
+        },
+        {
+          "icon": "📍",
+          "label": "Start: State Opera",
+          "detail": "Main stop at the Wiener Staatsoper, Opernring 2. You can board at any stop."
+        }
+      ],
+      "pick": "You have 2 or 3 days, want Schönbrunn and the Danube Tower on the same ticket, or need commentary in a language Big Bus does not offer, such as Hungarian or Japanese. Kids get their own audio channel.",
+      "skip": "You travel with a dog (only assistance dogs ride), you only have one afternoon (the Blue route alone takes about 2 hours), or you visit between November and March on a tight schedule: several recent guests waited close to an hour for a bus.",
+      "why": "<p><strong>Why it ranks #1:</strong> it scores highest on price per day, sights covered and languages, the three things that decide most trips. Up to four routes and about twice as many stops as Big Bus put more of the outer sights right at a stop, and the Yellow route is the quickest way from the Opera to Schönbrunn on any hop-on hop-off ticket.</p><p>Where it loses to Big Bus: the Red route runs every 30 minutes instead of 20 to 30, and the live tracking runs through a website instead of an app. The 72h ticket is the best value per day of any bus-only option on this page.</p><p><strong>What other guests say:</strong> the praise is about choice, with easy changes between lines (&ldquo;you can get practically anywhere&rdquo;), buses every 20 minutes on Blue and Yellow in summer, clean buses and friendly staff. The complaints cluster in autumn: waits of 55 to 60 minutes, a live tracker that did not match the bus, stops that are hard to spot, and a last bus that ends its run before the final stops. Some also found the glass roof hot in July.</p>",
+      "questions": [
+        {
+          "q": "Which route goes to Schönbrunn?",
+          "a": "The Yellow route. It leaves the State Opera and reaches Schönbrunn in about 35 minutes, then continues to the Main Station and Belvedere."
+        },
+        {
+          "q": "Is the Green route included?",
+          "a": "Yes, on 24h, 48h and 72h tickets, but it only runs in summer, about once an hour from 10:45 to 16:00."
+        },
+        {
+          "q": "Is there commentary in Hungarian?",
+          "a": "Yes. It is one of 19 languages, alongside Czech, Polish, Romanian, Serbian, Turkish, Greek, Japanese, Chinese and Korean."
+        },
+        {
+          "q": "Can children ride free?",
+          "a": "Children under 6 ride free. Ages 6 to 16 need a child ticket, and there is a family ticket for 2 adults and 2 children."
+        },
+        {
+          "q": "What happens to my online ticket?",
+          "a": "Staff in yellow scan it before you board and give you a paper voucher. Keep that voucher: the original QR code does not work again on the second bus or day."
+        }
+      ],
+      "scores": {
+        "price": 9,
+        "frequency": 8,
+        "sights": 10,
+        "audio": 10,
+        "comfort": 8,
+        "ratings": 8
+      }
+    },
+    {
+      "id": "big-bus",
+      "title": "Big Bus Vienna Hop-On Hop-Off (24h, 48h or 72h)",
+      "kicker": "Best for a one-day first visit",
+      "operator": "Big Bus Vienna",
+      "summary": "Red and Blue routes, electric double-deckers, live bus tracker",
+      "tested": true,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-vienna-electric-double-decker.webp",
+          "alt": "Red Big Bus Vienna double-decker waiting at a stop on the Ring",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp",
+          "alt": "Upper deck under the glass roof passing the Prater Giant Ferris Wheel",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-schonbrunn-palace.webp",
+          "alt": "Schönbrunn Palace seen through the upper-deck window of the Big Bus",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-kunsthistorisches-museum.webp",
+          "alt": "Kunsthistorisches Museum from the upper deck of the Big Bus",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-view-parliament.webp",
+          "alt": "Austrian Parliament on the Ringstrasse seen from the upper deck",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-danube-skyline.webp",
+          "alt": "Danube and Donau City skyline from the upper deck on the Blue Route",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-burgtheater-fiaker.webp",
+          "alt": "Burgtheater with a horse-drawn fiaker passing, seen from the bus",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-stop-15-sign.webp",
+          "alt": "Big Bus stop 15 sign listing audio commentary, walking tours, WiFi and live tracking",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-lower-deck-wheelchair-stroller-space.webp",
+          "alt": "Lower-deck space for a wheelchair or stroller with its own audio port",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-usb-charging-port.webp",
+          "alt": "USB charging port on the lower deck of a Big Bus with a phone plugged in",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 38,
+        "currency": "EUR",
+        "unit": "adult, 24h"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-hop-on-hop-off-sightseeing-tour-by-open-top-bus-t42556/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 4266,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-hop-on-hop-off-sightseeing-tour-by-open-top-bus-t42556/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⏱️",
+          "label": "Bus every 20-30 min",
+          "detail": "I timed five waits in July: every one was between 20 and 30 minutes. Outside summer the operator quotes 30 to 45 minutes. First bus 9:30 from Stop 1 (Opera)."
+        },
+        {
+          "icon": "🗺️",
+          "label": "2 routes",
+          "detail": "Red (City) route: Ring, Opera, Hofburg, Parliament, Prater, Danube Island. Blue (Palace) route: Belvedere, Hundertwasserhaus, Schönbrunn. Red stop 4 and Blue stop 3 share one pole."
+        },
+        {
+          "icon": "🎧",
+          "label": "Audio in 9 languages",
+          "detail": "Free sealed headphones next to the driver. Wired 3.5 mm jack only, so bluetooth earbuds will not work. Commentary is GPS-timed with Viennese music underneath."
+        },
+        {
+          "icon": "🎟️",
+          "label": "24h, 48h or 72h",
+          "detail": "48h and 72h add a sausage plate at ZUM KAISER near Stop 1, a Swarovski store intro with a crystal gift and two self-guided app walks. The guided walking tour (90 min, 11:30 daily from Stop 1) now comes with the 72h ticket only."
+        },
+        {
+          "icon": "📶",
+          "label": "WiFi + USB charging",
+          "detail": "WiFi on every bus, accept the terms once and it reconnects on the next bus. Electric buses have USB-A and USB-C on the lower deck; the older diesel buses have USB-A only."
+        },
+        {
+          "icon": "♿",
+          "label": "Wheelchair & stroller",
+          "detail": "Lower deck has 2 spaces for a wheelchair or stroller. Children 4 and under ride free. No toilet on board."
+        },
+        {
+          "icon": "🐕",
+          "label": "Dogs allowed",
+          "detail": "Dogs may ride; larger dogs need a muzzle. Big Bus staff confirmed this at a stop."
+        },
+        {
+          "icon": "📍",
+          "label": "Stop 1: Opera",
+          "detail": "Walfischgasse 2, behind the State Opera. You can start at any stop: show the QR code to staff or the driver and they print your paper ticket. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You have one or two days, want the bus to run like clockwork, and like checking a live tracker instead of guessing at the stop. Also the only pick here if you travel with a dog.",
+      "skip": "You need commentary in Hungarian, Czech, Polish or Japanese (only 9 languages), or you want the vineyards at Grinzing: Big Bus does not go there. In winter, skip the 24h ticket if you start after lunch: the last bus leaves around 16:30, so most of your 24 hours fall at night.",
+      "why": "<p><strong>I rode 10 Big Bus buses on 21 July 2025 and timed every wait.</strong> The app's live arrival times were right to the minute, which matters more than it sounds: you can finish your coffee instead of standing at the pole. Eight of the ten buses were fully electric, with an air-conditioned lower deck, a real advantage on a hot day.</p><p><strong>Why it ranks #2:</strong> it wins on frequency, comfort and traveller ratings, but loses on price per day, routes and languages. Against Vienna Sightseeing, you get fewer routes and fewer languages, but a proper app whose live tracker was accurate to the minute; Vienna Sightseeing's tracking runs through its website. The 24h ticket covers the city if you start by 10:00; pay for 48h only if you want the extras on day two.</p><p><strong>The free extras add up:</strong> sealed headphones, WiFi, USB charging, a paper map, discount codes on the seat backs, and with 48h or 72h a free Viennese hot dog near Stop 1 and a Swarovski crystal gift. Vienna Sightseeing's extras are its 19 languages, a kids' channel and a Christmas-market discount.</p><p><strong>What other guests say:</strong> the most common praise is for frequent buses, the tracker and clear commentary. The most common complaints are about the audio (some headphone jacks dead, engine noise, music between the commentary), long loops on demonstration days when stops are moved, and the extras: the Swarovski gift and app walks come with 48h and 72h only, and Schönbrunn entry is never included.</p>",
+      "questions": [
+        {
+          "q": "Do I need to print my ticket?",
+          "a": "No. Show the QR code at any staffed stop or to the driver and you get a paper ticket. Keep it: you show it every time you get on."
+        },
+        {
+          "q": "Where should I sit?",
+          "a": "Upstairs for the view. On a windy or cool day take the first rows on the upper deck: they sit behind glass panels, the back is open. On a hot day the outer seats get full sun, so bring a hat."
+        },
+        {
+          "q": "Can I use my own headphones?",
+          "a": "Yes, any wired headphones with a 3.5 mm plug. Wireless ones cannot connect. If the sound crackles, turn the jack slightly."
+        },
+        {
+          "q": "How long is a full loop?",
+          "a": "About 2 hours on the Red route if you stay on, depending on traffic. Ride it once without getting off, then hop off on the second lap."
+        },
+        {
+          "q": "Is the walking tour included?",
+          "a": "Only with the 72h ticket now: a 90-minute English walk through Imperial Vienna, 11:30 daily from Stop 1. The 48h ticket gets the self-guided app walks instead."
+        }
+      ],
+      "scores": {
+        "price": 7,
+        "frequency": 10,
+        "sights": 7,
+        "audio": 7,
+        "comfort": 10,
+        "ratings": 9
+      }
+    },
+    {
+      "id": "vienna-sightseeing-72h-cruise",
+      "title": "Vienna Sightseeing 72h Hop-On Hop-Off + City Cruise",
+      "kicker": "Best value for 3 days",
+      "operator": "Vienna Sightseeing Tours",
+      "summary": "72h bus on up to 4 routes plus a 75-minute Danube Canal cruise",
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-ringstrasse-opera.webp",
+          "alt": "Vienna Sightseeing hop-on hop-off bus on the Ring next to the State Opera",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-danube-river-cruise-ships.webp",
+          "alt": "River cruise ships moored on the Danube in Vienna",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 56,
+        "currency": "EUR",
+        "unit": "adult, 72h + cruise"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-72-hour-hop-on-hop-off-bus-ticket-boat-cruise-t1589642/"
+      },
+      "ratings": [],
+      "pills": [
+        {
+          "icon": "🚌",
+          "label": "72h bus, 4 routes",
+          "detail": "Unlimited rides for 72 hours on the Red, Yellow and Blue routes, plus the Green wine route in summer."
+        },
+        {
+          "icon": "⛴️",
+          "label": "75-min City Cruise",
+          "detail": "One DDSG City Cruise of about 75 minutes on the Danube Canal. You must book a time slot in advance; boarding is only possible with a confirmed slot."
+        },
+        {
+          "icon": "📅",
+          "label": "60 days to redeem",
+          "detail": "You can redeem the pass any time within 60 days of the date you book, so it works even if your dates are not fixed yet."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Free cancellation",
+          "detail": "Cancel up to 24 hours before for a full refund. Reserve now and pay later is available."
+        },
+        {
+          "icon": "🎧",
+          "label": "19 languages",
+          "detail": "Same audio system as the standard Vienna Sightseeing ticket: 19 languages and a children's channel in German and English."
+        },
+        {
+          "icon": "📍",
+          "label": "Start: State Opera",
+          "detail": "Wiener Staatsoper, Opernring 2. Have your ticket scanned by staff in yellow before your first ride; if no one is at your stop, show it at the next staffed stop."
+        }
+      ],
+      "pick": "You are in Vienna for three days and want one ticket that covers the bus every day plus a boat trip, without paying for a full city pass.",
+      "skip": "You only have one day: the 24h bus ticket alone is cheaper, and you will not have time for the cruise anyway.",
+      "why": "<p>This is the Vienna Sightseeing 72h ticket with a Danube Canal cruise added. If you were going to take a boat anyway, it costs less than buying the two separately and keeps everything on one voucher.</p><p>It is a new listing, so there are no traveller ratings yet; the bus part is the same service as the card above.</p>",
+      "questions": [
+        {
+          "q": "Which boat is it?",
+          "a": "A DDSG City Cruise of about 75 minutes on the Danube Canal, one trip per ticket."
+        },
+        {
+          "q": "Do I need to book the cruise separately?",
+          "a": "You need to reserve a time slot for the cruise in advance. Boarding is not possible without a confirmed slot."
+        },
+        {
+          "q": "When does the 72 hours start?",
+          "a": "When your ticket is first scanned at a stop, not when you book."
+        },
+        {
+          "q": "How long do I have to use it?",
+          "a": "You can redeem it within 60 days of booking."
+        },
+        {
+          "q": "Is food or drink included?",
+          "a": "No, the ticket covers the bus and the cruise only."
+        }
+      ],
+      "scores": {
+        "price": 10,
+        "frequency": 8,
+        "sights": 10,
+        "audio": 10,
+        "comfort": 8,
+        "ratings": 5
+      }
+    },
+    {
+      "id": "vienna-pass",
+      "title": "Vienna PASS with Hop-On Hop-Off (1 to 6 days)",
+      "kicker": "Best if you also do 3+ sights a day",
+      "operator": "Vienna PASS",
+      "summary": "Entry to up to 90 sights plus unlimited Vienna Sightseeing buses",
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gardens-hop-off.webp",
+          "alt": "Schönbrunn Palace and its flower gardens",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 103,
+        "currency": "EUR",
+        "unit": "adult, 1 day"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 3258,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚌",
+          "label": "Bus included",
+          "detail": "Unlimited rides on the Vienna Sightseeing hop-on hop-off buses: up to 4 routes and about 50 stops."
+        },
+        {
+          "icon": "🏛️",
+          "label": "Up to 90 sights",
+          "detail": "Free entry to up to 90 attractions, with skip-the-line entry at several of them."
+        },
+        {
+          "icon": "🏰",
+          "label": "Schönbrunn time slot",
+          "detail": "Book an online time slot for Schönbrunn Palace to get guaranteed entry at your chosen time; details are on the voucher."
+        },
+        {
+          "icon": "📅",
+          "label": "1, 2, 3 or 6 days",
+          "detail": "Digital pass for 1, 2, 3 or 6 consecutive days."
+        },
+        {
+          "icon": "📘",
+          "label": "Guidebook + 15% off",
+          "detail": "Includes a guidebook and 15% off Vienna Sightseeing day trips."
+        },
+        {
+          "icon": "🚇",
+          "label": "No public transport",
+          "detail": "Public transport is not included, and there is no physical card: it is a digital pass."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Free cancellation",
+          "detail": "Cancel up to 24 hours before for a full refund. Reserve now and pay later is available."
+        }
+      ],
+      "pick": "You plan to visit Schönbrunn, the Hofburg or Sisi Museum, the Belvedere and more on the same days, and want the bus to move between them.",
+      "skip": "You want one or two sights a day and the bus: the bus ticket plus individual entries costs less.",
+      "why": "<p>The pass is the only option here where the sights are paid for as well. It saves money only if you visit about three paid attractions per day, so add up your list first.</p><p>The bus part is the Vienna Sightseeing network, so you get the Yellow route to Schönbrunn and the 19-language audio.</p>",
+      "questions": [
+        {
+          "q": "Which buses can I use?",
+          "a": "The Vienna Sightseeing hop-on hop-off buses, on up to 4 routes."
+        },
+        {
+          "q": "Is public transport included?",
+          "a": "No. For U-Bahn, trams and buses you need a separate ticket or the Vienna City Card."
+        },
+        {
+          "q": "Does it include Schönbrunn?",
+          "a": "Yes, with an online time slot you book in advance."
+        },
+        {
+          "q": "Is it a physical card?",
+          "a": "No, it is a digital pass on your phone."
+        },
+        {
+          "q": "When does it pay off?",
+          "a": "When you visit roughly three paid sights per day of the pass."
+        }
+      ],
+      "scores": {
+        "price": 5,
+        "frequency": 8,
+        "sights": 10,
+        "audio": 10,
+        "comfort": 8,
+        "ratings": 9
+      }
+    },
+    {
+      "id": "big-bus-riesenrad-cruise",
+      "title": "Big Bus 24h + Giant Ferris Wheel + River Cruise",
+      "kicker": "Best combo for one busy day",
+      "operator": "Big Bus Vienna",
+      "summary": "24h bus, skip-the-line Riesenrad and a Danube cruise on one ticket",
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-staircase-upper-deck.webp",
+          "alt": "Staircase to the upper deck of a Big Bus double-decker",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 79,
+        "currency": "EUR",
+        "unit": "adult, 24h combo"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-big-bus-hop-on-hop-off-ferris-wheel-river-cruise-t475684/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 131,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-big-bus-hop-on-hop-off-ferris-wheel-river-cruise-t475684/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚌",
+          "label": "24h Big Bus",
+          "detail": "Hop-on hop-off on both Big Bus routes for 24 hours from first activation. City Route first bus 9:30, last 16:30; Palace Route 9:45 to 16:45."
+        },
+        {
+          "icon": "🎡",
+          "label": "Riesenrad, skip the line",
+          "detail": "One ride on the Wiener Riesenrad Giant Ferris Wheel in the Prater with a separate entrance, so you skip the ticket queue."
+        },
+        {
+          "icon": "⛴️",
+          "label": "Danube river cruise",
+          "detail": "One Danube river cruise ticket. Travellers report a choice of boat tours."
+        },
+        {
+          "icon": "📱",
+          "label": "Self-guided walk",
+          "detail": "A self-guided digital walking tour is included, plus WiFi on board."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Free cancellation",
+          "detail": "Cancel up to 24 hours before for a full refund. Reserve now and pay later is available."
+        },
+        {
+          "icon": "🏰",
+          "label": "Entries not included",
+          "detail": "Schönbrunn Palace and other sights are not included; the bus only takes you there."
+        },
+        {
+          "icon": "📍",
+          "label": "Stop 1: Opera",
+          "detail": "Walfischgasse 2, behind the State Opera."
+        }
+      ],
+      "pick": "You have one full day and want the bus, the Ferris wheel and a boat without three separate bookings and queues. Start early: the Riesenrad and the cruise take 2 to 3 hours on their own.",
+      "skip": "You arrive after lunch: with a 16:30 last bus you will not fit in all three parts.",
+      "why": "<p>The Riesenrad stop is right on the Big Bus Red route at the Prater, so the combo fits naturally into one loop. The skip-the-line entrance is worth most on summer weekends.</p><p>Do the maths before you book: if you only want the bus and the wheel, the Big Bus Discover + Riesenrad ticket costs less. This one pays off when you also want the boat.</p>",
+      "questions": [
+        {
+          "q": "How long is the ticket valid?",
+          "a": "The bus part runs for 24 hours from first activation. Plan the wheel and the cruise inside that day."
+        },
+        {
+          "q": "Do I skip the line at the Riesenrad?",
+          "a": "Yes, the ticket uses a separate entrance at the Giant Ferris Wheel."
+        },
+        {
+          "q": "Which stop is closest to the Riesenrad?",
+          "a": "The Prater stop on the Red (City) route."
+        },
+        {
+          "q": "Is Schönbrunn entry included?",
+          "a": "No. The Blue route stops at Schönbrunn, but palace tickets are separate."
+        },
+        {
+          "q": "What time is the last bus?",
+          "a": "About 16:30 on the City Route and 16:45 on the Palace Route, so start your day by 10:00."
+        }
+      ],
+      "scores": {
+        "price": 6,
+        "frequency": 9,
+        "sights": 8,
+        "audio": 7,
+        "comfort": 10,
+        "ratings": 8
+      }
+    },
+    {
+      "id": "big-bus-evening",
+      "title": "Big Bus Evening Sightseeing Tour (90 min)",
+      "kicker": "Best for Vienna lit up",
+      "operator": "Big Bus Vienna",
+      "summary": "One evening loop at 18:00 on an electric double-decker",
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-electric-city-route-rain.webp",
+          "alt": "Electric Big Bus on the City Route at a stop in the rain",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 35,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-big-bus-night-tour-by-open-top-bus-with-live-guide-t417139/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 572,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-big-bus-night-tour-by-open-top-bus-with-live-guide-t417139/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🌆",
+          "label": "Departs 18:00",
+          "detail": "One departure each evening at 18:00 from Big Bus Stop 1 (Opera, Walfischgasse 2, opposite Zara Home). Depending on the season you ride in daylight, at dusk or after dark."
+        },
+        {
+          "icon": "⏱️",
+          "label": "80-90 minutes",
+          "detail": "A single loop of about 80 to 90 minutes. It is not hop-on hop-off: you stay on board."
+        },
+        {
+          "icon": "🗺️",
+          "label": "Ring to Donau City",
+          "detail": "Ringstrasse (Hofburg, Parliament, City Hall), the Prater and the Giant Ferris Wheel, then over the Danube to the Donau City skyline."
+        },
+        {
+          "icon": "🎧",
+          "label": "Audio, 9 languages",
+          "detail": "Headset commentary in English, German, French, Italian, Spanish, Portuguese, Arabic, Russian and Chinese."
+        },
+        {
+          "icon": "👨‍👩‍👧",
+          "label": "Under 5 free",
+          "detail": "Child tickets for ages 5 to 15; under 5 ride free. Children must be with an adult."
+        },
+        {
+          "icon": "🪑",
+          "label": "Upper deck first come",
+          "detail": "Upper-deck seats are first come, first served, so arrive 10 to 15 minutes early for the front rows."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Free cancellation",
+          "detail": "Cancel up to 24 hours before for a full refund."
+        }
+      ],
+      "pick": "You arrive late in the day or spend daytime in museums, and want the Ring buildings lit up without walking. Good from October to March, when it is dark by 18:00.",
+      "skip": "You visit in June or July: at 18:00 it is still broad daylight, so the day ticket shows you the same streets for a similar price.",
+      "why": "<p>Because it is a single loop, you see more per minute than on a day ticket: no waiting at stops, no planning, and you finish at the Opera in time for dinner. The electric bus is quiet enough to hear the commentary on the upper deck.</p><p>Value for money gets the lowest score of the Big Bus products from travellers, mostly because it is one fixed loop. Book it in the darker months.</p>",
+      "questions": [
+        {
+          "q": "Can I get off during the tour?",
+          "a": "No, the evening tour is a single loop, not hop-on hop-off."
+        },
+        {
+          "q": "Is it dark during the tour?",
+          "a": "It depends on the season. With an 18:00 start it is dark from about October to March and light in summer."
+        },
+        {
+          "q": "Is there a live guide?",
+          "a": "The current listing describes headset audio commentary in 9 languages."
+        },
+        {
+          "q": "Where does it leave from?",
+          "a": "Big Bus Stop 1 at Walfischgasse 2 behind the State Opera, opposite Zara Home."
+        },
+        {
+          "q": "Is my day ticket valid on it?",
+          "a": "No, it is a separate ticket."
+        }
+      ],
+      "scores": {
+        "price": 7,
+        "frequency": 3,
+        "sights": 6,
+        "audio": 7,
+        "comfort": 9,
+        "ratings": 7
+      }
+    }
+  ],
+  "criteria": [
+    {
+      "key": "price",
+      "label": "Price per day",
+      "weight": 20,
+      "explain": "Adult price divided by the days you can ride, adjusted for what is bundled (boat, Ferris wheel, entries)."
+    },
+    {
+      "key": "frequency",
+      "label": "Bus frequency",
+      "weight": 20,
+      "explain": "Minutes between buses on the main route. Big Bus scored on my five timed waits; the others on the operator's published intervals."
+    },
+    {
+      "key": "sights",
+      "label": "Sights covered",
+      "weight": 15,
+      "explain": "Routes and stops, and whether Schönbrunn, Belvedere, the Prater and the Danube are on the ticket."
+    },
+    {
+      "key": "audio",
+      "label": "Audio & languages",
+      "weight": 10,
+      "explain": "Number of commentary languages, and a children's channel."
+    },
+    {
+      "key": "comfort",
+      "label": "Comfort & tech",
+      "weight": 15,
+      "explain": "Electric buses, live tracking, WiFi, charging and accessibility."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product; new listings without reviews score 5."
+    }
+  ]
+}

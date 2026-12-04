@@ -33,3 +33,21 @@ export function article(o: { path: string; headline: string; description: string
     dateModified: o.modified.toISOString().slice(0, 10),
   };
 }
+
+export function itemList(path: string, items: { name: string; id: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: `${abs(path)}#${it.id}` })),
+  };
+}
+
+const plain = (html: string) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+
+export function faqPage(faq: { q: string; a: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })),
+  };
+}

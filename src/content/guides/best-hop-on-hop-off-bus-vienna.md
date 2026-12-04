@@ -131,13 +131,30 @@ Every ticket got a score from 1 to 10 on six criteria that decide whether a hop-
 
 <figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-seat-audio-unit.webp" alt="Big Bus seat back with its own audio unit and headphone socket"><figcaption>Every seat has its own audio socket.</figcaption></figure>
 
-**The audio guide works, I checked.** I had read reviews saying the headphones did not always work, so I tried at least 7 sockets on every bus. All of them worked. Sometimes there is a crackle when you plug in; turning the jack slightly fixes it. The free headphones sit in a box next to the driver, new and sealed. The commentary starts automatically and is timed by GPS, with soft Viennese music underneath. The English narration is slow and clear. You can use your own wired headphones (3.5 mm plug), but bluetooth ones will not connect, and you can keep the same pair all day.
+**The audio guide works, I checked.** I had read reviews saying the headphones did not always work, so I tried at least 7 sockets on every bus. All of them worked. Sometimes there is a crackle when you plug in; turning the jack slightly fixes it. The free headphones sit in a box next to the driver, new and sealed. The commentary starts automatically and is timed by GPS, with soft Viennese music underneath. The English narration is slow and clear, and each socket has its own volume control. You can use your own wired headphones (3.5 mm plug), but bluetooth ones will not connect, and you can keep the same pair all day.
 
-**Charge your phone with a USB-A cable.** The electric buses have USB-A and USB-C ports on the lower deck, but the diesel buses only have USB-A. I learned this the hard way: my phone was at 2% on a diesel bus and I only had a USB-C cable. I hopped off at Red route stop 7, where Big Bus has a souvenir shop, and the two staff let me charge there while I waited. The next bus came after **26 minutes**, and my phone was at 40%.
+**Charge your phone with a USB-A cable.** The electric buses have USB-A and USB-C ports on the lower deck, but the diesel buses only have USB-A. I learned this the hard way: my phone was at 2% on a diesel bus and I only had a USB-C cable. The driver pulled an adapter out of his own bag and plugged my phone in next to his seat. It didn't charge in the end, but I didn't expect a driver to even try. I hopped off at Red route stop 7, where Big Bus has a souvenir shop, and the two staff let me charge there while I waited. The next bus came after **26 minutes**, and my phone was at 40%.
 
 <figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-souvenir-shop-stop-7.webp" alt="Big Bus souvenir and ticket shop next to stop 7 on the Red route"><figcaption>The Big Bus shop at Red route stop 7 sells tickets and souvenirs.</figcaption></figure>
 
-**WiFi is genuinely usable.** You accept the terms once, then it reconnects on every bus. Heavy websites and videos loaded without a problem. There is no toilet on board, so plan your stops around cafés.
+**WiFi is genuinely usable.** You accept the terms once, then it reconnects on every bus. Heavy websites and videos loaded without a problem. There is no toilet on board, so plan your stops around cafés. A few lower-deck seats are kept for older passengers, there are handrails on the stairs and fire extinguishers on both decks, and a recorded reminder asks you not to change decks while the bus is moving.
+
+### Every free extra I found on the Big Bus
+
+The small things are what make one ticket feel better than the other, so here is everything you get without paying extra:
+
+- **Headphones,** new and sealed, in a box next to the driver. Take a pair on any bus.
+- **WiFi** on every bus, strong enough for videos.
+- **USB charging** on the lower deck (USB-A and USB-C on the electric buses).
+- **A paper map** with your ticket, plus free city leaflets, maps and stop guides behind the driver.
+- **Discount codes** on many seat backs for other Vienna attractions. Look before you sit down.
+- **The app** with live tracking, stop photos and opening hours and prices for the sights.
+- **Kids 4 and under** ride free, and **dogs** ride too (larger dogs muzzled).
+- **Staff who help.** The driver who tried to charge my phone and the shop at stop 7 that did.
+
+With the **48h or 72h ticket** you also get a **free Viennese sausage plate** (a proper hot dog) at the ZUM KAISER stand a minute from Stop 1, a **Swarovski crystal gift** at the Swarovski store (closed on Sundays) and **two self-guided walking tours** in the app. The **72h ticket** adds the **90-minute guided walking tour** with a licensed guide.
+
+For comparison, Vienna Sightseeing includes WiFi, commentary in 19 languages with a **kids' channel**, a self-guided walking tour app, free rides for **under-6s**, and in Advent a **€1 discount on punch** at the Christmas markets at Riesenradplatz and the Belvedere.
 
 **Getting on the first time.** I bought my ticket online and exchanged it for a paper ticket at my first stop: the staff scan the QR code and print it, along with a map. If no staff member is at the stop, the driver prints it. You show this paper ticket every time you get on. Stops are marked with a red or blue circle and a number, and the bigger ones have Big Bus flags and staff in brown shirts.
 
@@ -151,6 +168,7 @@ Big Bus promises a bus every 20 to 30 minutes on each route. **I tested it: I ho
 - **"Show Stop"** displays a photo of the exact stop, which helps at the less obvious ones.
 - **Nearby stops** shows the closest stop to where you are walking.
 - **First and last bus** are listed per stop: some routes finish earlier than others.
+- **Tap an attraction** for its description, ticket prices and opening hours, and tap the heart to save it to your plan for the day.
 
 ## Routes and the stops worth getting off at
 

@@ -10,6 +10,9 @@ heroAlt: Vienna Sightseeing hop-on hop-off bus at the State Opera stop
 author: Lucija Kranjec
 cards: best-hop-on-hop-off-bus-vienna
 related:
+  - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
+    href: /vienna-christmas-markets
+    image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
   - title: 5 Best Vienna to Hallstatt Day Trip Tours
     href: /vienna-to-hallstatt-day-trip
     image: /images/hero-e2e3cd5f.webp
@@ -163,7 +166,7 @@ The small things are what make one ticket feel better than the other, so here is
 
 With the **48h or 72h ticket** you also get a **free Viennese sausage plate** (a proper hot dog) at the ZUM KAISER stand a minute from Stop 1, a **Swarovski crystal gift** at the Swarovski store (closed on Sundays) and **two self-guided walking tours** in the app. The **72h ticket** adds the **90-minute guided walking tour** with a licensed guide.
 
-For comparison, Vienna Sightseeing includes WiFi, commentary in 19 languages with a **kids' channel**, a self-guided walking tour app, free rides for **under-6s**, and in Advent a **€1 discount on punch** at the Christmas markets at Riesenradplatz and the Belvedere.
+For comparison, Vienna Sightseeing includes WiFi, commentary in 19 languages with a **kids' channel**, a self-guided walking tour app, free rides for **under-6s**, and in Advent a **€1 discount on punch** at the [Christmas markets](/vienna-christmas-markets) at Riesenradplatz and the Belvedere.
 
 **Getting on the first time.** I bought my ticket online and exchanged it for a paper ticket at my first stop: the staff scan the QR code and print it, along with a map. If no staff member is at the stop, the driver prints it. You show this paper ticket every time you get on. Stops are marked with a red or blue circle and a number, and the bigger ones have Big Bus flags and staff in brown shirts.
 

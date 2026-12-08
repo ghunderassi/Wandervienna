@@ -10,6 +10,9 @@ heroAlt: Vienna Woods tour with the Seegrotte underground lake and wine tasting
 author: Balázs Sipos
 cards: best-vienna-woods-tours
 related:
+  - title: Belvedere Tickets & Klimt Tours
+    href: /best-belvedere-tickets-and-tours
+    image: /images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp

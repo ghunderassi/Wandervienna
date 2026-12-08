@@ -10,6 +10,9 @@ heroAlt: Crowds and the giant Christmas tree at the Rathausplatz Christmas marke
 author: Balázs Sipos
 cards: vienna-christmas-markets
 related:
+  - title: Belvedere Tickets & Klimt Tours
+    href: /best-belvedere-tickets-and-tours
+    image: /images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
@@ -94,6 +97,7 @@ The Wiener Christkindlmarkt on Rathausplatz is the one most people picture: a gi
 - **With kids:** Rathausplatz, with a two-tier carousel, an ice rink and play stations in the Rathauspark. Schönbrunn has an ice rink and carousel too.
 - **Cheap punch and fewer tourists:** Türkenschanzpark (€4 punch, €2 deposit) or Am Hof (from €4).
 - **Late night:** the university campus Christmas village is open until 23:00 on Thursday to Saturday.
+- **Market plus Klimt:** the Belvedere market sits in front of the Upper Belvedere, which stays open until 19:00 from 19 December. Book a [Belvedere ticket or tour](/best-belvedere-tickets-and-tours) for the late afternoon and see The Kiss before the stalls light up.
 
 ## Tour or on your own?
 

@@ -10,6 +10,9 @@ heroAlt: Dürnstein rooftops and the blue abbey tower on the Danube in the Wacha
 author: Balázs Sipos
 cards: best-wachau-day-trips-from-vienna
 related:
+  - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
+    href: /vienna-christmas-markets
+    image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
   - title: 5 Best Vienna to Hallstatt Day Trip Tours
     href: /vienna-to-hallstatt-day-trip
     image: /images/hero-e2e3cd5f.webp
@@ -109,7 +112,7 @@ Almost every tour on this list stops in Dürnstein, usually for 45 minutes to 2 
 - **The castle ruin.** A steep footpath climbs from the edge of the old town to the ruin where, according to legend, England's Richard the Lionheart was imprisoned. The view over the rooftops, the blue abbey tower and the Danube is the best in the valley. Only go up if you have at least an hour and good shoes: the last part is over rock.
 - **The blue abbey tower.** Dürnstein Abbey's blue and white baroque tower is the symbol of the Wachau. Walk through the baroque gateway into the courtyard, then down to the terrace by the river.
 - **The main lane and the Altes Rathaus.** Cobbled lanes, stone stairways and an arcaded old town hall courtyard, with the town gate at each end.
-- **Apricots and wine.** The Wachau is famous for its apricots (Marillen). Wieser Wachau, a distillery shop in the village, offers free samples and free water refills, and in winter sells hot apricot punch to go for €4.
+- **Apricots and wine.** The Wachau is famous for its apricots (Marillen). Wieser Wachau, a distillery shop in the village, offers free samples and free water refills, and in winter sells hot apricot punch to go for €4, the same as the cheapest punch at the [Vienna Christmas markets](/vienna-christmas-markets).
 
 <figure><img src="/images/best-wachau-day-trips-from-vienna/durnstein-wieser-wachau-free-samples.webp" alt="Wieser Wachau distillery shop in Dürnstein offering free samples, free water and apricot punch to go"><figcaption>Free samples, free water and apricot punch to go in Dürnstein.</figcaption></figure>
 

@@ -1,0 +1,859 @@
+{
+  "heading": "The ranking: 8 Vienna Christmas market tours, scored",
+  "photoWaiver": "seasonal article shipped fast during Advent with existing site photos; owner asked for Christmas market photos on 2026-12-08",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Price per person set against what's included: food, drinks, tickets, transport. Group prices are divided by a full group."
+    },
+    {
+      "key": "markets",
+      "label": "Markets covered",
+      "weight": 25,
+      "explain": "How many Christmas markets you actually visit, how different they are, and how much time you get at them."
+    },
+    {
+      "key": "extras",
+      "label": "Food, drinks & extras",
+      "weight": 15,
+      "explain": "Everything you get for free on top: punch, mulled wine, food, mugs, blankets, entry tickets, pickup."
+    },
+    {
+      "key": "time",
+      "label": "Time & ease",
+      "weight": 15,
+      "explain": "How much of your day it takes and how easy it is to join: start point, walking, weather."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product. Fewer than 50 reviews caps the score at 7, fewer than 10 at 6."
+    }
+  ],
+  "cards": [
+    {
+      "id": "food-drinks",
+      "title": "Christmas Market Food and Drinks Tour",
+      "kicker": "Best overall",
+      "operator": "Venture Vienna",
+      "summary": "4 markets, Austrian winter dishes and Glühwein or punch in 4 hours",
+      "scores": {
+        "value": 7,
+        "markets": 9,
+        "extras": 10,
+        "time": 6,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-walking-tour-hofburg-michaelertor.webp",
+          "alt": "Michaelertor gate of the Hofburg in Vienna's old town",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 135,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-market-food-and-drinks-tour-t811627/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 5.0,
+          "count": 19,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-market-food-and-drinks-tour-t811627/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎄",
+          "label": "4 markets",
+          "detail": "Starts at the Am Hof market, then the 7th district and the Christmas village on the old university campus, and back to the centre."
+        },
+        {
+          "icon": "🥨",
+          "label": "Food tastings included",
+          "detail": "Sweet and savoury Austrian winter food at the markets, such as Käsespätzle, Baumkuchen and Kaiserschmarrn. Guests say the portions replace dinner."
+        },
+        {
+          "icon": "🍷",
+          "label": "Warm drinks included",
+          "detail": "Glühwein and punch, with non-alcoholic versions on request."
+        },
+        {
+          "icon": "⏱️",
+          "label": "4 hours",
+          "detail": "An afternoon-into-evening tour, so you see the markets in daylight and after the lights come on."
+        },
+        {
+          "icon": "📍",
+          "label": "Am Hof",
+          "detail": "Meets near the Am Hof Christmas market in the 1st district. Check the exact point for your option when booking."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English guide",
+          "detail": "Live guide in English. A private option is available."
+        },
+        {
+          "icon": "🚋",
+          "label": "Public transport tip",
+          "detail": "You ride Vienna's trams and metro between markets, and the guide shows you how the tickets work. Your own transport ticket is needed."
+        },
+        {
+          "icon": "⚠️",
+          "label": "Not for allergies",
+          "detail": "The tour is not suitable for people with food allergies."
+        }
+      ],
+      "pick": "You want to eat and drink your way through the markets with a local and skip a separate dinner, and you'd like to see the smaller markets most visitors miss.",
+      "skip": "You're on a tight budget or have food allergies: the punch and treats walk costs half as much, and the food is the point of this one.",
+      "why": "<p><strong>Why it ranks #1:</strong> it is the only tour here where the food and drinks are the tour. Four markets, several tastings and warm drinks are in the price, and guests say they didn't need dinner afterwards. It also takes you to the 7th district and the university campus, where locals go, not just the big squares. All 19 reviews are 5 stars.</p><p>Where it loses: €135 is the second-highest per-person price here, and 4 hours is a big part of a short stay.</p>",
+      "questions": [
+        {
+          "q": "Is the food included?",
+          "a": "Yes. Tastings of sweet and savoury Austrian winter dishes at the markets are in the price."
+        },
+        {
+          "q": "Are the drinks alcoholic?",
+          "a": "Glühwein and punch are included, and non-alcoholic versions are available."
+        },
+        {
+          "q": "Which markets do you visit?",
+          "a": "Am Hof, a market in the 7th district, the Christmas village on the old university campus, and one more back in the centre."
+        },
+        {
+          "q": "Do I need a transport ticket?",
+          "a": "Yes, you ride public transport between markets, so bring a valid ticket or Vienna travel pass."
+        },
+        {
+          "q": "Can I book it privately?",
+          "a": "Yes, there is a private option for your own group."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "schonbrunn-concert",
+      "title": "Schönbrunn Christmas Market and Classical Concert",
+      "kicker": "Best value evening",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "Mug, hot drink and a dish at Schönbrunn's market, then Mozart and Strauss",
+      "scores": {
+        "value": 9,
+        "markets": 6,
+        "extras": 9,
+        "time": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Gate and front courtyard of Schönbrunn Palace, where the Christmas market stands",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 84,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-schonbrunn-christmas-market-and-classical-concert-t389486/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 124,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-schonbrunn-christmas-market-and-classical-concert-t389486/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎟️",
+          "label": "Market voucher",
+          "detail": "A voucher for the food stalls of the Schönbrunn Christmas market: 1 mug, 1 hot drink and 1 dish."
+        },
+        {
+          "icon": "☕",
+          "label": "Keep the mug",
+          "detail": "The voucher includes the mug itself, so it comes home with you as a souvenir."
+        },
+        {
+          "icon": "🎻",
+          "label": "Orangery concert",
+          "detail": "A concert in the Schönbrunn Orangery with the Schönbrunn Palace Orchestra and opera singers: Mozart and Johann Strauss."
+        },
+        {
+          "icon": "🧥",
+          "label": "Cloakroom + programme",
+          "detail": "Cloakroom and programme are included. Category A and VIP tickets add a glass of sparkling wine; VIP adds priority entry."
+        },
+        {
+          "icon": "🕕",
+          "label": "Market first",
+          "detail": "The concert starts at a fixed evening time. The market closes when the concert ends, so visit it before."
+        },
+        {
+          "icon": "📍",
+          "label": "Schönbrunn Orangery",
+          "detail": "Orangerie Schönbrunn, Schönbrunner Schloßstraße 47, 1130 Vienna. U4 Schönbrunn is a few minutes' walk."
+        },
+        {
+          "icon": "📅",
+          "label": "Until 6 January",
+          "detail": "The Schönbrunn market runs to 6 January 2027, longer than most markets in the centre."
+        }
+      ],
+      "pick": "You want the palace market and a proper Viennese concert in one evening, with dinner and a drink already paid for.",
+      "skip": "You want to see several markets or have a guide explain them: this is a ticket, not a tour.",
+      "why": "<p><strong>Why it ranks #2:</strong> the best value here. For €84 you get a concert ticket plus a mug, a hot drink and a dish at the most beautiful market in Vienna, and the mug is yours to keep. 124 reviews average 4.4.</p><p>Where it loses: one market only, and no guide.</p>",
+      "questions": [
+        {
+          "q": "What does the market voucher include?",
+          "a": "One mug, one hot drink and one dish at the food stalls of the Schönbrunn Christmas market."
+        },
+        {
+          "q": "Can I keep the mug?",
+          "a": "Yes, the mug is part of the voucher."
+        },
+        {
+          "q": "When should I visit the market?",
+          "a": "Before the concert. The market closes by the time the concert ends."
+        },
+        {
+          "q": "Is sparkling wine included?",
+          "a": "In Category A and VIP tickets, yes, one glass. The cheapest category has none."
+        },
+        {
+          "q": "Is this a guided tour?",
+          "a": "No. You visit the market on your own with the voucher and then take your seat at the concert."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "punch-walk",
+      "title": "Christmas Markets Tour with Punch & Treats",
+      "kicker": "Best budget guided walk",
+      "operator": "Prime Tours",
+      "summary": "3 markets on foot with hot punch and a Christmas treat, max 16",
+      "scores": {
+        "value": 7,
+        "markets": 8,
+        "extras": 6,
+        "time": 9,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-burgtheater-fiaker.webp",
+          "alt": "Burgtheater on the Ringstraße, opposite the Rathausplatz Christmas market",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 67,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-market-tour-t75967/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.3,
+          "count": 113,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-market-tour-t75967/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎄",
+          "label": "3 markets",
+          "detail": "Spittelberg's Biedermeier lanes, the winter village in the MuseumsQuartier courtyard and the big market on Rathausplatz."
+        },
+        {
+          "icon": "🍹",
+          "label": "Hot punch included",
+          "detail": "One hot punch, non-alcoholic on request."
+        },
+        {
+          "icon": "🍪",
+          "label": "Christmas treat",
+          "detail": "A traditional Christmas treat on the way."
+        },
+        {
+          "icon": "👥",
+          "label": "Max 16 guests",
+          "detail": "A small group with a local guide, so you can hear the stories and ask questions."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2 hours, 2 km",
+          "detail": "About 2 km at a relaxed pace, outdoors in any weather."
+        },
+        {
+          "icon": "📍",
+          "label": "Mariahilf Church",
+          "detail": "Meet in front of Mariahilf Church, Mariahilfer Straße 55, 1060 Vienna. U3 Neubaugasse is 2 minutes away. Look for the yellow umbrella."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English guide",
+          "detail": "Live guide in English, with tips on gifts, food and which markets to come back to."
+        }
+      ],
+      "pick": "You want a short guided introduction to the markets on your first evening, with a drink in hand, for under €70.",
+      "skip": "You use a wheelchair, or you want dinner included: the tour isn't wheelchair accessible and you get one drink and one treat.",
+      "why": "<p><strong>Why it ranks #3:</strong> the cheapest real guided market walk, with three very different markets in two hours, from the craft lanes of Spittelberg to Rathausplatz. Punch and a treat are included, and 113 reviews average 4.3.</p><p>Where it loses: the food and drinks tour above gives you much more to eat and drink.</p>",
+      "questions": [
+        {
+          "q": "Which markets does it visit?",
+          "a": "Spittelberg, the MuseumsQuartier winter village and Rathausplatz."
+        },
+        {
+          "q": "Is the punch alcoholic?",
+          "a": "Yes, but a non-alcoholic punch is available on request."
+        },
+        {
+          "q": "How far do you walk?",
+          "a": "About 2 km over 2 hours at a relaxed pace."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "In front of Mariahilf Church on Mariahilfer Straße, near U3 Neubaugasse."
+        },
+        {
+          "q": "Does it run in bad weather?",
+          "a": "Yes, it runs rain or shine, so dress warmly."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "rickshaw",
+      "title": "Winter Rickshaw Tour with Hot Drinks & Blankets",
+      "kicker": "Best for small groups",
+      "operator": "Vienna Rickshaw Tour",
+      "summary": "Private rickshaw to up to 5 markets with a warm drink, blanket and photos",
+      "scores": {
+        "value": 7,
+        "markets": 8,
+        "extras": 8,
+        "time": 8,
+        "ratings": 6
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-walking-tour-josefsplatz.webp",
+          "alt": "Josefsplatz in the Hofburg, Vienna's old town",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 106,
+        "currency": "EUR",
+        "unit": "group of up to 3"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-day-night-rickshaw-photo-experience-with-drink-vip-t1217435/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 5.0,
+          "count": 9,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-day-night-rickshaw-photo-experience-with-drink-vip-t1217435/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🛺",
+          "label": "Private rickshaw",
+          "detail": "Your own rickshaw and local guide, for up to 3 people."
+        },
+        {
+          "icon": "🎄",
+          "label": "Up to 5 markets",
+          "detail": "Stops at up to five Christmas markets plus the old town landmarks, at your pace."
+        },
+        {
+          "icon": "☕",
+          "label": "Drinks + blanket",
+          "detail": "A warm evening drink and a blanket, plus coffee or a light breakfast."
+        },
+        {
+          "icon": "📸",
+          "label": "Photo stops",
+          "detail": "Photo stops at the main landmarks, and the guide takes pictures of you."
+        },
+        {
+          "icon": "🛍️",
+          "label": "Free waiting time",
+          "detail": "Shopping stops at the markets, and the guide waits at no extra charge."
+        },
+        {
+          "icon": "📍",
+          "label": "Pickup in the 1st district",
+          "detail": "Pickup at your hotel or another spot in the 1st district. Outside it, ask the provider first."
+        },
+        {
+          "icon": "🗣️",
+          "label": "7 languages",
+          "detail": "English, German, Turkish, Spanish, Italian, Polish and Hindi."
+        },
+        {
+          "icon": "♿",
+          "label": "Wheelchair accessible",
+          "detail": "The provider lists the tour as wheelchair accessible."
+        }
+      ],
+      "pick": "A couple or a group of 3 who want to see several markets without walking between them, with warm drinks, blankets and photos thrown in.",
+      "skip": "You're travelling alone on a budget: at €106 for the rickshaw, it is cheaper per person only when you fill it.",
+      "why": "<p><strong>Why it ranks #4:</strong> the most free extras of any private option here: a warm drink, a blanket, coffee or a light breakfast, photos and free waiting while you shop. Split between three people it is about €35 each.</p><p>Where it loses: only 9 reviews so far, all 5 stars.</p>",
+      "questions": [
+        {
+          "q": "How many people fit?",
+          "a": "Up to 3 per rickshaw; the price is for the whole group."
+        },
+        {
+          "q": "Is it cold?",
+          "a": "You get a blanket and a warm drink, but dress for being outdoors for 2 hours."
+        },
+        {
+          "q": "Which markets do you visit?",
+          "a": "Up to five, chosen with your guide. Mariahilfer Straße can be added for shopping."
+        },
+        {
+          "q": "Where is the pickup?",
+          "a": "At your hotel or another spot in the 1st district."
+        },
+        {
+          "q": "Will the guide wait while I shop?",
+          "a": "Yes, waiting time at the shopping stops is free."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "bus-lights",
+      "title": "Christmas Bus Tour & Schönbrunn Palace Lights",
+      "kicker": "Best for the lights",
+      "operator": "Big Bus Vienna",
+      "summary": "Ringstraße by double-decker, Schönbrunn market and Imperial Lights entry",
+      "scores": {
+        "value": 8,
+        "markets": 6,
+        "extras": 6,
+        "time": 7,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-vienna-electric-double-decker.webp",
+          "alt": "Big Bus electric double-decker bus in Vienna",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-schonbrunn-palace.webp",
+          "alt": "Schönbrunn Palace seen from the upper deck of a Big Bus",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 49,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-evening-tour-with-schonbrunn-palace-lights-t1142875/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 192,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-evening-tour-with-schonbrunn-palace-lights-t1142875/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚌",
+          "label": "Evening bus tour",
+          "detail": "About 60 to 70 minutes along the Ringstraße on an electric double-decker after dark."
+        },
+        {
+          "icon": "🎄",
+          "label": "Guided market visit",
+          "detail": "The guide takes you into the Schönbrunn Christmas market."
+        },
+        {
+          "icon": "✨",
+          "label": "Imperial Lights entry",
+          "detail": "Entry to the Imperial Lights light installations in the Schönbrunn Palace gardens is included."
+        },
+        {
+          "icon": "🔁",
+          "label": "Return shuttle",
+          "detail": "A shuttle brings you back from Schönbrunn to the centre at 19:30."
+        },
+        {
+          "icon": "🕓",
+          "label": "Daily at 16:30",
+          "detail": "Departs daily at 16:30 from 6 November 2026 to 3 January 2027. About 3.5 hours in total."
+        },
+        {
+          "icon": "📍",
+          "label": "Albertina",
+          "detail": "Big Bus Stop 1, Albertinaplatz 1, across from the Albertina. Be there by 16:15."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English + 9 audio languages",
+          "detail": "Live guide in English only; audio guide in 9 languages."
+        }
+      ],
+      "pick": "First-time visitors who want the city lights, the Schönbrunn market and the Imperial Lights in one evening, without working out the U4.",
+      "skip": "You want to see the Christmas lights in the old town streets: the bus sticks to the Ringstraße, and some guests missed that.",
+      "why": "<p><strong>Why it ranks #5:</strong> the cheapest way to see Schönbrunn's market and the Imperial Lights with a guide, with the bus ride and return shuttle included, from €49. With 192 reviews it is also the most-booked tour here.</p><p>Where it loses: no drinks, one market, and the live guide speaks English only.</p>",
+      "questions": [
+        {
+          "q": "Is the Imperial Lights ticket included?",
+          "a": "Yes, entry to the light installations in the palace gardens is included."
+        },
+        {
+          "q": "What time does it start?",
+          "a": "Boarding is at 16:30 at Albertinaplatz; arrive by 16:15."
+        },
+        {
+          "q": "How do I get back?",
+          "a": "A return shuttle leaves Schönbrunn at 19:30 for the city centre."
+        },
+        {
+          "q": "Are drinks included?",
+          "a": "No. Buy punch at the market yourself."
+        },
+        {
+          "q": "Is the guide in other languages?",
+          "a": "The live guide speaks English; the audio guide has 9 languages."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "vintage-car",
+      "title": "Christmas Market Tour by Vintage Car",
+      "kicker": "Best for a private group",
+      "operator": "Ring Tours",
+      "summary": "Classic car to 4 markets with unlimited mulled wine on board",
+      "scores": {
+        "value": 5,
+        "markets": 8,
+        "extras": 9,
+        "time": 8,
+        "ratings": 5
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-view-parliament.webp",
+          "alt": "Austrian Parliament on Vienna's Ringstraße",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 384,
+        "currency": "EUR",
+        "unit": "group of up to 7"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-market-tour-3-h-of-magical-festive-time-t1118137/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 5.0,
+          "count": 4,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-christmas-market-tour-3-h-of-magical-festive-time-t1118137/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚗",
+          "label": "Private classic car",
+          "detail": "Your own vintage car with a driver and an English-speaking guide."
+        },
+        {
+          "icon": "🍷",
+          "label": "Unlimited mulled wine",
+          "detail": "Unlimited Glühwein on board."
+        },
+        {
+          "icon": "🎄",
+          "label": "4 markets",
+          "detail": "About 20 minutes at each of four of Vienna's best-known markets, and you drive past several more, including Rathausplatz."
+        },
+        {
+          "icon": "🏨",
+          "label": "Free pickup",
+          "detail": "Free pickup in central Vienna; the base is Führichgasse 8 in the 1st district."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2.5 to 3 hours",
+          "detail": "Listed as 2.5 hours, booked as a 3-hour slot."
+        },
+        {
+          "icon": "👥",
+          "label": "Up to 7 people",
+          "detail": "One price for the whole group, so about €55 each when full."
+        },
+        {
+          "icon": "♿",
+          "label": "Not wheelchair accessible",
+          "detail": "The provider says the car isn't suitable for wheelchairs."
+        }
+      ],
+      "pick": "A family or a group of friends of 5 to 7 who want a warm, private ride between markets with the mulled wine already sorted.",
+      "skip": "You're two people: at €384 for the car, the rickshaw or the food tour is far better value.",
+      "why": "<p><strong>Why it ranks #6:</strong> the most generous drinks deal on the list (unlimited mulled wine) and free pickup, in your own car between four markets. Shared by 7 it is about €55 each.</p><p>Where it loses: the price for small groups, and only 4 reviews.</p>",
+      "questions": [
+        {
+          "q": "How much is it per person?",
+          "a": "€384 is for the car and up to 7 people, so about €55 each in a full car."
+        },
+        {
+          "q": "Is the mulled wine really unlimited?",
+          "a": "Yes, unlimited Glühwein on board is listed as included."
+        },
+        {
+          "q": "How long at each market?",
+          "a": "About 20 minutes at each of the four markets."
+        },
+        {
+          "q": "Is pickup included?",
+          "a": "Yes, free pickup in central Vienna."
+        },
+        {
+          "q": "Is it wheelchair accessible?",
+          "a": "No, the provider says it isn't suitable for wheelchairs."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "palace-concert",
+      "title": "Schönbrunn: Christmas Market, Palace Tour & Concert",
+      "kicker": "Best for Schönbrunn fans",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "Market meal, mug and drink, the palace after closing, then a concert",
+      "scores": {
+        "value": 7,
+        "markets": 6,
+        "extras": 9,
+        "time": 5,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-front-schonbrunn.webp",
+          "alt": "Schönbrunn Palace from the front",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Fountain in the Schönbrunn Palace gardens",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 129,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/schonbrunn-christmas-market-palace-tour-concert-t544057/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 47,
+          "url": "https://www.getyourguide.com/vienna-l7/schonbrunn-christmas-market-palace-tour-concert-t544057/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎟️",
+          "label": "Market voucher",
+          "detail": "1 meal, 1 drink and 1 souvenir mug at the Schönbrunn Christmas market."
+        },
+        {
+          "icon": "🏰",
+          "label": "Palace after hours",
+          "detail": "An audio-guided tour of the Schönbrunn state rooms after closing time, with far fewer people."
+        },
+        {
+          "icon": "🎻",
+          "label": "Orangery concert",
+          "detail": "Mozart and Johann Strauss by the Schönbrunn Palace Orchestra with opera singers."
+        },
+        {
+          "icon": "🥂",
+          "label": "Sparkling wine",
+          "detail": "A glass of sparkling wine with Category A and VIP tickets; VIP adds priority entry, a programme booklet and free cloakroom."
+        },
+        {
+          "icon": "🎧",
+          "label": "8 audio languages",
+          "detail": "Audio guide in English, German, French, Italian, Spanish, Chinese, Japanese and Korean."
+        },
+        {
+          "icon": "📍",
+          "label": "Orangery office",
+          "detail": "Collect the market voucher from 10:00 at the reservation office of the Schönbrunn Orangery."
+        },
+        {
+          "icon": "🚶",
+          "label": "Lots of walking",
+          "detail": "Guests point out that the evening involves a lot of walking."
+        }
+      ],
+      "pick": "You want the full Schönbrunn evening: the market, the palace rooms without the crowds, and a concert.",
+      "skip": "You only care about the markets: the #2 ticket gives you the same market voucher and concert for €45 less.",
+      "why": "<p><strong>Why it ranks #7:</strong> the palace visit after closing time is what guests rave about, and the market meal, drink and mug are included. But at €129 it is €45 more than the #2 ticket, which has the same market voucher and concert without the palace tour.</p>",
+      "questions": [
+        {
+          "q": "What does the market voucher include?",
+          "a": "One meal, one drink and one souvenir mug at the Schönbrunn Christmas market."
+        },
+        {
+          "q": "Is the palace tour guided?",
+          "a": "It's an audio-guided tour of the palace after normal closing time."
+        },
+        {
+          "q": "Where do I get the voucher?",
+          "a": "At the Schönbrunn Orangery reservation office, from 10:00."
+        },
+        {
+          "q": "Are photos allowed?",
+          "a": "Not in the concert, and no flash in the palace."
+        },
+        {
+          "q": "How is it different from the #2 ticket?",
+          "a": "It adds the after-hours palace tour; the market voucher and the concert are the same idea."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "golden-train",
+      "title": "Christmas City Tour on the Golden Train",
+      "kicker": "Cheapest",
+      "operator": "GoldenTrainVienna",
+      "summary": "30 minutes past the lit-up old town with Christmas music and blankets",
+      "scores": {
+        "value": 8,
+        "markets": 3,
+        "extras": 5,
+        "time": 10,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-kunsthistorisches-museum.webp",
+          "alt": "Kunsthistorisches Museum on Maria-Theresien-Platz, home of a Christmas village",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 15,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-sightseeing-tour-through-the-heart-of-vienna-on-the-golden-train-t1363451/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 82,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-sightseeing-tour-through-the-heart-of-vienna-on-the-golden-train-t1363451/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚂",
+          "label": "Decorated train",
+          "detail": "A blue and gold sightseeing train decorated for Christmas, with Christmas music on board."
+        },
+        {
+          "icon": "🧣",
+          "label": "Blankets",
+          "detail": "Blankets are provided. The train is open, so wear a hat and gloves."
+        },
+        {
+          "icon": "⏱️",
+          "label": "30 minutes",
+          "detail": "A quick loop, easy to fit in before or after a market."
+        },
+        {
+          "icon": "🗺️",
+          "label": "Route",
+          "detail": "Hofburg, Michaelerplatz, Natural History and Art History museums, Parliament, City Hall, Burgtheater, Freyung, Graben, St. Stephen's Cathedral and Heldenplatz."
+        },
+        {
+          "icon": "🎧",
+          "label": "Audio in DE + EN",
+          "detail": "Audio guide in German and English."
+        },
+        {
+          "icon": "📍",
+          "label": "Café Landtmann",
+          "detail": "Löwelstraße 14, opposite the Rathauspark near Café Landtmann, a short walk from the Rathausplatz market."
+        },
+        {
+          "icon": "👨‍👩‍👧",
+          "label": "Good with kids",
+          "detail": "Families and small children are the main fans in the reviews."
+        }
+      ],
+      "pick": "Families with small children who want a short, warm-ish ride past the lights between two markets.",
+      "skip": "You want to visit the markets: the train passes Freyung and Rathausplatz but doesn't stop.",
+      "why": "<p><strong>Why it's on the list:</strong> for €15 it is the cheapest festive thing to book here, and 82 reviews average 4.7. It ranks last because it is a sightseeing ride past the markets, not a market visit, and nothing to eat or drink is included.</p>",
+      "questions": [
+        {
+          "q": "Does it stop at the markets?",
+          "a": "No, it drives past Freyung and Rathausplatz without stopping."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "At Löwelstraße 14, opposite the Rathauspark, near Café Landtmann."
+        },
+        {
+          "q": "Is it heated?",
+          "a": "No, it's open. Blankets are provided."
+        },
+        {
+          "q": "How long is it?",
+          "a": "About 30 minutes."
+        },
+        {
+          "q": "Is it good for kids?",
+          "a": "Yes, it's short, and families rate it highly."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

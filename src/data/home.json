@@ -6,6 +6,12 @@
   "intro": "All of our guides were created by personally testing out the daytrips in all cities.",
   "cards": [
     {
+      "title": "Vienna Christmas Markets",
+      "href": "/vienna-christmas-markets",
+      "image": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+      "alt": "Schönbrunn Palace courtyard, home of Vienna's palace Christmas market"
+    },
+    {
       "title": "Hallstatt Daytrip",
       "href": "/vienna-to-hallstatt-day-trip",
       "image": "/images/untitled-design-16-c8eb59ac.webp",

@@ -1,0 +1,536 @@
+{
+  "heading": "The ranking: 5 Budapest day trips from Vienna, scored",
+  "photoWaiver": "owner approved launch with current photos on 2026-12-08; owner photos to follow",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Adult price set against what it includes: pickup, guide time, snacks, tastings, a second city. The private tour is scored per person for a group of 3."
+    },
+    {
+      "key": "sights",
+      "label": "Budapest sights & time",
+      "weight": 25,
+      "explain": "How much of Budapest you see with a guide (Buda Castle, Fisherman's Bastion, Parliament, Heroes' Square, the Danube) and how long you get there."
+    },
+    {
+      "key": "comfort",
+      "label": "Group & comfort",
+      "weight": 20,
+      "explain": "Group size, hotel pickup, and vehicle. On a 12-hour day with about 6 hours on the road, this matters more than usual."
+    },
+    {
+      "key": "flex",
+      "label": "Flexibility",
+      "weight": 10,
+      "explain": "Whether stops can be changed, and options such as ending the tour in Budapest."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product, per site."
+    }
+  ],
+  "cards": [
+    {
+      "id": "goat-two-capitals",
+      "title": "Bratislava and Budapest Guided Day Trip",
+      "kicker": "Best overall",
+      "operator": "GOAT CE",
+      "summary": "Two capitals, pickup at your door, snacks and a tasting",
+      "scores": {
+        "value": 8,
+        "sights": 7,
+        "comfort": 9,
+        "flex": 9,
+        "ratings": 10
+      },
+      "photos": [
+        {
+          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
+          "alt": "Hungarian Parliament on the Danube in Budapest",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 186,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-and-budapest-guided-day-trip-t1042046/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 1114,
+          "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-and-budapest-guided-day-trip-t1042046/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏨",
+          "label": "Door-to-door",
+          "detail": "Pickup and drop-off at your accommodation in Vienna, hotel or apartment."
+        },
+        {
+          "icon": "🇸🇰",
+          "label": "Bratislava on the way",
+          "detail": "A stop in Bratislava for the old town, the castle and the Blue Church, then Budapest's highlights."
+        },
+        {
+          "icon": "🥨",
+          "label": "Snacks & water",
+          "detail": "Bottled water and light snacks for the journey are included."
+        },
+        {
+          "icon": "🍷",
+          "label": "Free tasting",
+          "detail": "An optional local wine tasting where available."
+        },
+        {
+          "icon": "🧳",
+          "label": "End in Budapest",
+          "detail": "You can end the tour in Budapest and bring your luggage, so it doubles as a transfer."
+        },
+        {
+          "icon": "🗺️",
+          "label": "Custom stops",
+          "detail": "The driver-guide can change stops or spend longer where you prefer; an optional stop in Győr is possible."
+        },
+        {
+          "icon": "⏱️",
+          "label": "12.5 hours",
+          "detail": "A full day with an English-speaking driver-guide in an air-conditioned vehicle."
+        }
+      ],
+      "pick": "First-timers who want to tick off two capitals in one day without coaches or train changes, or travellers moving on from Vienna to Budapest who can bring their luggage.",
+      "skip": "Budapest is the only city you care about: the Bratislava stop takes time away from it. Book the small-group Budapest-only tour instead.",
+      "why": "<p><strong>Why it ranks #1:</strong> the best-rated tour on this page by a wide margin (4.8 from more than 1,100 reviews), with door-to-door pickup, snacks, a tasting and the most flexible plan. The Bratislava stop turns part of the long drive into sightseeing.</p><p>Where it loses: you get less time in Budapest than on the Budapest-only small-group tour.</p>",
+      "questions": [
+        {
+          "q": "Is hotel pickup included?",
+          "a": "Yes, from your accommodation in Vienna, including apartments."
+        },
+        {
+          "q": "Can I end the tour in Budapest?",
+          "a": "Yes, and you can bring your luggage."
+        },
+        {
+          "q": "What is included to eat and drink?",
+          "a": "Bottled water, light snacks and an optional local wine tasting where available."
+        },
+        {
+          "q": "How long is the day?",
+          "a": "About 12.5 hours."
+        },
+        {
+          "q": "Do I need a passport?",
+          "a": "Yes, bring a valid passport or EU ID card; you cross two borders."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "small-group-budapest",
+      "title": "Budapest Semi-Private Guided Day Tour (Max 8)",
+      "kicker": "Best for Budapest only",
+      "operator": "White Alligator Tours",
+      "summary": "Max 8 guests, Citadella to Heroes' Square, hotel pickup",
+      "scores": {
+        "value": 7,
+        "sights": 9,
+        "comfort": 9,
+        "flex": 6,
+        "ratings": 9
+      },
+      "photos": [
+        {
+          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
+          "alt": "Fisherman's Bastion above the Danube in Budapest",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 175,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/from-vienna-budapest-small-group-guided-day-tour-t432731/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 231,
+          "url": "https://www.getyourguide.com/vienna-l7/from-vienna-budapest-small-group-guided-day-tour-t432731/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.9,
+          "count": 613,
+          "url": "https://www.viator.com/tours/Vienna/Small-Group-Day-Trip-from-Vienna-to-Budapest/d454-71196P5"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "👥",
+          "label": "Max 8 guests",
+          "detail": "Minivan with a driver-guide giving live commentary in English."
+        },
+        {
+          "icon": "🏨",
+          "label": "Pickup 6:45",
+          "detail": "Pickup at your hotel or apartment in Vienna's inner districts, around 6:45, and drop-off at the end."
+        },
+        {
+          "icon": "🏰",
+          "label": "Buda side",
+          "detail": "Citadella viewpoint, a 45-minute guided walk in the Castle District with Matthias Church and Fisherman's Bastion."
+        },
+        {
+          "icon": "🏛️",
+          "label": "Pest side",
+          "detail": "Drive past Parliament and along Andrássy Avenue, a stop at Heroes' Square and St Stephen's Basilica, then free time."
+        },
+        {
+          "icon": "🍰",
+          "label": "Oldest café stop",
+          "detail": "A short stop at Ruszwurm, Budapest's oldest confectionery; cake at your own cost."
+        },
+        {
+          "icon": "💧",
+          "label": "Water on board",
+          "detail": "Bottled water is included. Food, entry fees and tips are not."
+        },
+        {
+          "icon": "⏱️",
+          "label": "12 hours",
+          "detail": "A long day: about 2.5 to 3 hours each way on the road."
+        }
+      ],
+      "pick": "You want the whole day in Budapest, in a small group with a guide who knows the best viewpoints, and pickup at your hotel.",
+      "skip": "You stay in Vienna's outer districts (pickup is for the inner districts) or want to see Bratislava too.",
+      "why": "<p><strong>Why it ranks #2:</strong> the most Budapest for your day, with both sides of the river, a small group and excellent ratings on both sites (4.8 and 4.9). It ranks just behind #1, which costs about the same but adds a second city, snacks and more flexibility.</p>",
+      "questions": [
+        {
+          "q": "What time is pickup?",
+          "a": "Around 6:45 from your hotel or apartment in Vienna's inner districts."
+        },
+        {
+          "q": "Which sights do you see?",
+          "a": "Citadella, the Castle District with Matthias Church and Fisherman's Bastion, Parliament, Andrássy Avenue, Heroes' Square and St Stephen's Basilica."
+        },
+        {
+          "q": "Is food included?",
+          "a": "No, only water. There is a stop at Ruszwurm café if you want cake."
+        },
+        {
+          "q": "How many people are in the group?",
+          "a": "A maximum of 8."
+        },
+        {
+          "q": "Are entry fees included?",
+          "a": "No, entry fees are extra; most stops are viewpoints and outside visits."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "private-budapest",
+      "title": "Private Day Tour of Budapest from Vienna",
+      "kicker": "Best private tour",
+      "operator": "Private driver + guide",
+      "summary": "Your own car and Budapest guide, start time 7:30",
+      "scores": {
+        "value": 5,
+        "sights": 9,
+        "comfort": 10,
+        "flex": 10,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
+          "alt": "Chain Bridge and Buda Castle in Budapest",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 746,
+        "currency": "EUR",
+        "unit": "per group up to 3"
+      },
+      "book": {
+        "url": "https://www.viator.com/tours/Vienna/Private-Day-Tour-of-Budapest-from-Vienna/d454-240265P11"
+      },
+      "ratings": [
+        {
+          "site": "Viator",
+          "score": 4.9,
+          "count": 42,
+          "url": "https://www.viator.com/tours/Vienna/Private-Day-Tour-of-Budapest-from-Vienna/d454-240265P11"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚗",
+          "label": "Private car",
+          "detail": "Private air-conditioned vehicle with an English-speaking driver."
+        },
+        {
+          "icon": "🧑‍🏫",
+          "label": "Private guide",
+          "detail": "A private tour guide in Budapest for the city centre: Parliament, Chain Bridge, St Stephen's Basilica."
+        },
+        {
+          "icon": "🏨",
+          "label": "Pickup 7:30",
+          "detail": "Pickup at any Vienna hotel or accommodation, around 7:30."
+        },
+        {
+          "icon": "🗺️",
+          "label": "Your own plan",
+          "detail": "Flexible, customisable itinerary, with free time to explore on your own."
+        },
+        {
+          "icon": "👨‍👩‍👧",
+          "label": "Price per group",
+          "detail": "One price for up to 3 people, about €249 each for three."
+        },
+        {
+          "icon": "🍽️",
+          "label": "Lunch extra",
+          "detail": "Lunch and tips are not included."
+        }
+      ],
+      "pick": "A couple or a family of three who want the day planned around them, a later start than the group tours and their own guide.",
+      "skip": "You are travelling alone or on a budget: as a solo traveller it costs four times the group tours.",
+      "why": "<p><strong>Why it ranks #3:</strong> perfect comfort and flexibility and 4.9 from 42 reviews. Value for money is its weak point: even shared by three it costs more per person than the group tours.</p>",
+      "questions": [
+        {
+          "q": "How many people does the price cover?",
+          "a": "Up to 3 people."
+        },
+        {
+          "q": "What time do we leave?",
+          "a": "Around 7:30 from your hotel or accommodation in Vienna."
+        },
+        {
+          "q": "Is there a guide in Budapest?",
+          "a": "Yes, a private tour guide for the city centre, then free time."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "No."
+        },
+        {
+          "q": "Can we change the plan?",
+          "a": "Yes, the itinerary is flexible and customisable."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "oliphant-two-capitals",
+      "title": "Bratislava & Budapest Guided One-Day Round Tour",
+      "kicker": "Best guiding in 2 capitals",
+      "operator": "Oliphant Travel",
+      "summary": "Local guide at every stop, small group, snack and tasting",
+      "scores": {
+        "value": 8,
+        "sights": 7,
+        "comfort": 9,
+        "flex": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
+          "alt": "St Stephen's Basilica in Budapest",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 167,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-budapest-guided-one-day-round-tour-t1164874/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 256,
+          "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-budapest-guided-one-day-round-tour-t1164874/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏨",
+          "label": "Pickup anywhere",
+          "detail": "Pickup and drop-off at any accommodation in Vienna, in an air-conditioned van."
+        },
+        {
+          "icon": "🧑‍🏫",
+          "label": "Local guide each stop",
+          "detail": "A local guide leads a tour at each stop, in Bratislava and in Budapest."
+        },
+        {
+          "icon": "🗣️",
+          "label": "EN, ES, TR",
+          "detail": "Guided in English, Spanish or Turkish."
+        },
+        {
+          "icon": "🥨",
+          "label": "Snack & water",
+          "detail": "Bottled water and a small local snack are included."
+        },
+        {
+          "icon": "🍷",
+          "label": "Free tasting",
+          "detail": "An optional small tasting of local wines and spirits."
+        },
+        {
+          "icon": "⏱️",
+          "label": "12.5 to 13.5 hours",
+          "detail": "Free time at each major stop for photos, food and exploring."
+        }
+      ],
+      "pick": "You want both capitals with a local guide in each city, in a small group, or you need a Spanish- or Turkish-speaking guide.",
+      "skip": "You want the most time in Budapest; this is the longest day on the page and splits it between two cities.",
+      "why": "<p><strong>Why it ranks #4:</strong> very close to #1 in what it includes, with local guides in both cities and three languages. It ranks lower on ratings (4.7 from 256 reviews against 4.8 from over 1,100) and is a little less flexible.</p>",
+      "questions": [
+        {
+          "q": "Is there a guide in both cities?",
+          "a": "Yes, a local guide at each stop."
+        },
+        {
+          "q": "Which languages are offered?",
+          "a": "English, Spanish and Turkish."
+        },
+        {
+          "q": "Is pickup included?",
+          "a": "Yes, from any accommodation in Vienna."
+        },
+        {
+          "q": "What is included to eat and drink?",
+          "a": "Bottled water, a small local snack and an optional wine and spirits tasting."
+        },
+        {
+          "q": "How long is the day?",
+          "a": "About 12.5 to 13.5 hours."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "vienna-sightseeing",
+      "title": "Day Trip to Budapest incl. Bratislava Photo Stop",
+      "kicker": "Classic coach tour",
+      "operator": "Vienna Sightseeing Tours",
+      "summary": "Big coach, guided city tour, cheapest of the guided days",
+      "scores": {
+        "value": 7,
+        "sights": 7,
+        "comfort": 5,
+        "flex": 4,
+        "ratings": 5
+      },
+      "photos": [
+        {
+          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
+          "alt": "Heroes' Square in Budapest",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 139,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/budapest-day-trip-from-vienna-t1821/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 285,
+          "url": "https://www.getyourguide.com/vienna-l7/budapest-day-trip-from-vienna-t1821/"
+        },
+        {
+          "site": "Viator",
+          "score": 3.7,
+          "count": 726,
+          "url": "https://www.viator.com/tours/Vienna/Budapest-Day-Trip-from-Vienna/d454-3585AT017VS"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚌",
+          "label": "Modern coach",
+          "detail": "Air-conditioned coach from central Vienna. No hotel pickup."
+        },
+        {
+          "icon": "🧑‍🏫",
+          "label": "Licensed guide",
+          "detail": "Certified guide in English and Spanish, with a guided tour through the historic centre."
+        },
+        {
+          "icon": "🏛️",
+          "label": "Parliament & Heroes' Square",
+          "detail": "Budapest's best-known sights, including Parliament and Heroes' Square, then free time."
+        },
+        {
+          "icon": "📸",
+          "label": "Bratislava photo stop",
+          "detail": "A short photo stop in Bratislava on the way."
+        },
+        {
+          "icon": "⏱️",
+          "label": "Full day",
+          "detail": "A full day with free time in Budapest."
+        },
+        {
+          "icon": "🍽️",
+          "label": "Lunch extra",
+          "detail": "Lunch and hotel pickup are not included."
+        }
+      ],
+      "pick": "You prefer a big, established operator and a fixed schedule, and want the lowest price of the guided Budapest days.",
+      "skip": "Comfort and reviews matter: the small-group tours cost more but include pickup and get much better ratings.",
+      "why": "<p><strong>Why it ranks #5:</strong> the cheapest guided day here, from a big local operator. A coach without pickup and the weakest ratings on the page put it last.</p>",
+      "questions": [
+        {
+          "q": "Is hotel pickup included?",
+          "a": "No, it leaves from central Vienna."
+        },
+        {
+          "q": "Which languages?",
+          "a": "English and Spanish."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "No."
+        },
+        {
+          "q": "Do you stop in Bratislava?",
+          "a": "Yes, for a short photo stop."
+        },
+        {
+          "q": "What do you see in Budapest?",
+          "a": "A guided tour of the historic centre with sights such as Parliament and Heroes' Square, then free time."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

@@ -18,6 +18,9 @@ related:
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
+  - title: Best Wachau Valley Day Trips from Vienna
+    href: /best-wachau-day-trips-from-vienna
+    image: /images/untitled-design-15-1442ab6e.webp
 ---
 
 Planning your trip to the **magical** village of **Hallstatt**? Whether you’re short on time, on a budget, or looking for maximum flexibility,

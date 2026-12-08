@@ -13,7 +13,7 @@ const criteria = set.data.criteria as { key: string; label: string; weight: numb
 const overall = (c: any) =>
   criteria.length ? Math.round((criteria.reduce((t, k) => t + (c.scores[k.key] ?? 0) * k.weight, 0) / criteria.reduce((t, k) => t + k.weight, 0)) * 10) / 10 : null;
 const best = (key: string) => Math.max(...cards.map((c) => c.scores[key] ?? 0));
-const money = (n: number, c: string) => (c === 'EUR' ? `€${n % 1 ? n.toFixed(2) : n}` : `${n} ${c}`);
+const money = (n: number, c: string) => (c === 'EUR' ? `€${n % 1 ? n.toFixed(2) : n}` : c === 'USD' ? `$${n % 1 ? n.toFixed(2) : n}` : `${n} ${c}`);
 const icon: Record<string, string> = {
   GetYourGuide: '/images/getyourguide-icon-bffd9e8c.png',
   Viator: '/images/viator-icon-bffd9e8d.png',

@@ -10,6 +10,9 @@ heroAlt: Schönbrunn Palace courtyard, home of Vienna's palace Christmas market
 author: Balázs Sipos
 cards: vienna-christmas-markets
 related:
+  - title: Vienna Chocolate Museum & Workshops
+    href: /vienna-chocolate-museum
+    image: /images/vienna-chocolate-museum/heindl-schokomuseum-chocolate-fountain.webp
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
@@ -134,6 +137,7 @@ Every tour got a score from 1 to 10 on five criteria. The overall score is the w
 - **Go on a weekday before 17:00.** Rathausplatz, Stephansplatz and Spittelberg are packed on Friday and Saturday evenings. Spittelberg is quiet on weekdays until the after-work crowd arrives.
 - **Dress for standing still.** You spend hours outside without moving much. Warm shoes matter more than a warm coat.
 - **Kinderpunsch** is the non-alcoholic punch, sold at almost every market.
+- **Warm up indoors.** On a cold afternoon, a [chocolate workshop](/vienna-chocolate-museum) is an hour inside with a hot chocolate, and the Mozartkugeln you make there are a good Christmas present.
 - **Cash.** Many stalls take cards, but carry some cash for small craft stalls.
 
 ## How I compared them

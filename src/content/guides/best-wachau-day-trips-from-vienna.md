@@ -10,6 +10,9 @@ heroAlt: Dürnstein rooftops and the blue abbey tower on the Danube in the Wacha
 author: Balázs Sipos
 cards: best-wachau-day-trips-from-vienna
 related:
+  - title: Vienna Chocolate Museum & Workshops
+    href: /vienna-chocolate-museum
+    image: /images/vienna-chocolate-museum/heindl-schokomuseum-chocolate-fountain.webp
   - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
     href: /vienna-christmas-markets
     image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp

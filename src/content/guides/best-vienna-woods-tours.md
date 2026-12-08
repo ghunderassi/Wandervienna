@@ -10,6 +10,9 @@ heroAlt: Vienna Woods tour with the Seegrotte underground lake and wine tasting
 author: Balázs Sipos
 cards: best-vienna-woods-tours
 related:
+  - title: Vienna Chocolate Museum & Workshops
+    href: /vienna-chocolate-museum
+    image: /images/vienna-chocolate-museum/heindl-schokomuseum-chocolate-fountain.webp
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp

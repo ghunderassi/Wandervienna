@@ -10,6 +10,9 @@ heroAlt: Bratislava Castle above the old town
 author: Balázs Sipos
 cards: best-bratislava-day-trips-from-vienna
 related:
+  - title: Vienna Chocolate Museum & Workshops
+    href: /vienna-chocolate-museum
+    image: /images/vienna-chocolate-museum/heindl-schokomuseum-chocolate-fountain.webp
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp

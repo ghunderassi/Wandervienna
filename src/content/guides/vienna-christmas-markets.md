@@ -10,6 +10,9 @@ heroAlt: Schönbrunn Palace courtyard, home of Vienna's palace Christmas market
 author: Balázs Sipos
 cards: vienna-christmas-markets
 related:
+  - title: Schönbrunn Summer Night Concert & Dinner Concerts
+    href: /schonbrunn-summer-night-concert
+    image: /images/schonbrunn-summer-night-concert/parterre-flowerbeds-palace-night.webp
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
@@ -77,7 +80,7 @@ Entry to every market is free. Punch prices are for a standard punch or Glühwei
 ## Which market should you visit?
 
 - **Only one evening:** Rathausplatz for the size and the lights, then walk about 15 minutes to Spittelberg for the craft stalls.
-- **The prettiest setting:** Schönbrunn, with the palace behind the stalls and an ice rink in the courtyard. The [market and concert ticket](#schonbrunn-concert) adds a mug, a drink and a dish.
+- **The prettiest setting:** Schönbrunn, with the palace behind the stalls and an ice rink in the courtyard. The [market and concert ticket](#schonbrunn-concert) adds a mug, a drink and a dish. For other Schönbrunn concert evenings, with dinner or the palace after closing, see my [Schönbrunn dinner and concert ranking](/schonbrunn-summer-night-concert).
 - **Handmade gifts:** Spittelberg, with 122 stalls in narrow Biedermeier lanes, the most of any market. Weekday stalls open at 14:00.
 - **With kids:** Rathausplatz, with a two-tier carousel, an ice rink and play stations in the Rathauspark. Schönbrunn has an ice rink and carousel too.
 - **Cheap punch and fewer tourists:** Türkenschanzpark (€4 punch, €2 deposit) or Am Hof (from €4).

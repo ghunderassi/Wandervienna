@@ -1,6 +1,6 @@
 {
   "heading": "The ranking: 9 ways to see the Belvedere, scored",
-  "photoWaiver": "all photos are the owner's own from the Upper Belvedere (2026-12-08); product gallery photos not added",
+  "photoWaiver": "all photos are the owner's own from the Upper Belvedere (owner + Lucija visit, confirmed 2026-12-08); product gallery photos not added",
   "checked": "2026-12-08",
   "criteria": [
     {
@@ -186,8 +186,8 @@
       },
       "photos": [
         {
-          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-atlantes-upper-belvedere.webp",
-          "alt": "Sala Terrena with white stucco atlantes at the Upper Belvedere entrance",
+          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-entrance-hall-atlantes.webp",
+          "alt": "Entrance hall of the Upper Belvedere with stucco atlantes and visitors",
           "own": true
         },
         {
@@ -208,6 +208,11 @@
         {
           "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-window-view-baroque-garden.webp",
           "alt": "Belvedere gardens and the Vienna skyline seen from an Upper Belvedere window",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-grand-staircase.webp",
+          "alt": "Grand staircase of the Upper Belvedere with baroque stucco and lanterns",
           "own": true
         }
       ],
@@ -294,7 +299,7 @@
     {
       "id": "official-ticket",
       "title": "Upper Belvedere Entry Ticket",
-      "kicker": "Cheapest way in",
+      "kicker": "Cheapest way in · I used this one",
       "operator": "Belvedere (official)",
       "summary": "Official timed ticket for The Kiss and the whole permanent collection",
       "scores": {
@@ -306,13 +311,28 @@
       },
       "photos": [
         {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
           "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp",
           "alt": "View from the Upper Belvedere over the baroque gardens to St. Stephen's Cathedral",
           "own": true
         },
         {
-          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
-          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-atlas-statue-visitor.webp",
+          "alt": "Balázs next to an atlas statue in the Sala Terrena of the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-grand-staircase.webp",
+          "alt": "Grand staircase of the Upper Belvedere with baroque stucco and lanterns",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/the-other-side-room-schiele.webp",
+          "alt": "The Other Side room with Schiele's Death and the Maiden in the Upper Belvedere",
           "own": true
         },
         {
@@ -331,8 +351,8 @@
           "own": true
         },
         {
-          "src": "/images/best-belvedere-tickets-and-tours/portraits-courtly-society-room.webp",
-          "alt": "Portraits of a Courtly Society room in the Upper Belvedere",
+          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-entrance-hall-atlantes.webp",
+          "alt": "Entrance hall of the Upper Belvedere with stucco atlantes and visitors",
           "own": true
         },
         {
@@ -398,11 +418,16 @@
           "icon": "🔄",
           "label": "Free cancellation",
           "detail": "Free cancellation up to 24 hours before, and you can reserve now and pay later."
+        },
+        {
+          "icon": "✅",
+          "label": "My pick",
+          "detail": "This is the ticket Lucija and I bought for our visit. Every photo on this page is from that day."
         }
       ],
       "pick": "You know what you want to see, you like your own pace, or you're visiting with kids under 19, who get in free.",
       "skip": "You want to understand what you're looking at: there is little information on the walls, and a guide or the €5 audio guide makes a big difference.",
-      "why": "<p><strong>Why it ranks #3:</strong> it's the cheapest way in, the most flexible, and the best-reviewed listing here (4.6 from almost 19,000 reviews). The price is the same as at the museum's own website, and your visit has no time limit once you're in.</p><p>Where it loses to #1 and #2: there's no guide, and the wall labels are short. For the Klimt rooms that matters.</p>",
+      "why": "<p><strong>The ticket I used:</strong> Lucija and I bought this ticket on GetYourGuide, showed it on the phone at the entrance and walked in. We spent our time on The Kiss, the Schiele room, the Messerschmidt heads and the view from the upper windows, then wandered at our own pace.</p><p><strong>Why it ranks #3:</strong> it's the cheapest way in, the most flexible, and the best-reviewed listing here (4.6 from almost 19,000 reviews). The price is the same as at the museum's own website, and your visit has no time limit once you're in.</p><p>Where it loses to #1 and #2: there's no guide, and the wall labels are short. For the Klimt rooms that matters.</p>",
       "questions": [
         {
           "q": "Does the ticket include The Kiss?",
@@ -425,7 +450,7 @@
           "a": "As long as you like. You only need to enter during your time slot."
         }
       ],
-      "tested": false
+      "tested": true
     },
     {
       "id": "klimt-1900",

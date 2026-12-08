@@ -42,9 +42,9 @@ faq:
     a: Yes. Photos and filming are allowed in the museum unless a room or work is marked otherwise.
 ---
 
-If it's your first time at the Belvedere, book the **[€58.50 skip-the-line guided tour](#guided-skip-line)**. Your €23 entry ticket is included, a licensed guide explains The Kiss and the Schiele room in two hours, you get a headset (you'll need it in the crowded Klimt room), and the walk ends in the baroque gardens with the view over Vienna. Just want to see The Kiss at your own pace? The [official €23 ticket](#official-ticket) is the cheapest way in, and under-19s go free.
+The easiest way in is what Lucija and I did: book the **[official €23 Upper Belvedere ticket](#official-ticket)** on your phone, pick a time slot and walk straight to the entrance. It's the museum's own price, under-19s go free, there's no time limit once you're inside, and you can cancel for free up to 24 hours before. If it's your first visit and you want The Kiss and the Schiele room explained, the **[€58.50 skip-the-line guided tour](#guided-skip-line)** adds a licensed guide for two hours, a headset (you'll need it in the crowded Klimt room) and the gardens.
 
-Below are 9 ways to see the Belvedere, from a €20 ticket for the Lower Belvedere to a €449 private Klimt tour, ranked on value, art, ease, ratings and extras. **All photos on this page are mine, from the Upper Belvedere.** Visiting in December? The Belvedere's [Christmas market](/vienna-christmas-markets) is right in front of the palace. Short on time between sights? The [hop-on hop-off buses](/best-hop-on-hop-off-bus-vienna) stop at the Belvedere.
+Below are 9 ways to see the Belvedere, from a €20 ticket for the Lower Belvedere to a €449 private Klimt tour, ranked on value, art, ease, ratings and extras. **Every photo on this page is from our visit.** Visiting in December? The Belvedere's [Christmas market](/vienna-christmas-markets) is right in front of the palace. Short on time between sights? The [hop-on hop-off buses](/best-hop-on-hop-off-bus-vienna) stop at the Belvedere.
 
 {{hero-list}}
 
@@ -71,7 +71,7 @@ The Belvedere is three venues: the **Upper Belvedere** (The Kiss and the main co
 
 ## Guided tour or ticket only?
 
-The Kiss is behind a crowd most of the day, as in my photo above, and the rooms have short labels. That's why a guide is worth it on a first visit: you get the story while you wait to get close. Here's how the top four compare:
+The Kiss had a crowd in front of it when we were there, as in my photo above, and the rooms have short labels. That's why a guide is worth it on a first visit: you get the story while you wait to get close. Here's how the top four compare:
 
 | | Guided tour (#1) | 90-min tour (#2) | Official ticket (#3) | Klimt course (#4) |
 | --- | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ Free for everyone: the **Belvedere gardens**, the **lockers** at all three venue
 - **Baroque and medieval art**: Gothic winged altars, a Romanesque crucifix and baroque painters like Johann Georg Platzer.
 - **The view** from the upper windows over the gardens and the Lower Belvedere to St. Stephen's Cathedral.
 
-![Egon Schiele's Death and the Maiden on a pink wall in the Upper Belvedere](/images/best-belvedere-tickets-and-tours/schiele-death-and-the-maiden.webp)
+![The Other Side room with Schiele's Death and the Maiden in the Upper Belvedere](/images/best-belvedere-tickets-and-tours/the-other-side-room-schiele.webp)
 
 ## Tips for visiting the Belvedere
 
@@ -137,7 +137,7 @@ Every option got a score from 1 to 10 on five criteria. The overall score is the
 
 - **Most first-time visitors:** [Skip-the-Line Upper Belvedere Guided Tour](#guided-skip-line), our #1.
 - **A shorter tour or another language:** [Belvedere Palace Skip-the-Line Tour](#good-vienna).
-- **Families and independent visitors:** [Upper Belvedere Entry Ticket](#official-ticket).
+- **Families and independent visitors:** [Upper Belvedere Entry Ticket](#official-ticket), the one we used.
 - **Klimt fans:** [Klimt & Vienna around 1900](#klimt-1900), or the [3-museum Klimt tour](#klimt-3-museums) for a full Klimt half-day.
 - **A slow, small-group visit:** [Belvedere Palace & Museum Tour](#small-group-art-historian).
 - **Two or three days in Vienna:** the [Big Bus pass with Schönbrunn and the Belvedere](#big-bus-pass).

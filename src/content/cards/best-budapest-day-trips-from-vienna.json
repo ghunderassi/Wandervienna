@@ -1,6 +1,6 @@
 {
   "heading": "The ranking: 5 Budapest day trips from Vienna, scored",
-  "photoWaiver": "owner approved launch with current photos on 2026-12-08; owner photos to follow",
+  "photoWaiver": "owner approved launch with current photos on 2026-12-08; own Budapest photos added, GYG gallery photos to follow",
   "checked": "2026-12-08",
   "criteria": [
     {
@@ -50,9 +50,19 @@
       },
       "photos": [
         {
-          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
-          "alt": "Hungarian Parliament on the Danube in Budapest",
-          "own": false
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp",
+          "alt": "Hungarian Parliament across the Danube in Budapest",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-chain-bridge-buda-castle-night.webp",
+          "alt": "Chain Bridge and Buda Castle lit up at night",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-liberty-bridge.webp",
+          "alt": "Green Liberty Bridge over the Danube in Budapest",
+          "own": true
         }
       ],
       "price": {
@@ -150,9 +160,19 @@
       },
       "photos": [
         {
-          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
-          "alt": "Fisherman's Bastion above the Danube in Budapest",
-          "own": false
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-fishermans-bastion.webp",
+          "alt": "Fisherman's Bastion on Castle Hill in Budapest on a cloudy day",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-saint-gellert-statue-view.webp",
+          "alt": "Saint Gellért statue looking over the Danube and Elisabeth Bridge",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-elisabeth-bridge-from-gellert-hill.webp",
+          "alt": "Elisabeth Bridge seen from Gellért Hill",
+          "own": true
         }
       ],
       "price": {
@@ -256,9 +276,19 @@
       },
       "photos": [
         {
-          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
-          "alt": "Chain Bridge and Buda Castle in Budapest",
-          "own": false
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-elisabeth-bridge-by-car.webp",
+          "alt": "Driving over Elisabeth Bridge at dusk",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-advent-drone-show-buda-castle.webp",
+          "alt": "Advent drone show of candles above Buda Castle and the Chain Bridge",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-elisabeth-bridge-traffic.webp",
+          "alt": "Traffic crossing Elisabeth Bridge towards Pest",
+          "own": true
         }
       ],
       "price": {
@@ -351,9 +381,14 @@
       },
       "photos": [
         {
-          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
-          "alt": "St Stephen's Basilica in Budapest",
-          "own": false
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-st-stephens-basilica-christmas-market.webp",
+          "alt": "Christmas market entrance in front of St Stephen's Basilica",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-buffet-nokedli-porkolt.webp",
+          "alt": "Hungarian buffet with nokedli dumplings and pörkölt stew",
+          "own": true
         }
       ],
       "price": {
@@ -446,9 +481,14 @@
       },
       "photos": [
         {
-          "src": "/images/14-grid-night-cruises-bffd9e81.webp",
-          "alt": "Heroes' Square in Budapest",
-          "own": false
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-parliament-riverride-amphibious-bus.webp",
+          "alt": "Amphibious bus on the Danube in front of the Hungarian Parliament",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp",
+          "alt": "Hungarian Parliament across the Danube in Budapest",
+          "own": true
         }
       ],
       "price": {

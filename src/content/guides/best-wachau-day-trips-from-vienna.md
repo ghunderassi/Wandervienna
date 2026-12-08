@@ -24,7 +24,7 @@ related:
     image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp
   - title: Best Budapest Day Trips from Vienna
     href: /best-budapest-day-trips-from-vienna
-    image: /images/14-grid-night-cruises-bffd9e81.webp
+    image: /images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp
   - title: Best Vienna Woods Tours
     href: /best-vienna-woods-tours
     image: /images/untitled-design-18-30721905.webp

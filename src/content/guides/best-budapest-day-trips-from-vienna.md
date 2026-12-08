@@ -2,11 +2,11 @@
 title: 'Best Budapest Day Trips from Vienna: 5 Tours Ranked'
 seoTitle: 'Best Budapest Day Trips from Vienna: 5 Tours Ranked'
 description: Is Budapest worth a day trip from Vienna? 5 tours ranked on price, time in Budapest, pickup and ratings, plus how to make 6 hours on the road count.
-ogImage: /images/14-grid-night-cruises-bffd9e81.webp
+ogImage: /images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp
 datePublished: '2026-12-08'
 dateModified: '2026-12-08'
-hero: /images/14-grid-night-cruises-bffd9e81.webp
-heroAlt: Budapest by night along the Danube
+hero: /images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp
+heroAlt: Hungarian Parliament across the Danube in Budapest
 author: Balázs Sipos
 cards: best-budapest-day-trips-from-vienna
 related:
@@ -75,5 +75,13 @@ Every tour got a score from 1 to 10 on five criteria. The overall score is the w
 ## Train or tour?
 
 Direct trains from Vienna to Budapest take about 2 hours 40 minutes and arrive at Keleti station in Pest. That is about the same time as a tour minibus, and you can walk around and read on the way. On your own, though, you lose time getting between Pest and the Buda viewpoints, which the tours drive you up to. Take the train if you want to wander at your own pace; take a tour if you want to see both sides of the river with a guide in one day.
+
+## Budapest in December
+
+If your day trip falls in Advent, stay for the evening if your tour allows it. The Christmas market in front of St Stephen's Basilica is in Pest, a short walk from where most tours stop, and the river is lit up after dark.
+
+<figure><img src="/images/best-budapest-day-trips-from-vienna/budapest-st-stephens-basilica-christmas-market.webp" alt="Christmas market entrance in front of St Stephen's Basilica"><figcaption>The Christmas market at St Stephen's Basilica.</figcaption></figure>
+
+<figure><img src="/images/best-budapest-day-trips-from-vienna/budapest-advent-drone-show-buda-castle.webp" alt="Advent drone show of candles above Buda Castle and the Chain Bridge"><figcaption>An Advent drone show above Buda Castle and the Chain Bridge.</figcaption></figure>
 
 {{faq}}

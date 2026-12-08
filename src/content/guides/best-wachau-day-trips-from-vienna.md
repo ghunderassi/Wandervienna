@@ -102,7 +102,7 @@ Every tour got a score from 1 to 10 on five criteria. The overall score is the w
 
 ## Dürnstein: how to spend your free time
 
-Almost every tour on this list stops in Dürnstein, usually for 45 minutes to 2 hours. The village is small enough to see on foot in that time, if you know where to go.
+Almost every tour on this list stops in Dürnstein, usually for 45 minutes to 2 hours. The village is small enough to see on foot in that time, if you know where to go. Lucija and I walked it on a foggy winter day; the photos below are ours.
 
 <figure><img src="/images/best-wachau-day-trips-from-vienna/durnstein-castle-ruin-top-foggy-valley.webp" alt="Stone walls on top of Dürnstein castle ruin above the foggy Danube valley"><figcaption>The top of the castle ruin, where Richard the Lionheart was held captive.</figcaption></figure>
 

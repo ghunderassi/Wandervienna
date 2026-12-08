@@ -2,11 +2,11 @@
 title: 'Vienna Christmas Markets 2026: Dates, Prices & Best Tours'
 seoTitle: 'Vienna Christmas Markets 2026: Dates, Prices & Best Tours'
 description: All 13 Vienna Christmas markets for 2026 with dates, hours, punch prices and mug deposits, plus 8 Christmas market tours ranked on price and extras.
-ogImage: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
+ogImage: /images/vienna-christmas-markets/rathausplatz-christmas-market-crowd-tree-night.webp
 datePublished: '2026-12-08'
 dateModified: '2026-12-08'
-hero: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
-heroAlt: Schönbrunn Palace courtyard, home of Vienna's palace Christmas market
+hero: /images/vienna-christmas-markets/rathausplatz-christmas-market-crowd-tree-night.webp
+heroAlt: Crowds and the giant Christmas tree at the Rathausplatz Christmas market at night
 author: Balázs Sipos
 cards: vienna-christmas-markets
 related:
@@ -73,6 +73,18 @@ Entry to every market is free. Punch prices are for a standard punch or Glühwei
 | **Türkenschanzpark** (18th) | 13 Nov to 23 Dec | Mon to Fri 15:00 to 21:00, weekends 12:00 to 21:00 | €4 / €2 | Cheapest punch, local feel |
 
 **Christmas Eve and after:** on 24 December most markets that are still open close in the afternoon (Rathausplatz at 18:30, the Belvedere at 17:00, Schönbrunn, Stephansplatz and Maria-Theresien-Platz at 16:00). If you are in Vienna between Christmas and New Year, go to **Schönbrunn**, the **Belvedere** (until 31 December) or the **Prater winter market**, which stays open until 2:00 on New Year's Eve.
+
+## Rathausplatz at night
+
+The Wiener Christkindlmarkt on Rathausplatz is the one most people picture: a giant tree next to the City Hall tower, lit-up trees in the park, and the Burgtheater glowing across the Ring. It is also the busiest market in the city, especially on weekend evenings. The photos below are mine.
+
+<figure><img src="/images/vienna-christmas-markets/rathausplatz-christmas-tree-city-hall-tower.webp" alt="Giant Christmas tree next to the Vienna City Hall tower at the Rathausplatz market"><figcaption>The tree next to the City Hall tower.</figcaption></figure>
+
+<figure><img src="/images/vienna-christmas-markets/rathausplatz-christmas-tree-stalls-crowd.webp" alt="Crowds walking between the stalls towards the Christmas tree on Rathausplatz"><figcaption>The main lane towards the tree, on a busy evening.</figcaption></figure>
+
+<figure><img src="/images/vienna-christmas-markets/rathausplatz-crowd-burgtheater-view.webp" alt="Crowds at the Rathausplatz Christmas market with the lit Burgtheater behind"><figcaption>Looking back to the Burgtheater across the Ring.</figcaption></figure>
+
+<figure><img src="/images/vienna-christmas-markets/rathausplatz-entrance-light-trees-reindeer.webp" alt="Lit-up trees and a reindeer light wall at the entrance of the Rathausplatz Christmas market"><figcaption>Lit-up trees and reindeer lights at the park entrance.</figcaption></figure>
 
 ## Which market should you visit?
 

@@ -12,7 +12,7 @@ cards: best-wachau-day-trips-from-vienna
 related:
   - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
     href: /vienna-christmas-markets
-    image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
+    image: /images/vienna-christmas-markets/rathausplatz-christmas-market-crowd-tree-night.webp
   - title: 5 Best Vienna to Hallstatt Day Trip Tours
     href: /vienna-to-hallstatt-day-trip
     image: /images/hero-e2e3cd5f.webp

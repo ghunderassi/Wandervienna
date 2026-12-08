@@ -2,11 +2,11 @@
 title: 'Best Wachau Valley Day Trips from Vienna: 7 Tours Ranked'
 seoTitle: 'Best Wachau Valley Day Trips from Vienna: 7 Tours Ranked'
 description: Melk Abbey, Dürnstein, wine or a Danube boat? 7 Wachau day trips from Vienna ranked on price, sights, group size and ratings, with the season trap explained.
-ogImage: /images/best-wachau-day-trips-from-vienna/melk-abbey-from-a1-motorway.webp
+ogImage: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp
 datePublished: '2026-12-08'
 dateModified: '2026-12-08'
-hero: /images/best-wachau-day-trips-from-vienna/melk-abbey-from-a1-motorway.webp
-heroAlt: Melk Abbey above the town of Melk, seen from the A1 motorway
+hero: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp
+heroAlt: Dürnstein rooftops and the blue abbey tower on the Danube in the Wachau Valley
 author: Balázs Sipos
 cards: best-wachau-day-trips-from-vienna
 related:
@@ -90,6 +90,19 @@ Every tour got a score from 1 to 10 on five criteria. The overall score is the w
 - **A family or group of 4 to 6:** [private minivan](#private-minivan), one price for everyone.
 - **Lowest price:** [D&D coach tour](#dd-premium), but budget for the abbey ticket.
 - **A slow Sunday on the river (May to October):** [DDSG cruise](#ddsg-cruise), meals included.
+
+## Dürnstein: how to spend your free time
+
+Almost every tour on this list stops in Dürnstein, usually for 45 minutes to 2 hours. The village is small enough to see on foot in that time, if you know where to go.
+
+<figure><img src="/images/best-wachau-day-trips-from-vienna/durnstein-castle-ruin-top-foggy-valley.webp" alt="Stone walls on top of Dürnstein castle ruin above the foggy Danube valley"><figcaption>The top of the castle ruin, where Richard the Lionheart was held captive.</figcaption></figure>
+
+- **The castle ruin.** A steep footpath climbs from the edge of the old town to the ruin where, according to legend, England's Richard the Lionheart was imprisoned. The view over the rooftops, the blue abbey tower and the Danube is the best in the valley. Only go up if you have at least an hour and good shoes: the last part is over rock.
+- **The blue abbey tower.** Dürnstein Abbey's blue and white baroque tower is the symbol of the Wachau. Walk through the baroque gateway into the courtyard, then down to the terrace by the river.
+- **The main lane and the Altes Rathaus.** Cobbled lanes, stone stairways and an arcaded old town hall courtyard, with the town gate at each end.
+- **Apricots and wine.** The Wachau is famous for its apricots (Marillen). Wieser Wachau, a distillery shop in the village, offers free samples and free water refills, and in winter sells hot apricot punch to go for €4.
+
+<figure><img src="/images/best-wachau-day-trips-from-vienna/durnstein-wieser-wachau-free-samples.webp" alt="Wieser Wachau distillery shop in Dürnstein offering free samples, free water and apricot punch to go"><figcaption>Free samples, free water and apricot punch to go in Dürnstein.</figcaption></figure>
 
 ## Doing the Wachau on your own
 

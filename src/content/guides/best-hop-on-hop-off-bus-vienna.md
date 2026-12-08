@@ -10,6 +10,9 @@ heroAlt: Vienna Sightseeing hop-on hop-off bus at the State Opera stop
 author: Lucija Kranjec
 cards: best-hop-on-hop-off-bus-vienna
 related:
+  - title: 'Schönbrunn Zoo & Palm House: Tickets and Prices'
+    href: /schonbrunn-zoo-palm-house
+    image: /images/schonbrunn-zoo-palm-house/palm-house-schonbrunn-exterior-winter.webp
   - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
     href: /vienna-christmas-markets
     image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
@@ -194,7 +197,7 @@ Both companies start at the State Opera and share the Ringstrasse sights: Hofbur
 - **Vienna Sightseeing Blue:** Prater, KunstHausWien, Danube Tower, UNO City, about 2 hours.
 - **Vienna Sightseeing Green:** Grinzing and Cobenzl in the wine hills, summer only.
 
-**Worth the hop-off:** Schönbrunn (give it at least 2 hours with the gardens), the Hofburg and Heldenplatz, the Kunsthistorisches Museum, the Prater for the Riesenrad, and Belvedere for Klimt. The stops sit right at the entrances, so you do not lose time walking.
+**Worth the hop-off:** Schönbrunn (give it at least 2 hours with the gardens, a full day with the [zoo and the Palm House](/schonbrunn-zoo-palm-house)), the Hofburg and Heldenplatz, the Kunsthistorisches Museum, the Prater for the Riesenrad, and Belvedere for Klimt. The stops sit right at the entrances, so you do not lose time walking.
 
 <figure><img src="/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp" alt="Flowerbeds and a fountain in the Schönbrunn Palace gardens"><figcaption>The Schönbrunn gardens are free to walk; the palace needs a ticket.</figcaption></figure>
 

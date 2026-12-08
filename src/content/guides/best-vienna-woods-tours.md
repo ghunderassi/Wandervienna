@@ -18,7 +18,7 @@ related:
     image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp
   - title: Best Budapest Day Trips from Vienna
     href: /best-budapest-day-trips-from-vienna
-    image: /images/14-grid-night-cruises-bffd9e81.webp
+    image: /images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp
 faq:
   - q: What is the best Vienna Woods tour?
     a: The half-day Vienna Woods tour with the Seegrotte underground lake and wine tasting ranks #1 (8.45 out of 10). For about €110 it includes the boat ride on the underground lake and a tasting of 3 wines with snacks in Gumpoldskirchen, and 310 reviews average 4.7.

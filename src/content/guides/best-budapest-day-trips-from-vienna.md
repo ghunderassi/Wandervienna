@@ -2,11 +2,11 @@
 title: 'Best Budapest Day Trips from Vienna: 5 Tours Ranked'
 seoTitle: 'Best Budapest Day Trips from Vienna: 5 Tours Ranked'
 description: Is Budapest worth a day trip from Vienna? 5 tours ranked on price, time in Budapest, pickup and ratings, plus how to make 6 hours on the road count.
-ogImage: /images/14-grid-night-cruises-bffd9e81.webp
+ogImage: /images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp
 datePublished: '2026-12-08'
 dateModified: '2026-12-08'
-hero: /images/14-grid-night-cruises-bffd9e81.webp
-heroAlt: Budapest by night along the Danube
+hero: /images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp
+heroAlt: Hungarian Parliament across the Danube in Budapest
 author: Balázs Sipos
 cards: best-budapest-day-trips-from-vienna
 related:
@@ -32,6 +32,8 @@ faq:
     a: Hungary is in Schengen, so there are usually no border checks, but you must carry a valid passport or EU ID card.
   - q: Which currency do they use in Budapest?
     a: The Hungarian forint (HUF). Cards are accepted almost everywhere, so you rarely need cash for a day trip.
+  - q: Can I see the Budapest Christmas markets on a day trip from Vienna?
+    a: Yes. The two main markets, at St Stephen's Basilica and Vörösmarty Square, run from mid-November to the end of December and are free to enter. Both are in central Pest, so you can visit them in a tour's free time. Stay into the evening to see the lights and the Basilica light show from 17:30.
 ---
 
 If you have one day for Budapest, book the **[€186 two-capitals day trip with pickup at your door](#goat-two-capitals)**. It wins our ranking because it turns the long drive into sightseeing with a stop in Bratislava, includes snacks and a tasting, and is the best-rated tour on this page by far. You can even end the day in Budapest with your luggage.
@@ -75,5 +77,33 @@ Every tour got a score from 1 to 10 on five criteria. The overall score is the w
 ## Train or tour?
 
 Direct trains from Vienna to Budapest take about 2 hours 40 minutes and arrive at Keleti station in Pest. That is about the same time as a tour minibus, and you can walk around and read on the way. On your own, though, you lose time getting between Pest and the Buda viewpoints, which the tours drive you up to. Take the train if you want to wander at your own pace; take a tour if you want to see both sides of the river with a guide in one day.
+
+## Budapest in December: Christmas markets and drone shows
+
+Advent is the best time of year for a Budapest day trip. It gets dark around 4 pm, and that is when the city looks its best: the bridges are lit, the markets are busy and there are free light shows on both sides of the river. If you can, pick a tour that lets you stay into the evening, or one that ends in Budapest.
+
+<figure><img src="/images/best-budapest-day-trips-from-vienna/budapest-st-stephens-basilica-christmas-market.webp" alt="Christmas market entrance in front of St Stephen's Basilica"><figcaption>The entrance to the Christmas market at St Stephen's Basilica.</figcaption></figure>
+
+**The two big markets are in Pest, a few minutes' walk apart:**
+
+| | St Stephen's Basilica | Vörösmarty Square |
+| --- | --- | --- |
+| 2026 dates | 13 Nov to 1 Jan | 13 Nov to 31 Dec |
+| Opening hours | 11:00 to 22:00 (Fri, Sat to 23:00) | 11:00 to 21:00 (Fri, Sat to 22:00) |
+| Free extra | Light show on the Basilica front from 17:30, every 30 minutes | Chimney cake and mulled wine stalls |
+| Entry | Free | Free |
+
+On the Buda side, there is a smaller Advent market on Holy Trinity Square next to Matthias Church (27 Nov to 3 Jan), a few steps from Fisherman's Bastion, where most of the tours above stop anyway.
+
+**The free light and drone shows at Buda Castle.** In Advent the front of the Hungarian National Gallery in Buda Castle is lit up with a light painting show, and on some Advent evenings hundreds of drones draw Christmas figures in the sky above the castle and the Chain Bridge. Both are free. The best views are from the Pest riverbank opposite the Chain Bridge, or from an evening Danube cruise. The drone shows only run on certain evenings and can be cancelled in wind or fog, so check the dates before you go.
+
+<figure><img src="/images/best-budapest-day-trips-from-vienna/budapest-advent-drone-show-chain-bridge-river.webp" alt="Advent drone show above the Chain Bridge and Buda Castle, with a river boat on the Danube"><figcaption>An Advent drone show above Buda Castle and the Chain Bridge, seen from the Pest side.</figcaption></figure>
+
+<figure><img src="/images/best-budapest-day-trips-from-vienna/budapest-advent-drone-show-buda-castle.webp" alt="Advent drone show of candles above Buda Castle and the Chain Bridge"><figcaption>Advent candles drawn by drones above Buda Castle.</figcaption></figure>
+
+**Tips for a December day trip:**
+- Spend your free time at St Stephen's Basilica or Vörösmarty Square. Both are in central Pest, close to where most tours stop.
+- Markets take cards, but bring a few thousand forints for small stalls.
+- On 24 December the Basilica market closes at 15:00, so avoid that day.
 
 {{faq}}

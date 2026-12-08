@@ -37,13 +37,13 @@ faq:
     a: No. The Palmenhaus brasserie and the Butterfly House are in the Burggarten by the Hofburg in the city centre. The Great Palm House is in the Schönbrunn Palace park in the 13th district.
   - q: How long do you need for the zoo and the Palm House?
     a: Plan 3 to 4 hours for the zoo and 45 minutes to an hour for the Palm House. Add 30 minutes for the Desert House. In winter start by 12:00, because the zoo closes at 16:30.
-  - q: Does the Vienna PASS include Schönbrunn Zoo?
-    a: Yes, the zoo and Schönbrunn Palace are included, with fast-track entry to the Gloriette and the maze. The Palm House is not listed, so budget €9 for it.
+  - q: Does the Vienna PASS include Schönbrunn Zoo and the Palm House?
+    a: Yes. The zoo, the Palm House and Schönbrunn Palace are all included, with fast-track entry to the Gloriette and the maze. At the Palm House, show the pass at the ticket desk.
 ---
 
-If you want the zoo and the Palm House in one day, buy the **€38 combined ticket at the gate** (zoo, Palm House and Desert House), and book the **[€14 guided palace and gardens tour](#palace-gardens-tour)** for the morning. The tour is the cheapest way to add the palace, the zoo and the glasshouses are a 15-minute walk away through the park, and in winter it gets you inside before the zoo closes at 16:30.
+If you want the zoo and the Palm House in one day, buy the **€38 combined ticket at the gate** (zoo, Palm House and Desert House), and book the **[€14 guided palace and gardens tour](#palace-gardens-tour)** for the morning. The tour is the cheapest way to add the palace, the zoo and the glasshouses are a 15-minute walk away through the park, and in winter it gets you inside before the zoo closes at 16:30. Doing more sights that week? The [Vienna PASS](#vienna-pass) covers the zoo, the Palm House and the palace in one booking.
 
-My photos on this page are from the Great Palm House in Advent, when the palms are underplanted with poinsettias, amaryllis and cyclamen. Below are 7 bookable ways to build your Schönbrunn day, from a €9 park train to an €84 evening of lights and opera. In Vienna for the markets? See my [Vienna Christmas markets guide](/vienna-christmas-markets), or get out to Schönbrunn by [hop-on hop-off bus](/best-hop-on-hop-off-bus-vienna).
+Lucija and I spent a winter day at Schönbrunn together, and my photos on this page are from the Great Palm House in Advent, when the palms are underplanted with poinsettias, amaryllis and cyclamen. Below are 7 bookable ways to build your Schönbrunn day, from a €9 park train to an €84 evening of lights and opera. In Vienna for the markets? See my [Vienna Christmas markets guide](/vienna-christmas-markets), or get out to Schönbrunn by [hop-on hop-off bus](/best-hop-on-hop-off-bus-vienna).
 
 {{hero-list}}
 
@@ -65,7 +65,7 @@ These three are run separately, so each has its own ticket. The combined ticket 
 | Winter Pass (palace + zoo + Palm House + Desert House) | €69 | | 3 November to 26 March, palace at a set time |
 | Zoo annual ticket | €71 | €40 | Includes the Desert House |
 
-**What the combined ticket saves:** €9 per adult compared with buying the three separately (€48). With the [Vienna City Card](#vienna-city-card) the zoo alone is €25, and the [Vienna PASS](#vienna-pass) includes the zoo but not the Palm House.
+**What the combined ticket saves:** €9 per adult compared with buying the three separately (€48). With the [Vienna City Card](#vienna-city-card) the zoo alone is €25, and the [Vienna PASS](#vienna-pass) includes the zoo, the Palm House and the palace.
 
 ## Winter opening hours
 
@@ -85,7 +85,9 @@ Emperor Franz Joseph had the Palm House built in 1882. It is 111 metres long, wi
 
 <figure><img src="/images/schonbrunn-zoo-palm-house/palm-house-poinsettias-red-pink.webp" alt="Red, pink and marbled poinsettias in the Schönbrunn Palm House" loading="lazy" width="1050" height="1400"><figcaption>Poinsettias in red, pink and marbled white along the paths.</figcaption></figure>
 
-In Advent the glasshouse is the warmest place in the park, and the gardeners fill the beds with poinsettias in every shade, pots of amaryllis and cyclamen. A bench by the information board in the central pavilion, between a brass urn of poinsettias and the palms, is the spot for a group photo. The whole house takes 45 minutes to an hour at a slow pace.
+In Advent the glasshouse is the warmest place in the park, and the gardeners fill the beds with poinsettias in every shade, pots of amaryllis and cyclamen. A bench by the information board in the central pavilion, between a brass urn of poinsettias and the palms, is the spot for a group photo.
+
+<figure><img src="/images/schonbrunn-zoo-palm-house/palm-house-central-pavilion-poinsettias-group.webp" alt="Three visitors on a bench by the Great Palm House information board, surrounded by poinsettias" loading="lazy" width="1400" height="1050"><figcaption>Our group photo by the information board in the central pavilion.</figcaption></figure> The whole house takes 45 minutes to an hour at a slow pace.
 
 <figure><img src="/images/schonbrunn-zoo-palm-house/palm-house-cyclamen.webp" alt="Pink and white cyclamen in a bed in the Schönbrunn Palm House" loading="lazy" width="1050" height="1400"><figcaption>Cyclamen in the cooler wing.</figcaption></figure>
 
@@ -112,7 +114,7 @@ The Desert House stands next to the Palm House and belongs to the zoo. Inside ar
 
 - **The palace as well as the zoo and Palm House:** [Palace and gardens tour](#palace-gardens-tour), our #1, plus the €38 combined ticket at the gate.
 - **With small kids or in the cold:** [Panorama train / Christmas Express](#panorama-train).
-- **Zoo, palace and several more sights in 1 to 3 days:** [Vienna PASS](#vienna-pass).
+- **Zoo, Palm House, palace and more sights on one ticket:** [Vienna PASS](#vienna-pass).
 - **A December evening:** [Christmas bus tour and Imperial Lights](#christmas-lights-bus), or for couples the [lights and concert](#lights-concert).
 - **Staying a few days on a budget:** [Vienna City Card](#vienna-city-card).
 - **Zoo prepaid with free cancellation:** [zoo ticket](#zoo-ticket-viator).

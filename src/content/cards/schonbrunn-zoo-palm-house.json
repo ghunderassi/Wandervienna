@@ -146,6 +146,111 @@
       "tested": false
     },
     {
+      "id": "vienna-pass",
+      "title": "Vienna PASS: 85+ Attractions incl. Schönbrunn Zoo & Palm House",
+      "kicker": "Best for big sightseeing days",
+      "operator": "Vienna PASS",
+      "summary": "Zoo, Palm House, palace, Gloriette and maze plus hop-on hop-off buses from €109",
+      "scores": {
+        "value": 6,
+        "sights": 9,
+        "ease": 8,
+        "winter": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-schonbrunn-palace.webp",
+          "alt": "Schönbrunn Palace seen from the upper deck of a sightseeing bus",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-stop-staatsoper.webp",
+          "alt": "Hop-on hop-off bus stop by the Vienna State Opera",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 109,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 3258,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🐼",
+          "label": "Zoo + Palm House",
+          "detail": "Schönbrunn Zoo (normally €30) and the Palm House (normally €9) are both included. At the Palm House, show the pass at the ticket desk for a standard ticket."
+        },
+        {
+          "icon": "🏰",
+          "label": "Palace included",
+          "detail": "Schönbrunn Palace is included; book your palace time slot online first."
+        },
+        {
+          "icon": "🌳",
+          "label": "Gloriette & maze",
+          "detail": "Gloriette, maze, Privy Garden and Orangery Garden come with fast-track entry."
+        },
+        {
+          "icon": "🚌",
+          "label": "Hop-on hop-off",
+          "detail": "Unlimited rides on up to 4 bus routes, which include a Schönbrunn stop."
+        },
+        {
+          "icon": "🎡",
+          "label": "85+ attractions",
+          "detail": "Also the Giant Ferris Wheel, Belvedere, Kunsthistorisches Museum, Albertina, Hofburg and more, each once."
+        },
+        {
+          "icon": "📱",
+          "label": "Digital pass",
+          "detail": "Starts on first use, shown on your phone. Service centre at Opernring 3 to 5, daily 9:00 to 18:00."
+        },
+        {
+          "icon": "👶",
+          "label": "Kids under 6 free",
+          "detail": "Children under 6 go free with an adult pass holder; ages 6 to 18 need the junior pass."
+        }
+      ],
+      "pick": "You will do the zoo and the palace plus two or three other paid sights in the same days, and want the bus between them.",
+      "skip": "Your plan is the zoo and the Palm House only; the €38 combined ticket at the gate is cheaper, and it adds the Desert House.",
+      "why": "<p>The only option here that pays for the zoo, the Palm House and the palace in one go, and it adds the buses that get you out to Schönbrunn. Those three alone come to about €67 at the gate, so the €109 pass pays off once you add a second big sight such as the Giant Ferris Wheel or the Belvedere.</p>",
+      "questions": [
+        {
+          "q": "Is the Palm House included?",
+          "a": "Yes. Show the pass at the Palm House ticket desk and you get a standard entry ticket."
+        },
+        {
+          "q": "Is Schönbrunn Zoo included?",
+          "a": "Yes, one visit."
+        },
+        {
+          "q": "Do I need to book the palace?",
+          "a": "Yes, book a time slot online for Schönbrunn Palace before you go."
+        },
+        {
+          "q": "When does it start?",
+          "a": "On first use, not on the day you buy it."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
       "id": "panorama-train",
       "title": "Schönbrunn Panorama Train (Christmas Express in winter)",
       "kicker": "Best for kids & cold days",
@@ -246,111 +351,6 @@
         {
           "q": "How long is the ticket valid?",
           "a": "One full day from your first ride."
-        }
-      ],
-      "tested": false
-    },
-    {
-      "id": "vienna-pass",
-      "title": "Vienna PASS: 85+ Attractions incl. Schönbrunn Zoo",
-      "kicker": "Best for big sightseeing days",
-      "operator": "Vienna PASS",
-      "summary": "Zoo, palace, Gloriette and maze plus hop-on hop-off buses from €109",
-      "scores": {
-        "value": 6,
-        "sights": 8,
-        "ease": 8,
-        "winter": 7,
-        "ratings": 8
-      },
-      "photos": [
-        {
-          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-schonbrunn-palace.webp",
-          "alt": "Schönbrunn Palace seen from the upper deck of a sightseeing bus",
-          "own": false
-        },
-        {
-          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-stop-staatsoper.webp",
-          "alt": "Hop-on hop-off bus stop by the Vienna State Opera",
-          "own": false
-        }
-      ],
-      "price": {
-        "from": 109,
-        "currency": "EUR",
-        "unit": "adult"
-      },
-      "book": {
-        "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
-      },
-      "ratings": [
-        {
-          "site": "GetYourGuide",
-          "score": 4.4,
-          "count": 3258,
-          "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
-        }
-      ],
-      "pills": [
-        {
-          "icon": "🐼",
-          "label": "Zoo included",
-          "detail": "Schönbrunn Zoo, normally €30 for adults, is one of the included attractions."
-        },
-        {
-          "icon": "🏰",
-          "label": "Palace included",
-          "detail": "Schönbrunn Palace is included; book your palace time slot online first."
-        },
-        {
-          "icon": "🌳",
-          "label": "Gloriette & maze",
-          "detail": "Gloriette, maze, Privy Garden and Orangery Garden come with fast-track entry."
-        },
-        {
-          "icon": "🚌",
-          "label": "Hop-on hop-off",
-          "detail": "Unlimited rides on up to 4 bus routes, which include a Schönbrunn stop."
-        },
-        {
-          "icon": "🎡",
-          "label": "85+ attractions",
-          "detail": "Also the Giant Ferris Wheel, Belvedere, Kunsthistorisches Museum, Albertina, Hofburg and more, each once."
-        },
-        {
-          "icon": "📱",
-          "label": "Digital pass",
-          "detail": "Starts on first use, shown on your phone. Service centre at Opernring 3 to 5, daily 9:00 to 18:00."
-        },
-        {
-          "icon": "👶",
-          "label": "Kids under 6 free",
-          "detail": "Children under 6 go free with an adult pass holder; ages 6 to 18 need the junior pass."
-        }
-      ],
-      "pick": "You will do the zoo and the palace plus two or three other paid sights in the same days, and want the bus between them.",
-      "skip": "Your plan is the zoo and the Palm House only; the €38 combined ticket at the gate is far cheaper, and the Palm House is not on the pass.",
-      "why": "<p>The only pass here that pays for the zoo and the palace in one go, and it adds the buses that get you out to Schönbrunn. It pays off only if you fill the day: zoo (€30) and palace alone do not cover €109.</p>",
-      "questions": [
-        {
-          "q": "Is the Palm House included?",
-          "a": "It is not listed by name, so plan to pay €9 at the Palm House door."
-        },
-        {
-          "q": "Is Schönbrunn Zoo included?",
-          "a": "Yes, one visit."
-        },
-        {
-          "q": "Do I need to book the palace?",
-          "a": "Yes, book a time slot online for Schönbrunn Palace before you go."
-        },
-        {
-          "q": "When does it start?",
-          "a": "On first use, not on the day you buy it."
-        },
-        {
-          "q": "Can I cancel?",
-          "a": "Yes, free up to 24 hours before."
         }
       ],
       "tested": false

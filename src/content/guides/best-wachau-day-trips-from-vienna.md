@@ -22,6 +22,9 @@ related:
   - title: Best Bratislava Day Trips from Vienna
     href: /best-bratislava-day-trips-from-vienna
     image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp
+  - title: Best Budapest Day Trips from Vienna
+    href: /best-budapest-day-trips-from-vienna
+    image: /images/14-grid-night-cruises-bffd9e81.webp
 faq:
   - q: What is the best Wachau day trip from Vienna?
     a: The Vienna Explorer small-group tour with two winery tastings ranks #1 (8.1 out of 10), thanks to a maximum of 8 guests, a Danube boat from May to September and the best ratings. If Melk Abbey's interior is your priority, book the Vienna Sightseeing tour, which includes a guided abbey visit from €119.

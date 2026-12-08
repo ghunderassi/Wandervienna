@@ -19,6 +19,9 @@ related:
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
+  - title: Best Budapest Day Trips from Vienna
+    href: /best-budapest-day-trips-from-vienna
+    image: /images/14-grid-night-cruises-bffd9e81.webp
 faq:
   - q: What is the best Bratislava day trip from Vienna?
     a: The GOAT CE small-group tour via Hainburg and Devín Castle ranks #1 (8.5 out of 10). For about €97 it includes hotel pickup, three castles, about 3 hours of free time in Bratislava, snacks and a small tasting.
@@ -36,7 +39,7 @@ faq:
 
 If it's your first time in Bratislava, book the **[€97 small-group tour with hotel pickup via Hainburg and Devín Castle](#devin-hainburg)**. It wins our ranking because it adds what you can't easily do by train: a walled Austrian border town, Bratislava Castle and the ruins of Devín Castle above the Danube, plus about three hours of free time in the old town. Snacks, water and a small wine or spirits tasting are included.
 
-**Bratislava is one hour from Vienna by train, so the real question is what a tour adds.** Below are all 7 day trips ranked by score and who each suits, from a €66 public bus trip with lunch included to a private guide for your group. Planning more days out? See the best [Wachau Valley and Melk Abbey day trips](/best-wachau-day-trips-from-vienna), or the best [Hallstatt day trips](/vienna-to-hallstatt-day-trip).
+**Bratislava is one hour from Vienna by train, so the real question is what a tour adds.** Below are all 7 day trips ranked by score and who each suits, from a €66 public bus trip with lunch included to a private guide for your group. Planning more days out? See the best [Wachau Valley and Melk Abbey day trips](/best-wachau-day-trips-from-vienna), the best [Hallstatt day trips](/vienna-to-hallstatt-day-trip), or [Budapest in a day](/best-budapest-day-trips-from-vienna).
 
 {{hero-list}}
 
@@ -72,6 +75,7 @@ Every tour got a score from 1 to 10 on five criteria. The overall score is the w
 - **Moving on to Bratislava or its airport:** [one-way private tour](#private-walking).
 - **See the Danube from the water:** [coach there, catamaran back](#speed-boat), best from late March to early November.
 - **Lowest price with a meal:** [Like a Local](#like-a-local).
+- **Bratislava and Budapest in one day:** see the [Budapest day trips](/best-budapest-day-trips-from-vienna), where the top pick stops in both.
 
 ## Getting there by boat: the Twin City Liner
 

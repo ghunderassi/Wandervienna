@@ -10,6 +10,9 @@ heroAlt: Vienna Sightseeing hop-on hop-off bus at the State Opera stop
 author: Lucija Kranjec
 cards: best-hop-on-hop-off-bus-vienna
 related:
+  - title: Best Wine Tastings & Cellar Tours in Vienna
+    href: /best-wine-tasting-vienna
+    image: /images/best-wine-tasting-vienna/schlumberger-cellar-tunnel-oak-barrels.webp
   - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
     href: /vienna-christmas-markets
     image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
@@ -192,7 +195,7 @@ Both companies start at the State Opera and share the Ringstrasse sights: Hofbur
 - **Big Bus Blue (Palace) route:** Belvedere, Hundertwasserhaus and Schönbrunn.
 - **Vienna Sightseeing Yellow:** Schönbrunn and Belvedere on one loop, about 90 minutes.
 - **Vienna Sightseeing Blue:** Prater, KunstHausWien, Danube Tower, UNO City, about 2 hours.
-- **Vienna Sightseeing Green:** Grinzing and Cobenzl in the wine hills, summer only.
+- **Vienna Sightseeing Green:** Grinzing and Cobenzl in the wine hills, summer only. For a tasting, see my [Vienna wine tastings and cellar tours](/best-wine-tasting-vienna).
 
 **Worth the hop-off:** Schönbrunn (give it at least 2 hours with the gardens), the Hofburg and Heldenplatz, the Kunsthistorisches Museum, the Prater for the Riesenrad, and Belvedere for Klimt. The stops sit right at the entrances, so you do not lose time walking.
 

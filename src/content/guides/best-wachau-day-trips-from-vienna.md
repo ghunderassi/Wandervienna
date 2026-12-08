@@ -10,6 +10,9 @@ heroAlt: Dürnstein rooftops and the blue abbey tower on the Danube in the Wacha
 author: Balázs Sipos
 cards: best-wachau-day-trips-from-vienna
 related:
+  - title: Best Wine Tastings & Cellar Tours in Vienna
+    href: /best-wine-tasting-vienna
+    image: /images/best-wine-tasting-vienna/schlumberger-cellar-tunnel-oak-barrels.webp
   - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
     href: /vienna-christmas-markets
     image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
@@ -120,7 +123,7 @@ Almost every tour on this list stops in Dürnstein, usually for 45 minutes to 2 
 
 You can do the valley without a tour, and it is a good option if you like to plan. Trains from Vienna to Melk take about 45 to 60 minutes. Visit the abbey first, then follow the river east to Spitz, Dürnstein and Krems by boat in season or by the regional bus, and take the train back to Vienna from Krems.
 
-**When a tour is the better choice:** if you have one day and want Melk, Dürnstein and a winery without checking timetables, or if you travel outside the boat season, when the bus is the only link along the river. A guided tour also gets you a guide inside the abbey, which is where most of the stories are.
+**When a tour is the better choice:** if you have one day and want Melk, Dürnstein and a winery without checking timetables, or if you travel outside the boat season, when the bus is the only link along the river. A guided tour also gets you a guide inside the abbey, which is where most of the stories are. No time for a full day? Try one of the [wine tastings and cellar tours in Vienna](/best-wine-tasting-vienna) instead.
 
 ## Melk Abbey: what to know before you go
 

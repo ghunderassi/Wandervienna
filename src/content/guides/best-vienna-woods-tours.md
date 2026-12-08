@@ -10,6 +10,9 @@ heroAlt: Vienna Woods tour with the Seegrotte underground lake and wine tasting
 author: Balázs Sipos
 cards: best-vienna-woods-tours
 related:
+  - title: Best Wine Tastings & Cellar Tours in Vienna
+    href: /best-wine-tasting-vienna
+    image: /images/best-wine-tasting-vienna/schlumberger-cellar-tunnel-oak-barrels.webp
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp
@@ -73,6 +76,6 @@ Every tour got a score from 1 to 10 on five criteria. The overall score is the w
 
 ## On your own or with a tour?
 
-The Seegrotte in Hinterbrühl and the wine village of Gumpoldskirchen are both reachable from Vienna by regional train and bus, so you can do it yourself. The catch is linking them: they are in different villages and the connections take planning. On a half-day tour the driver does that for you, and the boat ride and tasting are already paid for.
+The Seegrotte in Hinterbrühl and the wine village of Gumpoldskirchen are both reachable from Vienna by regional train and bus, so you can do it yourself. The catch is linking them: they are in different villages and the connections take planning. On a half-day tour the driver does that for you, and the boat ride and tasting are already paid for. Only have an hour? Vienna has [wine tastings and cellar tours inside the city](/best-wine-tasting-vienna) too, from a €13 glass of Sekt at Schlumberger.
 
 {{faq}}

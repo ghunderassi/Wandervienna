@@ -10,6 +10,9 @@ heroAlt: Schönbrunn Palace courtyard, home of Vienna's palace Christmas market
 author: Balázs Sipos
 cards: vienna-christmas-markets
 related:
+  - title: Best Wine Tastings & Cellar Tours in Vienna
+    href: /best-wine-tasting-vienna
+    image: /images/best-wine-tasting-vienna/schlumberger-cellar-tunnel-oak-barrels.webp
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp

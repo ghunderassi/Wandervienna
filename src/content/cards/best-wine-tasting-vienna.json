@@ -1,0 +1,964 @@
+{
+  "heading": "The ranking: 9 wine cellar tours and tastings in Vienna, scored",
+  "photoWaiver": "owner photos for Schlumberger only; other cards use site photos until gallery photos are added",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Adult price set against what it includes: glasses, food, transport, extra visits."
+    },
+    {
+      "key": "experience",
+      "label": "Cellar & wine experience",
+      "weight": 25,
+      "explain": "Real cellars or wineries, how the wine is made, how many different wines you taste."
+    },
+    {
+      "key": "flex",
+      "label": "Flexibility & time",
+      "weight": 15,
+      "explain": "How easy it is to fit in: start times, days open and how long it takes."
+    },
+    {
+      "key": "ease",
+      "label": "Getting there",
+      "weight": 15,
+      "explain": "Distance from the centre, transport or pickup, and access."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product. Fewer than 50 reviews caps the score at 7."
+    }
+  ],
+  "cards": [
+    {
+      "id": "schlumberger",
+      "title": "Schlumberger Sparkling Wine Cellar Tour with Tasting",
+      "kicker": "Best overall",
+      "operator": "Schlumberger Kellerwelten",
+      "summary": "Historic sparkling wine cellars, audio guide and a glass of Sekt from €13",
+      "scores": {
+        "value": 10,
+        "experience": 8,
+        "flex": 7,
+        "ease": 7,
+        "ratings": 9
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-wine-tasting-vienna/schlumberger-cellar-tunnel-oak-barrels.webp",
+          "alt": "Brick cellar tunnel with oak barrels in the Schlumberger Kellerwelten, Vienna",
+          "own": true
+        },
+        {
+          "src": "/images/best-wine-tasting-vienna/schlumberger-kellerwelten-cellar-entrance-arch.webp",
+          "alt": "Lit Schlumberger Kellerwelten sign over the vaulted cellar bar",
+          "own": true
+        },
+        {
+          "src": "/images/best-wine-tasting-vienna/schlumberger-sparkling-wine-glasses-tasting-table.webp",
+          "alt": "Two glasses of Schlumberger sparkling wine on a tasting table in the cellar",
+          "own": true
+        },
+        {
+          "src": "/images/best-wine-tasting-vienna/schlumberger-sparkling-wine-toast-cellar.webp",
+          "alt": "Toasting with Schlumberger Sekt in the vaulted cellar",
+          "own": true
+        },
+        {
+          "src": "/images/best-wine-tasting-vienna/schlumberger-sekt-glasses-cheers.webp",
+          "alt": "Two glasses of Sekt raised at the Schlumberger tasting bar",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 13,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-schlumberger-wine-cellar-ticket-with-audio-tour-t339816/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 366,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-schlumberger-wine-cellar-ticket-with-audio-tour-t339816/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍾",
+          "label": "Glass of Sekt included",
+          "detail": "The basic ticket includes one glass of Schlumberger Sparkling Brut at the tasting bar. Three-glass sets are offered too: Klassik (Brut, Grüner Veltliner Brut, Rosé Brut), Rosé, or a mix."
+        },
+        {
+          "icon": "🎧",
+          "label": "Audio guide, 8 languages",
+          "detail": "Free audio guide in English, German, Italian, French, Spanish, Russian, Japanese and Chinese. Headphones cost €1 if you have none."
+        },
+        {
+          "icon": "🏛️",
+          "label": "Historic cellar tunnels",
+          "detail": "A maze of brick vaults built by Carl Ritter von Ghega, the engineer of the Semmering railway, with racks of bottles and oak barrels."
+        },
+        {
+          "icon": "🤲",
+          "label": "Riddle a bottle yourself",
+          "detail": "On the way round you can turn bottles in the wooden riddling racks, the step that moves the yeast to the neck."
+        },
+        {
+          "icon": "⏱️",
+          "label": "30 to 60 minutes",
+          "detail": "The audio tour takes about 45 minutes, then you sit at the bar for your glass. Go any time in opening hours; last entry 1 hour before closing."
+        },
+        {
+          "icon": "📅",
+          "label": "Thu to Sat only",
+          "detail": "Open Thursday 16:00 to 20:00, Friday and Saturday 12:00 to 20:00. Closed Sunday to Wednesday."
+        },
+        {
+          "icon": "📍",
+          "label": "Spittelau, 1190",
+          "detail": "Heiligenstädter Straße 39, a short walk from Spittelau (U4, U6) or tram D to Radelmayergasse."
+        },
+        {
+          "icon": "🔞",
+          "label": "16+",
+          "detail": "Not for children under 16. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You want an hour of something different in Vienna on a Thursday to Saturday, like bubbles more than still wine, or are on a budget.",
+      "skip": "You are in Vienna only Sunday to Wednesday, or you want a sit-down tasting with food and a sommelier.",
+      "why": "<p><strong>Why it ranks #1:</strong> nothing else here comes close on value. For €13 you walk the cellars of Austria's best-known Sekt house (Schlumberger goes back to 1842) at your own pace and finish with a glass of Sekt at the bar, and 366 reviews average 4.7.</p><p>Upgrade to a 3-glass set if you are two: you taste the difference between Brut, Rosé and Grüner Veltliner Sekt, which is the point of the visit.</p>",
+      "questions": [
+        {
+          "q": "Is the glass of sparkling wine included?",
+          "a": "Yes. Every ticket includes at least one glass of Schlumberger Sparkling Brut; the 3-glass sets add Rosé, Grüner Veltliner or reserve Sekts."
+        },
+        {
+          "q": "Do I need to book a time?",
+          "a": "No. The self-guided audio tour starts any time in opening hours, Thursday to Saturday. Arrive at least 1 hour before closing."
+        },
+        {
+          "q": "Is there a guided tour in English?",
+          "a": "The regular guided tours are in German, on Friday and Saturday afternoons. In English you use the free audio guide."
+        },
+        {
+          "q": "How cold is the cellar?",
+          "a": "Around 13 to 15°C all year, so bring a layer in summer."
+        },
+        {
+          "q": "How do I get there?",
+          "a": "Take the U4 or U6 to Spittelau and walk a few minutes along Heiligenstädter Straße, or tram D to Radelmayergasse."
+        }
+      ]
+    },
+    {
+      "id": "private-cellar",
+      "title": "Wine Tasting in a Private Wine Cellar",
+      "kicker": "Best cheap still-wine tasting",
+      "operator": "mal anders",
+      "summary": "Viennese wines and local snacks in a private cellar, 30 minutes to 2.5 hours",
+      "scores": {
+        "value": 9,
+        "experience": 7,
+        "flex": 8,
+        "ease": 8,
+        "ratings": 9
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-walking-tour-josefsplatz.webp",
+          "alt": "Josefsplatz in the old town of Vienna, where the inner-city wine cellars lie below the streets",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 19,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-experience-in-a-private-wine-cellar-t179141/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 460,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-experience-in-a-private-wine-cellar-t179141/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍷",
+          "label": "Viennese wines",
+          "detail": "A tasting of local Viennese wines: one glass on the 30-minute visit, 3 or 4 wines on the 45 to 60-minute tasting."
+        },
+        {
+          "icon": "🧀",
+          "label": "Regional snacks",
+          "detail": "Regional delicacies with the wine, such as cheese, cured meat and bread."
+        },
+        {
+          "icon": "🔑",
+          "label": "Private cellar access",
+          "detail": "Entry to a private cellar that is not open to walk-in visitors."
+        },
+        {
+          "icon": "⏱️",
+          "label": "30 min to 2.5 hours",
+          "detail": "Pick the length: a 30-minute self-guided visit, a 45 or 60-minute tasting, or a 2.5-hour tour of 3 hidden cellars with audio guide."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English & German",
+          "detail": "Live host in English and German; audio guide in English and German."
+        },
+        {
+          "icon": "🎧",
+          "label": "Headphones included",
+          "detail": "Headphones are part of the price on the audio-guided options."
+        },
+        {
+          "icon": "🔞",
+          "label": "16+, steps",
+          "detail": "Not for children under 16 or for wheelchair users: the cellar is down stairs. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You want a real Viennese cellar and Viennese wine, not Sekt, for under €20 and can fit in an hour on any day.",
+      "skip": "You need step-free access, or you mainly want sparkling wine.",
+      "why": "<p><strong>Why it ranks #2:</strong> the cheapest way into a private cellar with local wine and snacks, with 460 reviews averaging 4.7. It loses to Schlumberger only on the experience: it is a tasting room, not a working winery.</p>",
+      "questions": [
+        {
+          "q": "How many wines do I taste?",
+          "a": "One glass on the 30-minute visit, 3 or 4 wines on the 45 to 60-minute tasting, depending on the option."
+        },
+        {
+          "q": "Is food included?",
+          "a": "Yes, regional delicacies come with the tasting; guests mention cheese, cured meat and bread."
+        },
+        {
+          "q": "Where do I meet?",
+          "a": "The meeting point depends on the option you book and is shown when you check availability."
+        },
+        {
+          "q": "Can children come?",
+          "a": "No, it is 16+."
+        },
+        {
+          "q": "Is it accessible?",
+          "a": "No. The cellar is reached by stairs and is not suitable for wheelchairs."
+        }
+      ]
+    },
+    {
+      "id": "countryside",
+      "title": "Half-Day Countryside Wine Tour with Meal and Pickup",
+      "kicker": "Best for a real winery visit",
+      "operator": "CW City & Wine",
+      "summary": "2 to 3 family wineries, 8 or 12 glasses and a 2-course meal, hotel pickup",
+      "scores": {
+        "value": 8,
+        "experience": 9,
+        "flex": 5,
+        "ease": 8,
+        "ratings": 9
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-wachau-day-trips-from-vienna/durnstein-riverside-vineyard-fog.webp",
+          "alt": "Vineyard rows on the Danube in Lower Austria in winter",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 115,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/half-day-countryside-wine-tour-from-vienna-t187095/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 692,
+          "url": "https://www.getyourguide.com/vienna-l7/half-day-countryside-wine-tour-from-vienna-t187095/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍷",
+          "label": "8 or 12 glasses",
+          "detail": "Four wines at each family-run winery: 8 glasses at 2 wineries or 12 glasses at 3, depending on the option."
+        },
+        {
+          "icon": "🍽️",
+          "label": "2-course Austrian meal",
+          "detail": "A traditional 2-course lunch or dinner at the last winery, plus snacks and finger food during the tastings."
+        },
+        {
+          "icon": "☕",
+          "label": "Drinks included",
+          "detail": "Water, coffee and soft drinks are included."
+        },
+        {
+          "icon": "🚐",
+          "label": "Hotel pickup",
+          "detail": "Pickup and drop-off at selected central Vienna hotels or set points, in an air-conditioned minibus."
+        },
+        {
+          "icon": "⏱️",
+          "label": "4 to 5.5 hours",
+          "detail": "About 30 minutes each way to the Weinviertel wine region north of Vienna."
+        },
+        {
+          "icon": "👥",
+          "label": "Up to 16 people",
+          "detail": "Small group of up to 16 with a host in English and German. Runs with a minimum of 2."
+        },
+        {
+          "icon": "♿",
+          "label": "Wheelchair accessible",
+          "detail": "Listed as wheelchair accessible. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You want to meet winemakers in their own cellars and have a proper meal, and can give up half a day.",
+      "skip": "You only have an hour or two, or you would rather not leave the city.",
+      "why": "<p><strong>Why it ranks #3:</strong> the most wine and food for the money (up to 12 glasses plus a 2-course meal and pickup for €115) and the most reviews in this list (692, 4.7). It ranks below the city options only because it costs half a day.</p>",
+      "questions": [
+        {
+          "q": "How many wineries do you visit?",
+          "a": "Two or three family-run wineries, depending on the option."
+        },
+        {
+          "q": "Is the meal included?",
+          "a": "Yes, a 2-course traditional Austrian lunch or dinner, plus snacks during the tastings."
+        },
+        {
+          "q": "Where does it go?",
+          "a": "To the Weinviertel wine region, about 30 minutes north of Vienna."
+        },
+        {
+          "q": "Do they pick you up?",
+          "a": "Yes, from selected central Vienna hotels or set pickup points."
+        },
+        {
+          "q": "Can I book alone?",
+          "a": "Yes, but the tour needs 2 guests to run; if not, you get other dates or a full refund."
+        }
+      ]
+    },
+    {
+      "id": "hidden-cellars",
+      "title": "Hidden Wine Cellars Tasting Experience",
+      "kicker": "Best for cellar explorers",
+      "operator": "mal anders",
+      "summary": "Three private cellars below the old town, 3 wines and snacks, 2.5 hours",
+      "scores": {
+        "value": 6,
+        "experience": 9,
+        "flex": 6,
+        "ease": 9,
+        "ratings": 8
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-walking-tour-hofburg-michaelertor.webp",
+          "alt": "Michaelertor of the Hofburg in Vienna old town, near the hidden cellar tour route",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 99,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-hidden-wine-cellars-tasting-experience-t302398/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 191,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-hidden-wine-cellars-tasting-experience-t302398/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🔑",
+          "label": "3 private cellars",
+          "detail": "Entry to 3 private wine cellars that are opened only for this tour."
+        },
+        {
+          "icon": "🍷",
+          "label": "3 local wines",
+          "detail": "One local wine in each cellar, with water."
+        },
+        {
+          "icon": "🥨",
+          "label": "Viennese snacks",
+          "detail": "Regional snacks paired with the wines."
+        },
+        {
+          "icon": "🗣️",
+          "label": "Live guide",
+          "detail": "A guide in English or German who tells the history of the cellars and the old town."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2.5 hours",
+          "detail": "A walking tour between the cellars in the 1st district."
+        },
+        {
+          "icon": "📍",
+          "label": "Stephansplatz",
+          "detail": "Meet at the Alte Feldapotheke, Stephansplatz 8A, next to St. Stephen’s Cathedral."
+        },
+        {
+          "icon": "🪜",
+          "label": "Many steps, 12+",
+          "detail": "Lots of stairs down into the cellars and no lift. Not for children under 12. Free cancellation up to 2 days before."
+        }
+      ],
+      "pick": "You want to see the cellars hidden under the old town and like a guide who tells stories.",
+      "skip": "Wine quantity matters most to you: 3 glasses for €99 is the weakest value here.",
+      "why": "<p><strong>Why it ranks #4:</strong> the most atmospheric city option, with three cellars you cannot enter on your own, starting next to St. Stephen’s. It falls behind on value: €99 for 3 wines and snacks.</p>",
+      "questions": [
+        {
+          "q": "How many wines are included?",
+          "a": "Three local wines, one in each cellar, plus water and snacks."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "At the Alte Feldapotheke, Stephansplatz 8A, beside St. Stephen’s Cathedral."
+        },
+        {
+          "q": "Is there a lot of walking?",
+          "a": "Some walking in the old town and many steps down into the cellars, with no lift."
+        },
+        {
+          "q": "What languages?",
+          "a": "English and German."
+        },
+        {
+          "q": "What is the cancellation policy?",
+          "a": "Free cancellation up to 2 days before."
+        }
+      ]
+    },
+    {
+      "id": "wine-walk",
+      "title": "Vienna Wine Tasting Tour (4 Stops)",
+      "kicker": "Best evening with a local",
+      "operator": "Food Tours Vienna",
+      "summary": "Five glasses at four old-town stops, with a ham tasting",
+      "scores": {
+        "value": 6,
+        "experience": 8,
+        "flex": 6,
+        "ease": 9,
+        "ratings": 8
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-burgtheater-fiaker.webp",
+          "alt": "Fiaker carriage passing the Burgtheater in central Vienna",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 135,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-tour-t186171/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 63,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-tour-t186171/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍷",
+          "label": "5 glasses of wine",
+          "detail": "Five glasses across the stops."
+        },
+        {
+          "icon": "🏠",
+          "label": "4 locations",
+          "detail": "Wine shops, a restaurant and wine cellars in the old town."
+        },
+        {
+          "icon": "🥓",
+          "label": "Ham tasting",
+          "detail": "A tasting of Austrian ham with typical spreads and bread."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2.5 hours",
+          "detail": "A walking tour that ends at Schottengasse 3."
+        },
+        {
+          "icon": "📍",
+          "label": "Lugeck 6",
+          "detail": "Meet at Lugeck 6 in the 1st district, a few minutes from St. Stephen’s."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English & German",
+          "detail": "Live guide in English and German."
+        },
+        {
+          "icon": "🔞",
+          "label": "16+",
+          "detail": "Not for children under 16 or wheelchair users. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You want a guided evening out with wine, food and old-town stories in one go.",
+      "skip": "You are on a budget: the same money buys the countryside tour with a full meal and up to 12 glasses.",
+      "why": "<p><strong>Why it ranks #5:</strong> a well-reviewed (4.8 from 63) mix of wine bar hopping, cellars and Austrian ham. At €135 for 5 glasses it is one of the priciest per glass here.</p>",
+      "questions": [
+        {
+          "q": "How many glasses?",
+          "a": "Five glasses of wine, plus a ham tasting with spreads."
+        },
+        {
+          "q": "Where does it start and end?",
+          "a": "It starts at Lugeck 6 and ends at Schottengasse 3, both in the 1st district."
+        },
+        {
+          "q": "Is it a walking tour?",
+          "a": "Yes, about 2.5 hours on foot between 4 stops."
+        },
+        {
+          "q": "Is it good for families?",
+          "a": "No, it is 16+."
+        },
+        {
+          "q": "What languages?",
+          "a": "English and German."
+        }
+      ]
+    },
+    {
+      "id": "ebike",
+      "title": "Wine Tasting E-Bike Tour to Klosterneuburg",
+      "kicker": "Best active option",
+      "operator": "Pedal Power Vienna",
+      "summary": "E-bike along the Danube, Klosterneuburg Abbey tour and a wine tasting",
+      "scores": {
+        "value": 7,
+        "experience": 7,
+        "flex": 5,
+        "ease": 8,
+        "ratings": 8
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-danube-river-cruise-ships.webp",
+          "alt": "Danube river with cruise ships in Vienna, the route out to Klosterneuburg",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 105,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-e-bike-tour-t418135/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 63,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-e-bike-tour-t418135/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚲",
+          "label": "Guided e-bike ride",
+          "detail": "A guided ride on e-bikes out of the city and along the Danube."
+        },
+        {
+          "icon": "⛪",
+          "label": "Klosterneuburg Abbey",
+          "detail": "A 30-minute guided tour of Stift Klosterneuburg, one of Austria’s oldest wine estates."
+        },
+        {
+          "icon": "🍷",
+          "label": "Wine tasting",
+          "detail": "A wine tasting with explanations, or a selection of juices if you do not drink."
+        },
+        {
+          "icon": "🥪",
+          "label": "Food included",
+          "detail": "Food is included in the price."
+        },
+        {
+          "icon": "⏱️",
+          "label": "4 hours",
+          "detail": "Half a day, with the abbey and tasting stops."
+        },
+        {
+          "icon": "📍",
+          "label": "Bösendorferstraße 5",
+          "detail": "Meet at Pedal Power, Bösendorferstraße 5 in the 1st district."
+        },
+        {
+          "icon": "💪",
+          "label": "12+, need to ride",
+          "detail": "Not for children under 12 or people who cannot ride a bike. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You want to see vineyards and the Danube and not spend the afternoon sitting down.",
+      "skip": "You want to taste a lot of wine: the ride comes first, the tasting second.",
+      "why": "<p><strong>Why it ranks #6:</strong> the only option that gets you out to a working wine estate under your own steam, with food and an abbey tour included. The tasting is a smaller part of the 4 hours.</p>",
+      "questions": [
+        {
+          "q": "Do I need to be fit?",
+          "a": "You need to ride a bike, but the e-bike does most of the work."
+        },
+        {
+          "q": "Where do you taste wine?",
+          "a": "At the Klosterneuburg area, after a guided tour of the abbey."
+        },
+        {
+          "q": "Can I skip the alcohol?",
+          "a": "Yes, a selection of juices is offered instead."
+        },
+        {
+          "q": "Is food included?",
+          "a": "Yes."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "At Pedal Power, Bösendorferstraße 5, 1010 Vienna."
+        }
+      ]
+    },
+    {
+      "id": "austrian-tasting",
+      "title": "Austrian Wine Tasting with Charcuterie",
+      "kicker": "Best sommelier-led tasting",
+      "operator": "Wine Tasting Vienna",
+      "summary": "Six premium Austrian wines with cheese and sausage, max 8 guests",
+      "scores": {
+        "value": 6,
+        "experience": 8,
+        "flex": 6,
+        "ease": 7,
+        "ratings": 7
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-danube-skyline.webp",
+          "alt": "Danube skyline in Vienna seen from the 2nd district side",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 120,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/austrian-wine-tasting-t561133/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 5.0,
+          "count": 39,
+          "url": "https://www.getyourguide.com/vienna-l7/austrian-wine-tasting-t561133/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍷",
+          "label": "6 premium wines",
+          "detail": "Six Austrian quality wines with explanations."
+        },
+        {
+          "icon": "🧀",
+          "label": "Charcuterie platter",
+          "detail": "Regional cheese, sausages and bread, paired with the wines."
+        },
+        {
+          "icon": "💧",
+          "label": "Water included",
+          "detail": "Still water is included."
+        },
+        {
+          "icon": "👥",
+          "label": "Max 8 guests",
+          "detail": "Small group of up to 8."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2 hours",
+          "detail": "A seated tasting."
+        },
+        {
+          "icon": "📍",
+          "label": "Hollandstraße 10",
+          "detail": "Hollandstraße 10 in the 2nd district, a short walk from Schwedenplatz."
+        },
+        {
+          "icon": "🔞",
+          "label": "16+, English",
+          "detail": "Host in English. Not for children under 16. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You want to learn Austrian wine properly from a host, in a small group, and like cheese with it.",
+      "skip": "You want cellars or atmosphere; this is a seated tasting room.",
+      "why": "<p><strong>Why it ranks #7:</strong> a perfect 5.0 and six serious wines with a generous platter. With only 39 reviews and €120 a head, it scores lower on ratings and value.</p>",
+      "questions": [
+        {
+          "q": "How many wines?",
+          "a": "Six Austrian quality wines."
+        },
+        {
+          "q": "Is food included?",
+          "a": "Yes, a platter of regional cheese, sausages and bread, plus still water."
+        },
+        {
+          "q": "How big is the group?",
+          "a": "Up to 8 guests."
+        },
+        {
+          "q": "What language?",
+          "a": "English."
+        },
+        {
+          "q": "Where is it?",
+          "a": "Hollandstraße 10, 1020 Vienna, near Schwedenplatz."
+        }
+      ]
+    },
+    {
+      "id": "abcs",
+      "title": "Taste Austria: The ABCs of Wine",
+      "kicker": "Best beginner class",
+      "operator": "Weinrudi",
+      "summary": "A 2-hour intro to Austrian wine regions and grapes in a wine shop, max 8",
+      "scores": {
+        "value": 7,
+        "experience": 7,
+        "flex": 6,
+        "ease": 6,
+        "ratings": 7
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-wachau-day-trips-from-vienna/durnstein-town-gate-wine-bottle-rack.webp",
+          "alt": "Rack of Austrian wine bottles by a town gate in the Wachau",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 69,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-taste-austria-the-abcs-of-wine-t689049/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 5.0,
+          "count": 24,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-taste-austria-the-abcs-of-wine-t689049/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎓",
+          "label": "Austrian wine basics",
+          "detail": "An introduction to Austrian wine regions and grape varieties."
+        },
+        {
+          "icon": "🍷",
+          "label": "Guided tasting",
+          "detail": "A guided tasting with an expert host."
+        },
+        {
+          "icon": "🍽️",
+          "label": "Food pairing tips",
+          "detail": "Tips on matching Austrian wines with food."
+        },
+        {
+          "icon": "👥",
+          "label": "Max 8 guests",
+          "detail": "Small group of up to 8."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2 hours",
+          "detail": "A seated class."
+        },
+        {
+          "icon": "📍",
+          "label": "Weinrudi, 1020",
+          "detail": "Weinshop Weinrudi, Bruno-Marek-Allee 11, in the Nordbahnviertel (2nd district)."
+        },
+        {
+          "icon": "🔞",
+          "label": "18+",
+          "detail": "Live host in English, Portuguese or German. Adults only. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You know little about Austrian wine and want a relaxed class before you order in Heurigen all week.",
+      "skip": "You are short on time or staying far from the 2nd district.",
+      "why": "<p><strong>Why it ranks #8:</strong> a friendly, small and well-rated (5.0 from 24) wine class for €69. It is a wine shop tasting a little out of the centre, so it scores lower on experience and location.</p>",
+      "questions": [
+        {
+          "q": "Do I need to know about wine?",
+          "a": "No, it is made for beginners."
+        },
+        {
+          "q": "How many people?",
+          "a": "Up to 8."
+        },
+        {
+          "q": "Where is it?",
+          "a": "At Weinrudi, Bruno-Marek-Allee 11, 1020 Vienna."
+        },
+        {
+          "q": "What languages?",
+          "a": "English, Portuguese and German."
+        },
+        {
+          "q": "Is there a minimum age?",
+          "a": "Yes, 18."
+        }
+      ]
+    },
+    {
+      "id": "schonbrunn",
+      "title": "Wine Tasting at Schönbrunn Palace",
+      "kicker": "Best add-on to a palace visit",
+      "operator": "Culture Ticket",
+      "summary": "Five Viennese wines and a cheese snack at the palace restaurant, 1 hour",
+      "scores": {
+        "value": 7,
+        "experience": 6,
+        "flex": 7,
+        "ease": 8,
+        "ratings": 6
+      },
+      "tested": false,
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Schönbrunn Palace gate and courtyard in Vienna",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 49,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-at-schonbrunn-palace-t456109/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.3,
+          "count": 98,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-wine-tasting-at-schonbrunn-palace-t456109/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍷",
+          "label": "5 Viennese wines",
+          "detail": "Five small pours (1/16 litre each) of wine from Vienna’s own vineyards."
+        },
+        {
+          "icon": "🧀",
+          "label": "Heurigen snack",
+          "detail": "A small Viennese Heurigen-style snack with cheese."
+        },
+        {
+          "icon": "📄",
+          "label": "Tasting notes",
+          "detail": "Information material on the wines to take home."
+        },
+        {
+          "icon": "🗣️",
+          "label": "Guided",
+          "detail": "A guided tasting in English or German."
+        },
+        {
+          "icon": "⏱️",
+          "label": "1 hour",
+          "detail": "Easy to fit before or after the palace."
+        },
+        {
+          "icon": "📍",
+          "label": "Schönbrunn",
+          "detail": "At the Joseph II. palace restaurant, Schönbrunner Schloßstraße 47, in the Schönbrunn grounds."
+        },
+        {
+          "icon": "♿",
+          "label": "Accessible, 16+",
+          "detail": "Wheelchair accessible. Not for children under 16. Free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "You are at Schönbrunn anyway and want a glass of Viennese wine before heading back.",
+      "skip": "You want a cellar; this is a restaurant room, and the reviews are the weakest here.",
+      "why": "<p><strong>Why it ranks #9:</strong> handy and accessible, with five Viennese wines and a snack for €49. The setting is a restaurant, not a cellar, and the 4.3 rating is the lowest in this list.</p>",
+      "questions": [
+        {
+          "q": "Is palace entry included?",
+          "a": "No. This is the tasting only; a separate ticket combines it with palace entry."
+        },
+        {
+          "q": "How much wine?",
+          "a": "Five pours of 1/16 litre, so about 0.3 litres in total."
+        },
+        {
+          "q": "Is food included?",
+          "a": "A small cheese snack, Heurigen style. Other food and drinks cost extra."
+        },
+        {
+          "q": "Is it accessible?",
+          "a": "Yes, wheelchair accessible."
+        },
+        {
+          "q": "How long is it?",
+          "a": "About 1 hour."
+        }
+      ]
+    }
+  ]
+}

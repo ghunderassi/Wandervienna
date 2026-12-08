@@ -19,6 +19,9 @@ related:
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/untitled-design-15-1442ab6e.webp
+  - title: Best Bratislava Day Trips from Vienna
+    href: /best-bratislava-day-trips-from-vienna
+    image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp
 faq:
   - q: Which is better in Vienna, Big Bus or Vienna Sightseeing?
     a: Vienna Sightseeing wins overall (8.7 vs 8.5 out of 10) thanks to a lower price per day, up to 4 routes and 19 languages. Big Bus wins on punctuality, its live-tracking app and comfort, and is the better pick for a single day.

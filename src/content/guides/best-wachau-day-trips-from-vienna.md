@@ -19,6 +19,9 @@ related:
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
+  - title: Best Bratislava Day Trips from Vienna
+    href: /best-bratislava-day-trips-from-vienna
+    image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp
 faq:
   - q: What is the best Wachau day trip from Vienna?
     a: The Vienna Explorer small-group tour with two winery tastings ranks #1 (8.1 out of 10), thanks to a maximum of 8 guests, a Danube boat from May to September and the best ratings. If Melk Abbey's interior is your priority, book the Vienna Sightseeing tour, which includes a guided abbey visit from €119.
@@ -38,7 +41,7 @@ faq:
 
 If it's your first Wachau trip, book the **[€199 small-group tour with two winery tastings from Franz-Josefs-Kai](#vienna-explorer-wine)**. It wins our ranking because it is the only group tour with 8 seats instead of a coach, wine tastings in Dürnstein and Spitz included, and a Danube boat from May to September. Going now, between October and early May? It includes a guided Melk Abbey tour too.
 
-The one thing that trips people up is **the season: the two most popular tours swap Melk Abbey for the boat in summer**. Below are all 7 day trips ranked by score and who each suits, from a €99 coach day to a €432-per-person private tour with its own guide and driver. Planning more trips out of Vienna? See the best [Hallstatt day trips](/vienna-to-hallstatt-day-trip), or how to [get to Hallstatt on your own](/how-to-get-to-hallstatt-from-vienna).
+The one thing that trips people up is **the season: the two most popular tours swap Melk Abbey for the boat in summer**. Below are all 7 day trips ranked by score and who each suits, from a €99 coach day to a €432-per-person private tour with its own guide and driver. Planning more trips out of Vienna? See the best [Hallstatt day trips](/vienna-to-hallstatt-day-trip), how to [get to Hallstatt on your own](/how-to-get-to-hallstatt-from-vienna), or the best [Bratislava day trips](/best-bratislava-day-trips-from-vienna).
 
 {{hero-list}}
 

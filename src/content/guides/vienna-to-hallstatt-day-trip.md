@@ -183,6 +183,9 @@ related:
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/untitled-design-15-1442ab6e.webp
+  - title: Best Bratislava Day Trips from Vienna
+    href: /best-bratislava-day-trips-from-vienna
+    image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp
 ---
 
 Is the day trip worth it from Vienna to Hallstatt?
@@ -758,7 +761,7 @@ After Hallstatt, the journey continues to **Salzburg**. On the way, the landscap
 6.  **Bring motion sickness medication** if you're sensitive to winding mountain roads.
 7.  **Research what you want to see** in advance to maximize your limited free time.
 8.  **Plan the day before or after in Vienna**: a [hop-on hop-off bus ticket](/best-hop-on-hop-off-bus-vienna) covers Schönbrunn, the Hofburg and the Prater without working out the trams.
-9.  **Want a shorter day out?** The Wachau Valley is half the distance: see the best [Wachau and Melk Abbey day trips from Vienna](/best-wachau-day-trips-from-vienna).
+9.  **Want a shorter day out?** The Wachau Valley is half the distance: see the best [Wachau and Melk Abbey day trips from Vienna](/best-wachau-day-trips-from-vienna), or cross the border to [Bratislava](/best-bratislava-day-trips-from-vienna), one hour away.
 
 Hallstatt is more than just a scenic village—it’s an experience that will stay with you forever.
 

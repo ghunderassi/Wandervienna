@@ -1,0 +1,714 @@
+{
+  "heading": "The ranking: 7 Bratislava day trips from Vienna, scored",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Adult price set against what it includes: pickup, guide time, tastings, snacks, the boat. Private tours scored per person for 2 travellers."
+    },
+    {
+      "key": "sights",
+      "label": "Sights covered",
+      "weight": 20,
+      "explain": "How much of Bratislava's old town and castle you see with a guide, plus extras such as Devín Castle or Hainburg."
+    },
+    {
+      "key": "comfort",
+      "label": "Group & comfort",
+      "weight": 20,
+      "explain": "Group size, hotel pickup, private van vs public bus, and a guide on board."
+    },
+    {
+      "key": "flex",
+      "label": "Free time & flexibility",
+      "weight": 15,
+      "explain": "Free time in the old town, and whether stops and timing can be changed."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product, per site. Fewer than 50 reviews caps the score at 7."
+    }
+  ],
+  "cards": [
+    {
+      "id": "devin-hainburg",
+      "title": "Bratislava & Devín Castle Tour via Hainburg",
+      "kicker": "Best overall",
+      "operator": "GOAT CE",
+      "summary": "Hotel pickup, 3 stops in 2 countries, snacks and a tasting included",
+      "scores": {
+        "value": 9,
+        "sights": 9,
+        "comfort": 9,
+        "flex": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "Bratislava Castle above the old town and the Danube",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 97,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-guided-bratislava-devin-castle-tour-via-hainburg-t1126313/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 347,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-guided-bratislava-devin-castle-tour-via-hainburg-t1126313/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏨",
+          "label": "Hotel pickup",
+          "detail": "Pickup from your accommodation in Vienna, then an air-conditioned car or minibus for the whole day."
+        },
+        {
+          "icon": "🏰",
+          "label": "3 castles",
+          "detail": "Hainburg Castle above the Danube (guided, about 1 hour), Bratislava Castle (35 min) and the ruins of Devín Castle (1.5 hours) where the Morava meets the Danube."
+        },
+        {
+          "icon": "🚶",
+          "label": "3 h in Bratislava",
+          "detail": "A 45-minute guided walk through the old town, then about 3 hours of free time."
+        },
+        {
+          "icon": "🍷",
+          "label": "Free tasting",
+          "detail": "A small tasting of Slovak, Hungarian and Austrian wines or spirits is included."
+        },
+        {
+          "icon": "🥨",
+          "label": "Snacks & water",
+          "detail": "Small local snacks and bottled water are included."
+        },
+        {
+          "icon": "⏱️",
+          "label": "8 hours",
+          "detail": "Live commentary on board and a flexible, relaxed programme. Guided in English."
+        },
+        {
+          "icon": "👥",
+          "label": "Small group",
+          "detail": "Small group in a car or minibus, not a coach."
+        }
+      ],
+      "pick": "First-time visitors who want Bratislava plus the castles around it without public transport: pickup at your hotel, a small group and free snacks and drinks on the way.",
+      "skip": "You only want the old town and a long lunch: take the train or the cheaper Like a Local tour and spend the whole day in the centre.",
+      "why": "<p><strong>Why it ranks #1:</strong> the best mix of price, sights and comfort. For under €100 you get hotel pickup, a small group, three castles in two countries, three hours of free time in Bratislava and a free tasting and snacks. No other tour here includes this much for the price.</p><p>Where it loses: the countryside tour has more reviews, and if you only care about the city, the old town walk is short.</p>",
+      "questions": [
+        {
+          "q": "Is hotel pickup included?",
+          "a": "Yes, from your accommodation in Vienna."
+        },
+        {
+          "q": "How long do you get in Bratislava?",
+          "a": "About a 45-minute guided walk plus around 3 hours of free time, and a stop at Bratislava Castle."
+        },
+        {
+          "q": "Do I need my passport?",
+          "a": "Bring a passport or EU ID card. Slovakia is in Schengen, but you must carry ID."
+        },
+        {
+          "q": "What is Hainburg?",
+          "a": "A walled Austrian town on the Danube, with 13 towers and gates and a castle above the river, on the way to Bratislava."
+        },
+        {
+          "q": "Are entrance fees included?",
+          "a": "The listing only excludes personal expenses; check on the day whether you want to enter any castle museum."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "countryside",
+      "title": "Bratislava & Countryside Guided Tour",
+      "kicker": "Best for castle lovers",
+      "operator": "GOAT CE",
+      "summary": "Bratislava, Devín, Smolenice and more, pickup anywhere in Vienna",
+      "scores": {
+        "value": 9,
+        "sights": 8,
+        "comfort": 9,
+        "flex": 6,
+        "ratings": 9
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "Devín Castle ruins above the Danube and Morava rivers",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 99,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-countryside-guided-half-day-tour-t1080071/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 646,
+          "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-countryside-guided-half-day-tour-t1080071/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏨",
+          "label": "Pickup anywhere",
+          "detail": "Pickup and drop-off anywhere in Vienna, in an air-conditioned van."
+        },
+        {
+          "icon": "🏰",
+          "label": "4 castles",
+          "detail": "Bratislava Castle (guided, 45 min), Devín Castle (75 min), Smolenice Castle and Červený Kameň, with a guided tour at every stop."
+        },
+        {
+          "icon": "🥾",
+          "label": "Optional forest hike",
+          "detail": "An easy optional hike to the Kršlenica viewpoint in the Little Carpathians, about 75 minutes."
+        },
+        {
+          "icon": "🍷",
+          "label": "Free tastings",
+          "detail": "Optional tastings of local wines and spirits through the day, plus a traditional Slovak snack and bottled water."
+        },
+        {
+          "icon": "⏱️",
+          "label": "10 hours",
+          "detail": "A full day; the length and stops can be adjusted to your time."
+        },
+        {
+          "icon": "🚶",
+          "label": "1.5 h old town",
+          "detail": "About 1.5 hours of free time in Bratislava's old town, and a 1-hour lunch stop."
+        }
+      ],
+      "pick": "You have seen Bratislava's centre before, or you prefer castles, forests and the Little Carpathians to city streets.",
+      "skip": "It's your first time in Bratislava and the old town is the point: 1.5 hours there is short. Book the #1 tour instead.",
+      "why": "<p><strong>Why it ranks #2:</strong> the most castles per euro on this page, the most reviews of any Bratislava-only tour here, and free tastings and snacks. It scores just below #1 because it spends less time in Bratislava itself.</p>",
+      "questions": [
+        {
+          "q": "Is it really a half-day tour?",
+          "a": "No, despite its name the full programme takes about 10 hours."
+        },
+        {
+          "q": "Which castles do you see?",
+          "a": "Bratislava Castle, Devín Castle, Smolenice Castle and Červený Kameň."
+        },
+        {
+          "q": "Is the hike hard?",
+          "a": "No, the forest hike to the Kršlenica viewpoint is easy and optional."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "There is a 1-hour lunch stop; a traditional Slovak snack is included, lunch itself is at your own cost."
+        },
+        {
+          "q": "Can the day be shortened?",
+          "a": "Yes, tour length and stops can be adapted to your time."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "private-local",
+      "title": "Explore Bratislava with a Local: Private Tour from Vienna",
+      "kicker": "Best private tour",
+      "operator": "Private local guide",
+      "summary": "Your own guide and car, plan made around you",
+      "scores": {
+        "value": 5,
+        "sights": 8,
+        "comfort": 10,
+        "flex": 10,
+        "ratings": 9
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "Bratislava old town street with St Michael's Gate",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 223,
+        "currency": "EUR",
+        "unit": "per person, varies by group size"
+      },
+      "book": {
+        "url": "https://www.viator.com/tours/Vienna/Explore-Bratislava-with-a-Local-Private-Tour-from-Vienna/d454-182184P3"
+      },
+      "ratings": [
+        {
+          "site": "Viator",
+          "score": 4.9,
+          "count": 97,
+          "url": "https://www.viator.com/tours/Vienna/Explore-Bratislava-with-a-Local-Private-Tour-from-Vienna/d454-182184P3"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏨",
+          "label": "Hotel pickup 9:00",
+          "detail": "Pickup from your hotel or any address in Vienna, usually at 9:00."
+        },
+        {
+          "icon": "🧑‍🏫",
+          "label": "Local guide",
+          "detail": "A Bratislava local guides you all day."
+        },
+        {
+          "icon": "🗺️",
+          "label": "Your own plan",
+          "detail": "The day is customised to your preferences, so you decide what to see and how long to stay."
+        },
+        {
+          "icon": "🚗",
+          "label": "Private car",
+          "detail": "Private transport for your group only."
+        },
+        {
+          "icon": "⏱️",
+          "label": "About 7 hours",
+          "detail": "Back in Vienna in the late afternoon."
+        },
+        {
+          "icon": "🍽️",
+          "label": "Lunch extra",
+          "detail": "Lunch is not included."
+        }
+      ],
+      "pick": "Couples or families who want a guide all to themselves and a day planned around their interests, and are happy to pay for it.",
+      "skip": "You are on a budget: for two people it costs more than twice the #1 small-group tour.",
+      "why": "<p><strong>Why it ranks #3:</strong> the best-rated tour on this page (4.9 from 97 reviews) and perfect scores for comfort and flexibility. Only the price keeps it below the two GOAT CE small-group tours.</p>",
+      "questions": [
+        {
+          "q": "Where are we picked up?",
+          "a": "At your hotel or address in Vienna, usually at 9:00."
+        },
+        {
+          "q": "Can we choose what to see?",
+          "a": "Yes, the tour is customised to your preferences."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "No."
+        },
+        {
+          "q": "Is the price per person?",
+          "a": "Yes, and it drops as your group gets larger."
+        },
+        {
+          "q": "How long is the day?",
+          "a": "About 7 hours from pickup to drop-off."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "panoramic",
+      "title": "Bratislava Day Trip & Panoramic Drive",
+      "kicker": "Best guided city tour",
+      "operator": "E-TRAVEL.SK",
+      "summary": "2-hour walk plus 1-hour drive to the viewpoints, 6 languages",
+      "scores": {
+        "value": 7,
+        "sights": 8,
+        "comfort": 6,
+        "flex": 7,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "View over Bratislava's old town and the Danube",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 105,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/bratislava-from-vienna-by-bus-with-grand-city-tour-t459462/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 82,
+          "url": "https://www.getyourguide.com/vienna-l7/bratislava-from-vienna-by-bus-with-grand-city-tour-t459462/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚶",
+          "label": "2 h guided walk",
+          "detail": "A 2-hour guided walking tour of the old town."
+        },
+        {
+          "icon": "🚗",
+          "label": "1 h panoramic drive",
+          "detail": "A 1-hour panoramic city tour by air-conditioned car to the sights outside the old town."
+        },
+        {
+          "icon": "🗣️",
+          "label": "6 languages",
+          "detail": "Guides in English, German, Spanish, Russian, Italian and French."
+        },
+        {
+          "icon": "🚌",
+          "label": "Public bus",
+          "detail": "You travel by public bus from Vienna's International Bus Terminal at Südtirolerplatz (Hauptbahnhof), about 1.5 hours each way."
+        },
+        {
+          "icon": "⏱️",
+          "label": "9.5 hours",
+          "detail": "40 minutes of free time on arrival, 3 hours of guided sightseeing, then 3 hours of free time."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Entries extra",
+          "detail": "Entrance fees are not included."
+        }
+      ],
+      "pick": "You want the most guiding in the city itself, in your own language, including the viewpoints you can't reach on foot.",
+      "skip": "You want hotel pickup or Devín Castle; those come with the two GOAT CE tours for less.",
+      "why": "<p><strong>Why it ranks #4:</strong> three hours of guided sightseeing is the most city guiding on this list, and six languages is the widest choice. The public bus and a smaller number of reviews keep it behind the private and pickup tours.</p>",
+      "questions": [
+        {
+          "q": "Where does it start?",
+          "a": "At Vienna's International Bus Terminal at Südtirolerplatz, next to the Hauptbahnhof."
+        },
+        {
+          "q": "Which languages are available?",
+          "a": "English, German, Spanish, Russian, Italian and French."
+        },
+        {
+          "q": "What is the panoramic drive?",
+          "a": "A 1-hour car tour to the sights outside the walkable centre."
+        },
+        {
+          "q": "How much free time is there?",
+          "a": "About 40 minutes on arrival and 3 hours after the tour."
+        },
+        {
+          "q": "Are entries included?",
+          "a": "No, entrance fees are extra."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "private-walking",
+      "title": "Private Bratislava Tour with Transport and Local Guide",
+      "kicker": "Best one-way option",
+      "operator": "Private transfer + guide",
+      "summary": "Private car from Vienna, 2-hour private walk, return optional",
+      "scores": {
+        "value": 4,
+        "sights": 7,
+        "comfort": 10,
+        "flex": 8,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "Bratislava's main square with the old town hall",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 292,
+        "currency": "EUR",
+        "unit": "per person, varies by group size"
+      },
+      "book": {
+        "url": "https://www.viator.com/tours/Vienna/Private-Tour-of-Bratislava-with-Transport-and-Local-Guide-from-Vienna/d454-8740P53"
+      },
+      "ratings": [
+        {
+          "site": "Viator",
+          "score": 4.6,
+          "count": 45,
+          "url": "https://www.viator.com/tours/Vienna/Private-Tour-of-Bratislava-with-Transport-and-Local-Guide-from-Vienna/d454-8740P53"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚗",
+          "label": "Private AC car",
+          "detail": "Private air-conditioned car with an English-speaking driver."
+        },
+        {
+          "icon": "🏨",
+          "label": "Hotel or airport pickup",
+          "detail": "Pickup from any hotel in Vienna or from Vienna Airport."
+        },
+        {
+          "icon": "🚶",
+          "label": "2 h private walk",
+          "detail": "A 2-hour private walking tour with a licensed Bratislava guide."
+        },
+        {
+          "icon": "↔️",
+          "label": "One-way, return optional",
+          "detail": "The base price is one-way; you can add the return trip to Vienna."
+        },
+        {
+          "icon": "⏱️",
+          "label": "4 to 7 hours",
+          "detail": "Depends on whether you add the return and how long you stay."
+        },
+        {
+          "icon": "🕰️",
+          "label": "Free time",
+          "detail": "Free time in the old town after the walk."
+        }
+      ],
+      "pick": "You are moving on from Vienna to Bratislava (or flying out of Bratislava) and want to turn the transfer into a guided tour.",
+      "skip": "You want a classic return day trip: the return is extra, and the #3 private tour is cheaper for a full day.",
+      "why": "<p><strong>Why it ranks #5:</strong> the only option here that works as a transfer and a tour in one, with airport pickup. For a normal day trip it is the most expensive per person, which is why it ranks low.</p>",
+      "questions": [
+        {
+          "q": "Is the return to Vienna included?",
+          "a": "No, the base price is one-way; you can opt in to the return."
+        },
+        {
+          "q": "Can you pick us up at Vienna Airport?",
+          "a": "Yes, from any Vienna hotel or Vienna Airport."
+        },
+        {
+          "q": "How long is the walking tour?",
+          "a": "About 2 hours with a licensed local guide."
+        },
+        {
+          "q": "Is it private?",
+          "a": "Yes, car, driver and guide are for your group only."
+        },
+        {
+          "q": "Is the price per person?",
+          "a": "Yes, it drops for larger groups."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "speed-boat",
+      "title": "Guided Tour to Bratislava with Speed Boat Ride",
+      "kicker": "Best boat trip",
+      "operator": "Vienna Sightseeing Tours",
+      "summary": "Coach there, guided walk, Twin City Liner catamaran back",
+      "scores": {
+        "value": 7,
+        "sights": 6,
+        "comfort": 6,
+        "flex": 9,
+        "ratings": 6
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "Twin City Liner catamaran on the Danube",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 99,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-to-bratislava-7-hour-tour-by-bus-and-boat-t36874/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 1545,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-to-bratislava-7-hour-tour-by-bus-and-boat-t36874/"
+        },
+        {
+          "site": "Viator",
+          "score": 3.6,
+          "count": 757,
+          "url": "https://www.viator.com/tours/Vienna/Bratislava-Day-Trip-from-Vienna-With-Catamaran-Cruise-on-Danube/d454-3585AT012"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⛴️",
+          "label": "Catamaran back",
+          "detail": "Return to Vienna on the Twin City Liner high-speed catamaran, about 75 to 90 minutes on the Danube, arriving at Schwedenplatz (Franz-Josefs-Kai)."
+        },
+        {
+          "icon": "🚶",
+          "label": "Guided walk",
+          "detail": "About 2 hours 15 minutes of guided walking in Bratislava, in English and German."
+        },
+        {
+          "icon": "📱",
+          "label": "Audio guide, 22 languages",
+          "detail": "An audio guide on your smartphone in 22 languages for the bus ride and the city. Bring your own headphones and a power bank."
+        },
+        {
+          "icon": "🚌",
+          "label": "Modern coach",
+          "detail": "Coach from Opernring 2 by the State Opera, about 1 hour. There is no guide on the bus."
+        },
+        {
+          "icon": "🕰️",
+          "label": "Lots of free time",
+          "detail": "Plenty of free time in the old town before the boat leaves."
+        },
+        {
+          "icon": "⏱️",
+          "label": "11.5 hours",
+          "detail": "A long day; food and drinks are not included."
+        }
+      ],
+      "pick": "You want to see the Danube from the water and spend a long, unhurried afternoon in Bratislava on your own after the walk.",
+      "skip": "You travel from November to mid-March on a weekday: the catamaran runs a reduced winter schedule. Also skip it if ratings matter: guests rate it lower than the other tours here.",
+      "why": "<p><strong>Why it ranks #6:</strong> the only tour that returns by boat, and the most free time of any group tour. It ranks low because the bus has no guide, value and ratings trail the small-group tours, and the boat depends on the season.</p>",
+      "questions": [
+        {
+          "q": "Which way is the boat?",
+          "a": "Coach to Bratislava, Twin City Liner catamaran back to Vienna's Schwedenplatz."
+        },
+        {
+          "q": "Is there a guide on the bus?",
+          "a": "No, the bus ride has an audio guide on your phone. The walking tour has a live guide in English and German."
+        },
+        {
+          "q": "Does it run in winter?",
+          "a": "The catamaran has a reduced winter schedule; check the dates when you book."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "Opernring 2, beside the Vienna State Opera."
+        },
+        {
+          "q": "Do I need ID?",
+          "a": "Yes, bring your passport or EU ID card, not a copy."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "like-a-local",
+      "title": "Bratislava Day Trip Like a Local with Lunch or Tasting",
+      "kicker": "Cheapest guided day",
+      "operator": "E-TRAVEL.SK",
+      "summary": "Public bus, 1-hour walk, lunch, coffee and cake or beer tasting",
+      "scores": {
+        "value": 9,
+        "sights": 5,
+        "comfort": 5,
+        "flex": 8,
+        "ratings": 6
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "Café terrace in Bratislava old town",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 66,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-to-bratislava-city-tour-with-lunch-or-tasting-t270107/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 585,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-to-bratislava-city-tour-with-lunch-or-tasting-t270107/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍽️",
+          "label": "Lunch, cake or beer incl.",
+          "detail": "Depending on the option: a Slovak lunch, coffee and cake, or a beer tasting, about 45 minutes."
+        },
+        {
+          "icon": "🚶",
+          "label": "1 h guided walk",
+          "detail": "A 1-hour guided walk with a licensed guide."
+        },
+        {
+          "icon": "🗣️",
+          "label": "6 languages",
+          "detail": "Guides in English, German, Spanish, Italian, French and Russian."
+        },
+        {
+          "icon": "🚌",
+          "label": "Public bus",
+          "detail": "Public bus from the International Bus Terminal at Südtirolerplatz, about 1.5 hours each way."
+        },
+        {
+          "icon": "⏱️",
+          "label": "9.5 hours",
+          "detail": "A 30-minute break on arrival, the walk, the food stop, then free time."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Entries extra",
+          "detail": "Entrance fees and hotel pickup are not included."
+        }
+      ],
+      "pick": "Budget travellers who want a guide to get their bearings, a meal or a beer included, and the rest of the day on their own.",
+      "skip": "You want the castle or Devín with a guide, or a private van instead of the public bus.",
+      "why": "<p><strong>Why it ranks #7:</strong> the cheapest guided day here, and the only one with a meal or tasting built in. The short walk, the public bus and middling ratings put it last on our criteria, but on a tight budget it is the best deal.</p>",
+      "questions": [
+        {
+          "q": "What food is included?",
+          "a": "Depending on the option you choose: lunch, coffee and cake, or a beer tasting."
+        },
+        {
+          "q": "How do you get there?",
+          "a": "By public bus from Vienna's International Bus Terminal at Südtirolerplatz."
+        },
+        {
+          "q": "How long is the guided part?",
+          "a": "About 1 hour of walking with a licensed guide."
+        },
+        {
+          "q": "Is hotel pickup included?",
+          "a": "No."
+        },
+        {
+          "q": "Which languages?",
+          "a": "English, German, Spanish, Italian, French and Russian."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

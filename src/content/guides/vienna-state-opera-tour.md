@@ -10,6 +10,9 @@ heroAlt: Red and gold boxes of the Vienna State Opera auditorium beside the stag
 author: Balázs Sipos
 cards: vienna-state-opera-tour
 related:
+  - title: Best Opera & Classical Concerts in Vienna
+    href: /best-classical-concerts-vienna
+    image: /images/vienna-state-opera/auditorium-chandelier-stalls.webp
   - title: Vienna Christmas Markets 2026
     href: /vienna-christmas-markets
     image: /images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp
@@ -116,6 +119,7 @@ There is no written dress code. Smart casual works on any normal night, and in s
 
 - **One day in Vienna, curious about the building:** the €18 standard tour, in the morning or early afternoon.
 - **You want to hear an opera on a budget:** parterre standing room for €18 on the day.
+- **Sold out, or you'd rather have a seat and a shorter evening:** opera arias with a full orchestra at one of the [best classical concerts in Vienna](/best-classical-concerts-vienna).
 - **You love opera and want a seat:** book 1 to 2 months ahead; repertoire nights in the €50 to €100 range have the best view for the money.
 - **Theatre or stage tech fan:** the Sunday backstage tour.
 - **Family or friends, with a guide of your own:** the private music tour below, which adds Beethoven's and Mozart's Vienna to the Opera visit.

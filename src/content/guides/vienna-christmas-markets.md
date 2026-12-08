@@ -112,7 +112,7 @@ You don't need a tour: every market is free and most are within a 20-minute walk
 | Free extras | Public transport tips | Mug to keep, concert, cloakroom | Small group, max 16 | Blanket, photos, free waiting |
 | Rating | 5.0 (19) | 4.4 (124) | 4.3 (113) | 5.0 (9) |
 
-**Verdict:** the [food and drinks tour](#food-drinks) is the one to book if you want the markets to be your dinner. For a cheaper evening with more culture, take the [Schönbrunn market and concert](#schonbrunn-concert). If you want a guided walk with a punch and just two hours to spare, the [punch and treats walk](#punch-walk) is the best value.
+**Verdict:** the [food and drinks tour](#food-drinks) is the one to book if you want the markets to be your dinner. For a cheaper evening with more culture, take the [Schönbrunn market and concert](#schonbrunn-concert). If you want a guided walk with a punch and just two hours to spare, the [punch and treats walk](#punch-walk) is the best value. Want a concert without the market? See the [best classical concerts in Vienna](/best-classical-concerts-vienna).
 
 ## Every freebie, in one place
 

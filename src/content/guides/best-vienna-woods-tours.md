@@ -10,6 +10,9 @@ heroAlt: Vienna Woods tour with the Seegrotte underground lake and wine tasting
 author: Balázs Sipos
 cards: best-vienna-woods-tours
 related:
+  - title: Schönbrunn Summer Night Concert & Dinner Concerts
+    href: /schonbrunn-summer-night-concert
+    image: /images/schonbrunn-summer-night-concert/parterre-flowerbeds-palace-night.webp
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp

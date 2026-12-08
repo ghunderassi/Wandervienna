@@ -1,0 +1,611 @@
+{
+  "heading": "The ranking: 5 Schönbrunn evening concerts, scored",
+  "photoWaiver": "palace-concert cards use existing Schönbrunn site photos until operator gallery photos are added; owner's own photos are from the free Summer Night Concert and stay in the guide section",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Price per person against what's in it: concert, palace entry, dinner, drinks and extras."
+    },
+    {
+      "key": "palace",
+      "label": "Schönbrunn experience",
+      "weight": 25,
+      "explain": "How much of Schönbrunn you get beyond the concert hall: the state rooms after closing, the gardens, dinner on the grounds."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product. Fewer than 50 reviews caps the score at 7."
+    },
+    {
+      "key": "flex",
+      "label": "Flexibility",
+      "weight": 15,
+      "explain": "Cancellation terms and how much of the year you can book it."
+    },
+    {
+      "key": "ease",
+      "label": "Ease",
+      "weight": 15,
+      "explain": "How simple the evening is: meeting point, timing between parts, how much you need to plan yourself."
+    }
+  ],
+  "cards": [
+    {
+      "id": "tour-dinner-concert",
+      "title": "Schönbrunn Evening Tour, Dinner and Concert",
+      "kicker": "Best overall: the full evening",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "Palace rooms after closing, a 3-course Viennese dinner, then Mozart and Strauss in the Orangery",
+      "scores": {
+        "value": 7,
+        "palace": 10,
+        "ratings": 7,
+        "flex": 6,
+        "ease": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gardens-hop-off.webp",
+          "alt": "Schönbrunn Palace seen from the gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Main gate and courtyard of Schönbrunn Palace",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-flowerbeds.webp",
+          "alt": "Flower beds in the Schönbrunn Palace gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Fountain in the Schönbrunn Palace gardens",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 147,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-schonbrunn-palace-evening-tour-dinner-concert-t43847/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 1004,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-schonbrunn-palace-evening-tour-dinner-concert-t43847/"
+        },
+        {
+          "site": "Viator",
+          "score": 3.9,
+          "count": 940,
+          "url": "https://www.viator.com/tours/Vienna/Schonbrunn-Palace-Evening-Palace-Tour-Dinner-and-Concert/d454-3773PALDINCON"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⏱️",
+          "label": "17:15 to about 22:15",
+          "detail": "Meet at 17:15, palace tour 17:30, dinner 18:30, Orangery doors 20:00, concert 20:30 to about 22:15. About 5 hours in all."
+        },
+        {
+          "icon": "🏰",
+          "label": "Palace after closing",
+          "detail": "You walk the state rooms after the day visitors have left, with an audio guide in 16 languages, including English."
+        },
+        {
+          "icon": "🍽️",
+          "label": "3-course dinner",
+          "detail": "Semolina dumpling soup, Austrian roast beef with braised potatoes and vegetables, then apple strudel. A vegetarian menu is available if you ask in advance."
+        },
+        {
+          "icon": "🥂",
+          "label": "Free extras",
+          "detail": "Drinks with dinner, the cloakroom and, in Category A, a glass of sparkling wine at the concert. VIP adds priority entry to the hall and bar and a programme booklet."
+        },
+        {
+          "icon": "🎻",
+          "label": "Mozart and Strauss",
+          "detail": "The Schönbrunn palace orchestra with a soprano and a baritone, in the Orangery. On some dates the concert moves to the Great Gallery inside the palace."
+        },
+        {
+          "icon": "📍",
+          "label": "Schönbrunn Palace",
+          "detail": "Meeting point: Schönbrunn Palace, Schönbrunner Schloßstraße 47, 1130 Vienna. U4 to Schönbrunn station, then about 10 minutes on foot."
+        },
+        {
+          "icon": "🪑",
+          "label": "Seat categories",
+          "detail": "Free seating inside the category you book; higher categories sit closer to the stage."
+        },
+        {
+          "icon": "🔁",
+          "label": "Free cancellation",
+          "detail": "Free cancellation up to 3 days before, full refund."
+        }
+      ],
+      "pick": "You have one evening for Schönbrunn and want the whole thing booked in one go: the palace without crowds, a proper Viennese dinner and live music, without planning the timing yourself.",
+      "skip": "You've already toured the palace by day, or you only want the music: the concert-only ticket is €58 and the dinner costs you most of the difference.",
+      "why": "<p><strong>Why it ranks #1:</strong> it is the only ticket that gives you all three parts of a Schönbrunn evening: the palace rooms after closing time, a three-course dinner and the Orangery concert. Drinks with dinner, the cloakroom and a glass of sparkling wine (Category A) are in the price, and the schedule runs on its own, so you never have to rush between the palace, the restaurant and the hall. With 1,004 reviews it is also the most reviewed dinner option.</p><p>Where it loses: at €147 it is the most expensive ticket here, and you need to cancel 3 days ahead, not 24 hours.</p>",
+      "questions": [
+        {
+          "q": "Is the palace tour guided?",
+          "a": "No, it is a self-guided walk with an audio guide in 16 languages, after the palace has closed to day visitors."
+        },
+        {
+          "q": "Where is dinner?",
+          "a": "At a restaurant on the palace grounds, a short walk from the palace and the Orangery."
+        },
+        {
+          "q": "Are drinks included?",
+          "a": "Drinks with dinner are included, and Category A and VIP tickets add a glass of sparkling wine at the concert."
+        },
+        {
+          "q": "Is there a vegetarian option?",
+          "a": "Yes, a vegetarian menu if you request it in advance."
+        },
+        {
+          "q": "Is there a dress code?",
+          "a": "No formal dress code. Smart casual is what most people wear."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "after-hours-concert",
+      "title": "After-Hours Schönbrunn Palace Entry and Concert",
+      "kicker": "Palace and concert, no dinner",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "The state rooms after closing at 19:00, then the Orangery concert at 20:30",
+      "scores": {
+        "value": 7,
+        "palace": 8,
+        "ratings": 7,
+        "flex": 8,
+        "ease": 7
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Main gate and courtyard of Schönbrunn Palace",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gardens-hop-off.webp",
+          "alt": "Schönbrunn Palace seen from the gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Fountain in the Schönbrunn Palace gardens",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 102,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-after-hours-schonbrunn-palace-entry-concert-ticket-t417033/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 249,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-after-hours-schonbrunn-palace-entry-concert-ticket-t417033/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⏱️",
+          "label": "18:45 to about 22:15",
+          "detail": "Meet inside the palace at 18:45, tour at 19:00, Orangery doors around 20:00, concert 20:30 to about 22:15."
+        },
+        {
+          "icon": "🏰",
+          "label": "Palace after closing",
+          "detail": "Self-guided visit of the state rooms with an audio guide in 16 languages, when the day crowds are gone."
+        },
+        {
+          "icon": "🥂",
+          "label": "Free extras",
+          "detail": "A glass of sparkling wine in Category A. VIP adds priority entry to the hall and bar, a programme booklet and the cloakroom."
+        },
+        {
+          "icon": "🎻",
+          "label": "Mozart and Strauss",
+          "detail": "Palace orchestra with two opera singers in the Orangery, about 105 minutes with an interval."
+        },
+        {
+          "icon": "📍",
+          "label": "Palace side wing",
+          "detail": "Meeting point inside the palace: go to the left side wing and use the palace entrance there."
+        },
+        {
+          "icon": "🍽️",
+          "label": "Eat before",
+          "detail": "No dinner. Eat in Hietzing or at the palace cafés before 18:30, as the evening runs straight from the tour to the concert."
+        },
+        {
+          "icon": "🔁",
+          "label": "Free cancellation",
+          "detail": "Free cancellation up to 24 hours before, full refund."
+        }
+      ],
+      "pick": "You want the palace rooms without the day crowds and a concert after, and you'd rather choose your own dinner, earlier or after the music.",
+      "skip": "You're hungry by 19:00 and don't want to eat at 17:30: the #1 ticket builds dinner into the evening for €45 more.",
+      "why": "<p><strong>Why it ranks #2:</strong> you still get Schönbrunn's state rooms after closing time and the full Orangery concert, for €45 less than the #1 ticket. It also has the easiest cancellation here, up to 24 hours before.</p><p>Where it loses: the tour runs from 19:00 and doors open around 20:00, so the walk through the rooms is quick, and there is no dinner in the price.</p>",
+      "questions": [
+        {
+          "q": "How long is the palace visit?",
+          "a": "About 45 minutes, between 19:00 and the Orangery doors opening around 20:00."
+        },
+        {
+          "q": "Is dinner included?",
+          "a": "No. Eat before 18:30 or after the concert ends around 22:15."
+        },
+        {
+          "q": "Which rooms do I see?",
+          "a": "The state rooms of the palace, with an audio guide in 16 languages."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before, with a full refund."
+        },
+        {
+          "q": "Where do I meet?",
+          "a": "Inside the palace: the left side wing, at the palace entrance there, at 18:45."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "orangery-concert",
+      "title": "Mozart and Strauss Concert in the Schönbrunn Orangery",
+      "kicker": "Best value",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "Just the music: the palace orchestra and two opera singers in the imperial Orangery",
+      "scores": {
+        "value": 9,
+        "palace": 5,
+        "ratings": 8,
+        "flex": 6,
+        "ease": 9
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Fountain in the Schönbrunn Palace gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Main gate and courtyard of Schönbrunn Palace",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-flowerbeds.webp",
+          "alt": "Flower beds in the Schönbrunn Palace gardens",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 58,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/concert-in-vienna-s-schoenbrunn-palace-t15190/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.5,
+          "count": 3629,
+          "url": "https://www.getyourguide.com/vienna-l7/concert-in-vienna-s-schoenbrunn-palace-t15190/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⏱️",
+          "label": "20:30 to about 22:15",
+          "detail": "Doors at 20:00, concert 20:30, ends around 22:15. About 105 minutes with an interval."
+        },
+        {
+          "icon": "🎻",
+          "label": "Mozart and Strauss",
+          "detail": "Waltzes, polkas and arias by Mozart and Johann Strauss, played by the Schönbrunn palace orchestra with a soprano and a baritone."
+        },
+        {
+          "icon": "🏛️",
+          "label": "The Orangery",
+          "detail": "One of the longest baroque orangeries in Europe, next to the palace. On some dates the concert is in the Great Gallery or another state room inside the palace."
+        },
+        {
+          "icon": "🥂",
+          "label": "VIP extras",
+          "detail": "VIP adds early entry, the front rows, free cloakroom, a personalised programme and a glass of sparkling wine. Other categories pay €1 for the cloakroom."
+        },
+        {
+          "icon": "📍",
+          "label": "Schönbrunn Orangery",
+          "detail": "Schönbrunner Schloßstraße 47, to the right of the palace courtyard. U4 to Schönbrunn station, then about 10 minutes on foot."
+        },
+        {
+          "icon": "👔",
+          "label": "No dress code",
+          "detail": "Smart casual is fine; guests say nobody dresses up."
+        },
+        {
+          "icon": "🔁",
+          "label": "Free cancellation",
+          "detail": "Free cancellation up to 3 days before, full refund."
+        }
+      ],
+      "pick": "You've seen the palace by day and want a relaxed Strauss evening in an imperial setting for under €60, with dinner wherever you like.",
+      "skip": "You want the palace rooms or dinner included, or you're a serious classical fan after a big symphony: this is a light, popular programme.",
+      "why": "<p><strong>Why it ranks #3:</strong> it is the same Orangery concert as the #1 and #2 tickets for €58, less than half the price of the full evening, and it is by far the most reviewed (3,629 reviews, 4.5). Doors open at 20:00, so you can tour the palace by day, eat in Hietzing and still be in your seat on time.</p><p>Where it loses: it is only the concert. The palace and dinner, which make the #1 ticket an evening out, are not part of it.</p>",
+      "questions": [
+        {
+          "q": "What music is played?",
+          "a": "Mozart and Johann Strauss: overtures, waltzes, polkas and arias, with a soprano and a baritone."
+        },
+        {
+          "q": "How long is the concert?",
+          "a": "About 105 minutes including the interval, from 20:30 to around 22:15."
+        },
+        {
+          "q": "Is the concert always in the Orangery?",
+          "a": "Mostly. On selected dates it moves to the Great Gallery or another state room inside the palace."
+        },
+        {
+          "q": "Is a drink included?",
+          "a": "With the VIP ticket, a glass of sparkling wine. Drinks are sold at the bar."
+        },
+        {
+          "q": "Can kids come?",
+          "a": "Yes. It is a light programme with short pieces, fine for older children who can sit for 45 minutes at a time."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "lights-concert",
+      "title": "Schönbrunn Light Garden and Classical Concert",
+      "kicker": "Best in winter (Nov to Jan)",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "Walk the lit-up palace gardens, then the Orangery concert",
+      "scores": {
+        "value": 8,
+        "palace": 7,
+        "ratings": 7,
+        "flex": 4,
+        "ease": 7
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-flowerbeds.webp",
+          "alt": "Flower beds in the Schönbrunn Palace gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gardens-hop-off.webp",
+          "alt": "Schönbrunn Palace seen from the gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Main gate and courtyard of Schönbrunn Palace",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 84,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-schonbrunn-light-garden-and-classical-concert-t1551643/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 17,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-schonbrunn-light-garden-and-classical-concert-t1551643/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "📅",
+          "label": "6 Nov to 6 Jan",
+          "detail": "The Imperial Lights light garden runs daily from 6 November 2026 to 6 January 2027, except 24 December."
+        },
+        {
+          "icon": "✨",
+          "label": "Light garden",
+          "detail": "About 60 to 90 minutes walking a lit trail through the palace gardens. Enter at the Meidling Gate."
+        },
+        {
+          "icon": "🎻",
+          "label": "Orangery concert",
+          "detail": "Mozart and Strauss with the palace orchestra, 20:30 to about 22:15, doors at 20:00."
+        },
+        {
+          "icon": "🥂",
+          "label": "Free extras",
+          "detail": "Cloakroom and programme included. Category A and VIP add a glass of sparkling wine; VIP also gets priority entry and a welcome drink."
+        },
+        {
+          "icon": "📍",
+          "label": "Orangery ticket desk",
+          "detail": "Collect tickets from 16:15 at the Orangery, Schönbrunner Schloßstraße 47."
+        },
+        {
+          "icon": "🧥",
+          "label": "Dress warm",
+          "detail": "The light garden is outdoors in winter. Wear warm shoes; there's a cloakroom for the concert."
+        },
+        {
+          "icon": "🔁",
+          "label": "Free cancellation",
+          "detail": "Free cancellation up to 24 hours before, full refund."
+        }
+      ],
+      "pick": "You're in Vienna between November and early January and want the gardens lit up plus a concert in one ticket.",
+      "skip": "You're visiting in summer: this ticket only runs in the winter season. Book the Orangery concert or the full evening instead.",
+      "why": "<p><strong>Why it ranks #4:</strong> in winter it is the best-value Schönbrunn evening: the light garden and the full concert for €84, with the cloakroom and programme included and 24-hour cancellation. The 17 reviews so far average 4.8.</p><p>Where it loses: it only runs from November to early January, and with few reviews yet, the ratings score is capped.</p>",
+      "questions": [
+        {
+          "q": "When does it run?",
+          "a": "Daily from 6 November 2026 to 6 January 2027, except 24 December."
+        },
+        {
+          "q": "How long is the light garden?",
+          "a": "About 60 to 90 minutes at your own pace."
+        },
+        {
+          "q": "Where do I enter the light garden?",
+          "a": "At the Meidling Gate (Meidlinger Tor)."
+        },
+        {
+          "q": "Is it combined with the Christmas market?",
+          "a": "No, the market is separate and free to enter, in the palace courtyard."
+        },
+        {
+          "q": "What should I wear?",
+          "a": "Warm shoes and layers. The light garden is outside; the cloakroom is included for the concert."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "dinner-concert",
+      "title": "Dinner and Concert at Schönbrunn Palace",
+      "kicker": "Dinner and music, no tour",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "A 3-course dinner at Café-Restaurant Gerstner on the palace grounds, then the Orangery concert",
+      "scores": {
+        "value": 7,
+        "palace": 6,
+        "ratings": 6,
+        "flex": 6,
+        "ease": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Main gate and courtyard of Schönbrunn Palace",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Fountain in the Schönbrunn Palace gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-flowerbeds.webp",
+          "alt": "Flower beds in the Schönbrunn Palace gardens",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 105,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-evening-concert-and-dinner-at-schonbrunn-palace-t43827/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 622,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-evening-concert-and-dinner-at-schonbrunn-palace-t43827/"
+        },
+        {
+          "site": "Viator",
+          "score": 3.9,
+          "count": 291,
+          "url": "https://www.viator.com/tours/Vienna/Schonbrunn-Palace-Evening-Dinner-and-Concert/d454-3773DINCON"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⏱️",
+          "label": "18:30 to about 22:15",
+          "detail": "Dinner 18:30, Orangery doors 20:00, concert 20:30 to about 22:15. About 4 hours."
+        },
+        {
+          "icon": "🍽️",
+          "label": "3-course dinner",
+          "detail": "Semolina dumpling soup, Austrian roast beef with braised potatoes, apple strudel. Vegetarian menu on request."
+        },
+        {
+          "icon": "🥂",
+          "label": "Free extras",
+          "detail": "Drinks with dinner, the cloakroom and a glass of sparkling wine (Category A). VIP adds priority entry, a programme booklet and a drink."
+        },
+        {
+          "icon": "📍",
+          "label": "Café-Restaurant Gerstner",
+          "detail": "Schönbrunner Schloßstraße 47, in the Kavalierstrakt wing of the palace, a few minutes' walk from the Orangery."
+        },
+        {
+          "icon": "🎻",
+          "label": "Mozart and Strauss",
+          "detail": "Palace orchestra with a soprano and a baritone in the Orangery, or in the Great Gallery on selected dates."
+        },
+        {
+          "icon": "🪑",
+          "label": "Seat categories",
+          "detail": "Free seating within the category you book."
+        },
+        {
+          "icon": "🔁",
+          "label": "Free cancellation",
+          "detail": "Free cancellation up to 3 days before, full refund."
+        }
+      ],
+      "pick": "You've toured Schönbrunn by day and want an easy evening: dinner on the palace grounds and a concert two minutes' walk away.",
+      "skip": "You haven't seen the palace yet: for €42 more the #1 ticket adds the state rooms after closing time to the same dinner and concert.",
+      "why": "<p><strong>Why it ranks #5:</strong> it is the same dinner and concert as the #1 ticket without the palace tour, and it starts at 18:30, so you have the afternoon free. Drinks with dinner and a glass of sparkling wine are included.</p><p>Where it loses: at €105 it is only €42 cheaper than the full evening that adds the palace, and it has the lowest ratings here (4.2 from 622 reviews).</p>",
+      "questions": [
+        {
+          "q": "Where is dinner?",
+          "a": "At Café-Restaurant Gerstner in the Kavalierstrakt, on the palace grounds."
+        },
+        {
+          "q": "What's on the menu?",
+          "a": "Semolina dumpling soup, roast beef with braised potatoes and vegetables, and apple strudel. Vegetarian on request."
+        },
+        {
+          "q": "Are drinks included?",
+          "a": "Drinks with dinner are included; Category A adds a glass of sparkling wine at the concert."
+        },
+        {
+          "q": "How far is the restaurant from the concert?",
+          "a": "A few minutes' walk from the Orangery."
+        },
+        {
+          "q": "Does it include the palace?",
+          "a": "No. For the state rooms after closing, book the evening tour, dinner and concert ticket."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

@@ -45,7 +45,7 @@ faq:
 
 If you want one wine experience in Vienna, book the **[€13 Schlumberger sparkling wine cellar tour](#schlumberger)** in the 19th district. It wins our ranking on value: you walk the brick cellar tunnels of Austria's best-known Sekt house with a free audio guide, turn a bottle in the riddling racks, and finish with a glass of Sparkling Brut at the bar. Go on a Thursday, Friday or Saturday: it is closed the rest of the week.
 
-Below are all 9 options and who each suits, from that €13 glass of Sekt to a €135 guided wine walk through the old town. Want vineyards instead of cellars? See the best [Vienna Woods tours](/best-vienna-woods-tours) or the [Wachau Valley day trips](/best-wachau-day-trips-from-vienna).
+**I did the Schlumberger tour myself** with Lucija, on the GetYourGuide ticket. Below are all 9 options and who each suits, from that €13 glass of Sekt to a €135 guided wine walk through the old town. Want vineyards instead of cellars? See the best [Vienna Woods tours](/best-vienna-woods-tours) or the [Wachau Valley day trips](/best-wachau-day-trips-from-vienna).
 
 {{hero-list}}
 
@@ -57,13 +57,15 @@ Below are all 9 options and who each suits, from that €13 glass of Sekt to a �
 
 ![Lit Schlumberger Kellerwelten sign over the vaulted cellar bar](/images/best-wine-tasting-vienna/schlumberger-kellerwelten-cellar-entrance-arch.webp)
 
-The entrance is on Heiligenstädter Straße, a few minutes' walk from Spittelau station. Tickets and the tasting bar are in the same room, so you pick up your audio guide and tasting voucher at the counter and start whenever you like.
+I went with Lucija on the basic GetYourGuide ticket, the one with a single glass of Sekt included. The entrance is on Heiligenstädter Straße, a few minutes' walk from Spittelau station. Tickets and the tasting bar are in the same room, so you show your voucher at the counter, get the audio guide and start whenever you like.
+
+![Schlumberger tasting bar and ticket counter at the start and end of the cellar tour](/images/best-wine-tasting-vienna/schlumberger-tasting-bar-shop.webp)
 
 The cellars are long, curved brick tunnels lit from below, with oak barrels and racks of bottles along the walls. The audio guide explains how Sekt is made the traditional way, from the second fermentation in the bottle to riddling, disgorging and dosage, and the history of the house back to 1842. Budget about 45 minutes and take a jacket: it stays around 13 to 15°C down there all year.
 
 ![Brick cellar tunnel with oak barrels in the Schlumberger cellars](/images/best-wine-tasting-vienna/schlumberger-cellar-tunnel-oak-barrels.webp)
 
-At the end you come back up to the vaulted bar, hand in your voucher and get your glass. The bar has tables under the arches, so it is a good place to sit for a while, and you can order more glasses or buy bottles at the shop.
+At the end you come back to the vaulted bar for your glass. Ours was included in the ticket, with nothing extra to pay. The bar has tables under the arches, so it is a good place to sit for a while, and you can order more glasses or buy bottles at the shop.
 
 ![Toasting with Schlumberger Sekt in the vaulted cellar](/images/best-wine-tasting-vienna/schlumberger-sparkling-wine-toast-cellar.webp)
 
@@ -74,7 +76,7 @@ At the end you come back up to the vaulted bar, hand in your voucher and get you
 - **Rosé:** audio guide + 3 glasses: Rosé Brut Klassik, Pinot Noir Brut Reserve and Rosé Secco.
 - **Free extras on every ticket:** the audio guide in 8 languages and the chance to riddle a bottle yourself. Headphones are €1 if you did not bring your own.
 
-**Tip:** if you are two, take one Sparkling and one Klassik ticket and share. Between you, you taste four different Sekts.
+**Tip:** we had the 1-glass ticket. If you are two and want to compare, take one Sparkling and one Klassik ticket and share. Between you, you taste four different Sekts.
 
 ## Cellars, wineries or a class: what you trade
 

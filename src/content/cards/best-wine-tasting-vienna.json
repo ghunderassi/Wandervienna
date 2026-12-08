@@ -48,7 +48,7 @@
         "ease": 7,
         "ratings": 9
       },
-      "tested": false,
+      "tested": true,
       "photos": [
         {
           "src": "/images/best-wine-tasting-vienna/schlumberger-cellar-tunnel-oak-barrels.webp",
@@ -58,6 +58,11 @@
         {
           "src": "/images/best-wine-tasting-vienna/schlumberger-kellerwelten-cellar-entrance-arch.webp",
           "alt": "Lit Schlumberger Kellerwelten sign over the vaulted cellar bar",
+          "own": true
+        },
+        {
+          "src": "/images/best-wine-tasting-vienna/schlumberger-tasting-bar-shop.webp",
+          "alt": "Schlumberger tasting bar and ticket counter at the end of the cellar tour",
           "own": true
         },
         {
@@ -158,7 +163,8 @@
           "q": "How do I get there?",
           "a": "Take the U4 or U6 to Spittelau and walk a few minutes along Heiligenstädter Straße, or tram D to Radelmayergasse."
         }
-      ]
+      ],
+      "review": "I did this with Lucija on the basic ticket from GetYourGuide. The glass of Sekt at the end was included, with nothing extra to pay, and the lit brick tunnels full of barrels are worth the trip out to Spittelau on their own."
     },
     {
       "id": "private-cellar",

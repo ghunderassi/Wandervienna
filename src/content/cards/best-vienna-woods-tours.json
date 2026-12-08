@@ -1,0 +1,328 @@
+{
+  "heading": "The ranking: 3 Vienna Woods tours, scored",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Adult price set against what it includes: the Seegrotte boat ride, wine tastings, snacks, transport."
+    },
+    {
+      "key": "sights",
+      "label": "Sights covered",
+      "weight": 25,
+      "explain": "Seegrotte underground lake, wine villages such as Gumpoldskirchen, castles and the forest itself."
+    },
+    {
+      "key": "comfort",
+      "label": "Group & comfort",
+      "weight": 15,
+      "explain": "Vehicle, pickup and how physically demanding the day is."
+    },
+    {
+      "key": "time",
+      "label": "Time needed",
+      "weight": 15,
+      "explain": "How much of your Vienna stay it takes. A half day scores higher than a full day for the same sights."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product. Fewer than 50 reviews caps the score at 7."
+    }
+  ],
+  "cards": [
+    {
+      "id": "seegrotte-wine",
+      "title": "Vienna Woods Tour with Underground Lake and Wine Tasting",
+      "kicker": "Best overall",
+      "operator": "Metatours",
+      "summary": "Seegrotte boat ride and 3 wines with snacks in 4.5 hours",
+      "scores": {
+        "value": 9,
+        "sights": 8,
+        "comfort": 7,
+        "time": 9,
+        "ratings": 9
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-18-30721905.webp",
+          "alt": "Boat on the Seegrotte underground lake near Vienna",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 110,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-vienna-woods-tour-with-underground-lake-and-wine-t823268/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 310,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-vienna-woods-tour-with-underground-lake-and-wine-t823268/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⛵",
+          "label": "Underground lake boat",
+          "detail": "About an hour at the Seegrotte in Hinterbrühl, Europe's largest underground lake, with the boat ride included."
+        },
+        {
+          "icon": "🍷",
+          "label": "3 wines + snacks",
+          "detail": "An hour at a traditional wine tavern in Gumpoldskirchen with a tasting of 3 wines and snacks, included."
+        },
+        {
+          "icon": "🌲",
+          "label": "Guided forest drive",
+          "detail": "A guided drive through the Vienna Woods with your driver-guide."
+        },
+        {
+          "icon": "⏱️",
+          "label": "4 to 4.5 hours",
+          "detail": "A half day, so you still have the afternoon or evening in Vienna."
+        },
+        {
+          "icon": "📍",
+          "label": "State Opera",
+          "detail": "Meet at the side entrance of the Vienna State Opera; drop-off at Operngasse 8. Hotel pickup in the inner districts is an optional extra."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English & German",
+          "detail": "Driver-guide in English and German. A private option is available."
+        },
+        {
+          "icon": "🚐",
+          "label": "Minivan or bus",
+          "detail": "Transport by minivan or small bus. Extra food and drinks are not included."
+        }
+      ],
+      "pick": "You have half a day and want the two things the Vienna Woods are known for, the underground lake and a wine tavern, without planning trains and buses.",
+      "skip": "You want to walk in the forest itself or see the castles; this is a drive-through with two stops.",
+      "why": "<p><strong>Why it ranks #1:</strong> the most included for the least time and money. The Seegrotte boat ride and a 3-wine tasting with snacks are both in the price, it takes only half a day, and 310 reviews average 4.7.</p>",
+      "questions": [
+        {
+          "q": "Is the Seegrotte boat ride included?",
+          "a": "Yes, the boat ride on the underground lake is included."
+        },
+        {
+          "q": "How many wines do you taste?",
+          "a": "Three, with snacks, at a wine tavern in Gumpoldskirchen."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "At the side entrance of the Vienna State Opera, or with hotel pickup in the inner districts as an extra."
+        },
+        {
+          "q": "How long is it?",
+          "a": "About 4 to 4.5 hours."
+        },
+        {
+          "q": "What should I wear?",
+          "a": "A warm layer: the Seegrotte is cool all year round."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "castles-seegrotte",
+      "title": "Castles around Vienna + Underground Lake",
+      "kicker": "Best for castles",
+      "operator": "SlovakiaTravel.online",
+      "summary": "Kreuzenstein, Seegrotte and Liechtenstein Castle by private car",
+      "scores": {
+        "value": 6,
+        "sights": 9,
+        "comfort": 9,
+        "time": 6,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-18-30721905.webp",
+          "alt": "Liechtenstein Castle in the Vienna Woods",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 189,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-day-trip-castles-around-vienna-underground-lake-t860342/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 48,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-day-trip-castles-around-vienna-underground-lake-t860342/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏰",
+          "label": "2 castles",
+          "detail": "Kreuzenstein Castle and Liechtenstein Castle, about 75 minutes each; entries are optional and paid on the spot."
+        },
+        {
+          "icon": "⛵",
+          "label": "Seegrotte, skip the line",
+          "detail": "Skip-the-line entry to the Seegrotte with a €3 discount on the ticket; the ticket itself is extra."
+        },
+        {
+          "icon": "🚗",
+          "label": "Car with driver-guide",
+          "detail": "A driver-guide for the whole day, with parking and tolls included."
+        },
+        {
+          "icon": "🧇",
+          "label": "Waffles & water",
+          "detail": "Water on board and waffles or a snack are included."
+        },
+        {
+          "icon": "🏨",
+          "label": "Hotel pickup",
+          "detail": "Pickup from several Vienna hotels (and Bratislava)."
+        },
+        {
+          "icon": "⏱️",
+          "label": "10.5 to 12 hours",
+          "detail": "A full day. Meals, entries, boat rental and tips are not included."
+        }
+      ],
+      "pick": "Castle fans who want Kreuzenstein and Liechtenstein Castle plus the Seegrotte in one day, by car with a guide.",
+      "skip": "You want an all-inclusive price: castle, Seegrotte and meal costs all come on top.",
+      "why": "<p><strong>Why it ranks #2:</strong> the most sights on this page and the most comfortable transport, with free snacks. It ranks below #1 because the entries are extra and it takes a whole day.</p>",
+      "questions": [
+        {
+          "q": "Are castle entries included?",
+          "a": "No, they are optional and paid on the spot."
+        },
+        {
+          "q": "Is the Seegrotte ticket included?",
+          "a": "No, but you skip the line and get €3 off the ticket."
+        },
+        {
+          "q": "Is food included?",
+          "a": "Water and waffles or a snack. A meal is extra."
+        },
+        {
+          "q": "How long is the day?",
+          "a": "About 10.5 to 12 hours."
+        },
+        {
+          "q": "Can I be picked up from my hotel?",
+          "a": "Yes, from several Vienna hotels; check the list when you book."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "wine-hike",
+      "title": "Full-Day Vienna Woods Wine Tasting Tour",
+      "kicker": "Best for wine lovers & walkers",
+      "operator": "Venture Vienna",
+      "summary": "Winemaker tasting in Gumpoldskirchen and a 9 km vineyard hike",
+      "scores": {
+        "value": 7,
+        "sights": 6,
+        "comfort": 6,
+        "time": 6,
+        "ratings": 6
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-18-30721905.webp",
+          "alt": "Vineyards in the Vienna Woods near Gumpoldskirchen",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 159,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-full-day-vienna-woods-wine-tour-t336581/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 5.0,
+          "count": 3,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-full-day-vienna-woods-wine-tour-t336581/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍷",
+          "label": "Winemaker tasting",
+          "detail": "An extensive tasting and Q&A in Gumpoldskirchen led by a local winemaker."
+        },
+        {
+          "icon": "🥾",
+          "label": "9 km hike (Apr-Oct)",
+          "detail": "From April to October, a 9 km guided walk through forest and vineyards."
+        },
+        {
+          "icon": "🏚️",
+          "label": "Old winery (Nov-Mar)",
+          "detail": "From November to March, a visit to Austria's second-oldest winery instead of the hike."
+        },
+        {
+          "icon": "🚆",
+          "label": "Train included",
+          "detail": "Round-trip train fare from Vienna's Wien Mitte station is included."
+        },
+        {
+          "icon": "🗣️",
+          "label": "Wine expert guide",
+          "detail": "Live commentary in English by an Austrian wine expert."
+        },
+        {
+          "icon": "⏱️",
+          "label": "8 hours",
+          "detail": "A full day. Lunch and tips are not included."
+        }
+      ],
+      "pick": "You like walking and wine and want to learn from a winemaker, not just taste.",
+      "skip": "You want the Seegrotte or have limited mobility: this day is on foot and by train, with no underground lake.",
+      "why": "<p><strong>Why it ranks #3:</strong> the deepest wine experience here and a real walk in the Vienna Woods. It has very few reviews so far, and no Seegrotte, which keeps it in third place.</p>",
+      "questions": [
+        {
+          "q": "Is the hike difficult?",
+          "a": "It is about 9 km through forest and vineyards, so you need comfortable shoes and normal fitness."
+        },
+        {
+          "q": "What happens in winter?",
+          "a": "From November to March the hike is replaced by a visit to Austria's second-oldest winery."
+        },
+        {
+          "q": "How do you get there?",
+          "a": "By train from Wien Mitte; the fare is included."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "No."
+        },
+        {
+          "q": "Who leads the tasting?",
+          "a": "A local winemaker in Gumpoldskirchen."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

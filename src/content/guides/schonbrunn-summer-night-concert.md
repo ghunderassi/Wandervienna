@@ -47,7 +47,7 @@ faq:
 
 If you want a dinner and concert evening at Schönbrunn, book the **[€147 evening tour, dinner and concert at the palace](#tour-dinner-concert)**. You walk the state rooms after the day crowds have left, eat a three-course Viennese dinner with drinks on the palace grounds, and finish with Mozart and Strauss in the Orangery, all on one ticket and on almost any night of the year. If you're in Vienna on **Friday 11 June 2027**, go to the Vienna Philharmonic's **free Summer Night Concert** in the palace gardens as well: my tips for that night are [below the ranking](#the-summer-night-concert-what-you-need-to-know).
 
-**I went to the Summer Night Concert at Schönbrunn**, and the photos on this page are mine. Below are the 5 bookable Schönbrunn evening concerts and who each suits, from a €58 concert-only ticket to the €147 full evening. Visiting in winter? See the [Christmas markets](/vienna-christmas-markets), including Schönbrunn's. Need a ride out to the palace by day? Compare the [hop-on hop-off buses](/best-hop-on-hop-off-bus-vienna).
+**Lucija and I went to the Summer Night Concert at Schönbrunn together**, and the photos on this page are ours. Below are the 5 bookable Schönbrunn evening concerts and who each suits, from a €58 concert-only ticket to the €147 full evening. Visiting in winter? See the [Christmas markets](/vienna-christmas-markets), including Schönbrunn's. Need a ride out to the palace by day? Compare the [hop-on hop-off buses](/best-hop-on-hop-off-bus-vienna).
 
 {{hero-list}}
 
@@ -87,6 +87,10 @@ The programme changes every year and is usually light, well-known classical musi
 - **Leave by the U4 or tram, not by taxi.** Tens of thousands leave at the same time after 22:00. The U4 runs extra trains, and walking 15 minutes to Hietzing or Meidling usually beats waiting for a car.
 
 <figure><img src="/images/schonbrunn-summer-night-concert/parterre-flowerbeds-palace-night.webp" alt="Schönbrunn Palace lit red at night with searchlights above the flower beds of the garden parterre"><figcaption>After dark: the palace lit up, searchlights and the flower parterre.</figcaption></figure>
+
+<figure><img src="/images/schonbrunn-summer-night-concert/palace-lit-red-searchlights-night.webp" alt="Schönbrunn Palace garden facade lit red with searchlights during the Summer Night Concert"><figcaption>The garden facade lit red, with searchlights over the roof.</figcaption></figure>
+
+<figure><img src="/images/schonbrunn-summer-night-concert/palace-facade-projection-night.webp" alt="Close-up of the lit Schönbrunn Palace facade with a projection and searchlights at night"><figcaption>Up close at the palace after the concert, with the presenting partner's projection on the facade.</figcaption></figure>
 
 <figure><img src="/images/schonbrunn-summer-night-concert/stage-shell-searchlights-night.webp" alt="The Summer Night Concert stage shell and searchlights at night in the Schönbrunn gardens"><figcaption>The stage and lights from the side of the gardens.</figcaption></figure>
 

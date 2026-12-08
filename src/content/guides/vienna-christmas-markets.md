@@ -10,6 +10,9 @@ heroAlt: Schönbrunn Palace courtyard, home of Vienna's palace Christmas market
 author: Balázs Sipos
 cards: vienna-christmas-markets
 related:
+  - title: Vienna State Opera Tour, Tickets & Standing Room
+    href: /vienna-state-opera-tour
+    image: /images/vienna-state-opera/auditorium-boxes-stage.webp
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
@@ -64,7 +67,7 @@ Entry to every market is free. Punch prices are for a standard punch or Glühwei
 | **Spittelberg** (7th) | 13 Nov to 23 Dec | Mon to Fri 14:00 to 21:30, weekends 11:00 to 21:30 | from €4.80 / €3 | Handmade gifts, old lanes |
 | **Am Hof** (1st) | 13 Nov to 23 Dec | Mon to Thu 11:00 to 21:00, Fri to Sun 10:00 to 21:00 | from €4 / €5 | Crafts, choirs, food until 22:00 |
 | **Freyung** (1st) | 14 Nov to 23 Dec | 10:00 to 21:00 | €5.50 | Glass ornaments, Advent music from 16:00 |
-| **Art Advent, Karlsplatz** (4th) | 13 Nov to 23 Dec | 12:00 to 20:00 (food to 21:00) | see board | Art, crafts, organic food |
+| **Art Advent, Karlsplatz** (4th, 5 min from the [State Opera](/vienna-state-opera-tour)) | 13 Nov to 23 Dec | 12:00 to 20:00 (food to 21:00) | see board | Art, crafts, organic food |
 | **Maria-Theresien-Platz** (1st) | 20 Nov to 26 Dec | Sun to Thu 11:00 to 21:00, Fri, Sat to 22:00 | see board | Between the two big museums |
 | **Stephansplatz** (1st) | 6 Nov to 26 Dec | 11:00 to 21:00 | €6.20 / €5 | A quick stop at the cathedral |
 | **University campus** (9th) | 13 Nov to 23 Dec | Mon to Wed 14:00 to 22:00, Thu, Fri to 23:00, Sat 11:00 to 23:00, Sun 11:00 to 21:00 | €5.50 / €5 | Curling, late nights, students |

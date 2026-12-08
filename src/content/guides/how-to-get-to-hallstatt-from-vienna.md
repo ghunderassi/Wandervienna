@@ -95,7 +95,7 @@ Since we didn’t opt for the hotel pickup, we arrived at **7:45 AM at Albertina
 -   ⏰ The **tour bus** departs at **8:00 AM sharp**
 -   💺**seating is first come, first served**
 
-so **arriving on time** is worth it. Albertinaplatz is also a short walk from Stop 1 of the [Vienna hop-on hop-off buses](/best-hop-on-hop-off-bus-vienna) at the State Opera, if you want to see the city on your other day.
+so **arriving on time** is worth it. Albertinaplatz is also a short walk from Stop 1 of the [Vienna hop-on hop-off buses](/best-hop-on-hop-off-bus-vienna) at the State Opera, if you want to see the city on your other day. The [State Opera's own tour](/vienna-state-opera-tour) takes 40 minutes and fits the same afternoon.
 
 #### The Bus 🚍
 

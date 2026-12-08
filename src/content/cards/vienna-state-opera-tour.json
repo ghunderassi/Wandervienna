@@ -1,0 +1,47 @@
+{
+  "heading": "Want a guide of your own? The private music tour with the State Opera",
+  "photoWaiver": "single recommended product on a visitor guide; owner's own State Opera photos used, product gallery photos not reachable from the build environment (2026-12-08)",
+  "checked": "2026-12-08",
+  "cards": [
+    {
+      "id": "private-music-tour",
+      "title": "Private Vienna Music Tour with State Opera Visit",
+      "kicker": "Best with a private guide",
+      "operator": "Vienna Bespoke",
+      "summary": "Your own state-certified guide: 45 minutes inside the State Opera, then a music walk to Beethoven's and Mozart's Vienna",
+      "photos": [
+        { "src": "/images/vienna-state-opera/grand-staircase.webp", "alt": "Grand staircase of the Vienna State Opera with marble statues and chandeliers", "own": true },
+        { "src": "/images/vienna-state-opera/auditorium-boxes-stage.webp", "alt": "Red and gold boxes of the Vienna State Opera auditorium next to the stage", "own": true },
+        { "src": "/images/vienna-state-opera/grand-staircase-statues-ceiling.webp", "alt": "Painted ceiling and statues above the State Opera grand staircase", "own": true },
+        { "src": "/images/vienna-state-opera/neue-burg-heldenplatz.webp", "alt": "Neue Burg wing of the Hofburg on Heldenplatz in Vienna", "own": true },
+        { "src": "/images/vienna-state-opera/st-stephens-cathedral-sunset.webp", "alt": "St Stephen's Cathedral in Vienna lit by the evening sun", "own": true }
+      ],
+      "price": { "from": 277, "currency": "USD", "unit": "per group (up to 15)" },
+      "book": { "url": "https://www.viator.com/tours/Vienna/Private-Vienna-Music-Tour/d454-185959P7" },
+      "ratings": [
+        { "site": "Viator", "score": 5.0, "count": 25, "url": "https://www.viator.com/tours/Vienna/Private-Vienna-Music-Tour/d454-185959P7" }
+      ],
+      "pills": [
+        { "icon": "🎭", "label": "45 min inside the Opera", "detail": "The tour starts with about 45 minutes at the State Opera with fast-track entry. The opera's own admission fee is not included, so add the house tour price per person (€18 for adults in 2026)." },
+        { "icon": "🎼", "label": "Music walk", "detail": "After the Opera you walk past Palais Lobkowitz (where Beethoven's Eroica premiered), the Hofburg chapel of the Vienna Boys Choir, the Mozart memorial in the Burggarten, the Volksgarten, Beethoven's Pasqualatihaus and St Stephen's Cathedral." },
+        { "icon": "⏱️", "label": "2.5 hours", "detail": "Start time is arranged with the guide, any day between 9:00 and 16:00. Ends at Stephansplatz." },
+        { "icon": "👥", "label": "Private, up to 15", "detail": "One price for the whole group, so it gets cheap per head for families and friends. Guests have booked it as groups of 4 to 8, kids and teens included." },
+        { "icon": "🏨", "label": "Hotel pickup in the centre", "detail": "If your hotel is in the inner city, the guide can pick you up there. Otherwise you meet by the fountain on the right side of the Opera, Opernring 2." },
+        { "icon": "🗣️", "label": "English", "detail": "English plus one more language, with a state-certified Austrian guide." },
+        { "icon": "♿", "label": "Wheelchair accessible", "detail": "Listed as wheelchair and stroller accessible." },
+        { "icon": "↩️", "label": "Free cancellation", "detail": "Cancel up to 24 hours before for a full refund. You can reserve now and pay later." }
+      ],
+      "pick": "You're a family or a small group who wants one guide to themselves, inside the Opera and around the composers' Vienna, at a time that suits you.",
+      "skip": "You're travelling solo or as a couple on a budget: the house's own 40-minute tour costs €18 a head and shows you the same rooms.",
+      "why": "<p><strong>Why it's the one to book:</strong> it is the only bookable guided tour of the State Opera with strong reviews right now. All 25 reviews are 5 stars, and guests keep naming the same guide for how much she knows about the house and the composers. You choose the start time, the guide can collect you from a central hotel, and the walk afterwards links the Opera to the places Beethoven, Mozart and Strauss lived and played.</p><p>Where it loses: the Opera admission is extra, and for two people the group price works out at over €100 each. Groups of 6 or more get the best value.</p>",
+      "questions": [
+        { "q": "Is the State Opera ticket included?", "a": "No. Fast-track entry is arranged, but you pay the Opera's admission on top (€18 for adults, €14 for under-27s, seniors and children in 2026)." },
+        { "q": "Do you see the auditorium?", "a": "Yes, the visit covers the public areas of the house, which on the standard route means the foyer, grand staircase, state rooms and the auditorium." },
+        { "q": "Can we start at any time?", "a": "You arrange the start time with the guide, any day between 9:00 and 16:00." },
+        { "q": "Is it good for kids?", "a": "Families with children and teens rate it highly; the guide adapts the stories to the group." },
+        { "q": "Where does it end?", "a": "At Stephansplatz in front of St Stephen's Cathedral, in the middle of the old town." }
+      ],
+      "tested": false
+    }
+  ]
+}

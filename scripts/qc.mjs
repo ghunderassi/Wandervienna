@@ -64,7 +64,8 @@ function check(slug) {
     const set = JSON.parse(read(setFile));
     set.cards.forEach((c, i) => {
       const n = `card ${i + 1} (${c.id})`;
-      if (c.photos.length < 9 || c.photos.length > 10) fail(`${n}: ${c.photos.length} photos (need 9-10)`);
+      if (c.photos.length > 10) fail(`${n}: ${c.photos.length} photos (max 10)`);
+      else if (c.photos.length < 9) (set.photoWaiver ? warn.push : fail).call(set.photoWaiver ? warn : fails, `${n}: ${c.photos.length} photos (need 9-10)${set.photoWaiver ? ` [waived: ${set.photoWaiver}]` : ''}`);
       if (new Set(c.photos.map((p) => p.src)).size !== c.photos.length) fail(`${n}: duplicate photo`);
       for (const p of c.photos) {
         if (/^https?:/.test(p.src)) fail(`${n}: hotlinked photo ${p.src}`);

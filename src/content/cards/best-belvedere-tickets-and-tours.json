@@ -1,0 +1,1114 @@
+{
+  "heading": "The ranking: 9 ways to see the Belvedere, scored",
+  "photoWaiver": "all photos are the owner's own from the Upper Belvedere (2026-12-08); product gallery photos not added",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Price per person set against what you get: ticket, guide, extra attractions. Tours that need a separate ticket are judged on the total."
+    },
+    {
+      "key": "art",
+      "label": "Art & context",
+      "weight": 25,
+      "explain": "How much you understand of what you see: a licensed guide or art historian, time spent with Klimt and Schiele, the palace history."
+    },
+    {
+      "key": "ease",
+      "label": "Ease & flexibility",
+      "weight": 20,
+      "explain": "Queue-free entry, time-slot freedom, meeting point, languages, and how easy it is to fit into your day."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product. Fewer than 50 reviews caps the score at 7, fewer than 10 at 6."
+    },
+    {
+      "key": "extras",
+      "label": "Free extras",
+      "weight": 10,
+      "explain": "Everything thrown in: gardens, headsets, temporary exhibitions, other attractions, transfers."
+    }
+  ],
+  "cards": [
+    {
+      "id": "guided-skip-line",
+      "title": "Skip-the-Line Upper Belvedere Guided Tour",
+      "kicker": "Best overall",
+      "operator": "Rosotravel",
+      "summary": "2-hour guided tour of the Upper Belvedere and gardens, entry ticket included",
+      "scores": {
+        "value": 8,
+        "art": 8,
+        "ease": 7,
+        "ratings": 9,
+        "extras": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/schiele-death-and-the-maiden.webp",
+          "alt": "Egon Schiele's Death and the Maiden on a pink wall in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp",
+          "alt": "View from the Upper Belvedere over the baroque gardens to St. Stephen's Cathedral",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-atlantes-upper-belvedere.webp",
+          "alt": "Sala Terrena with white stucco atlantes at the Upper Belvedere entrance",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/messerschmidt-character-heads.webp",
+          "alt": "Franz Xaver Messerschmidt's character heads on plinths in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/monet-le-pere-paul-belvedere.webp",
+          "alt": "Monet's portrait Le Père Paul in the Upper Belvedere",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 58.5,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/skip-the-line-upper-belvedere-tickets-and-guided-tour-vienna-t504451/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 545,
+          "url": "https://www.getyourguide.com/vienna-l7/skip-the-line-upper-belvedere-tickets-and-guided-tour-vienna-t504451/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.8,
+          "count": 79,
+          "url": "https://www.viator.com/tours/Vienna/Skip-the-line-Upper-Belvedere-Palace-Guided-Tour-Vienna/d454-265552P401"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎟️",
+          "label": "Ticket included",
+          "detail": "Your Upper Belvedere entry with a reserved time slot is in the price, so you walk past the ticket office queue. Tickets for the temporary exhibitions are included too."
+        },
+        {
+          "icon": "🖼️",
+          "label": "Klimt, Schiele, Monet",
+          "detail": "The guide takes you to The Kiss and the Vienna 1900 rooms, plus Schiele, Van Gogh and Monet, with the stories behind the paintings."
+        },
+        {
+          "icon": "🌳",
+          "label": "Gardens included",
+          "detail": "The tour also covers the baroque Belvedere gardens between the Upper and Lower palace."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2 hours",
+          "detail": "Two hours with the guide. After the tour you can stay in the museum as long as you like."
+        },
+        {
+          "icon": "🎧",
+          "label": "Headsets",
+          "detail": "You get a headset, so you hear the guide in a crowded room like the one with The Kiss."
+        },
+        {
+          "icon": "🗣️",
+          "label": "7 languages",
+          "detail": "Licensed guides in English, German, French, Italian, Spanish, Polish and Russian. You pick the language when you book."
+        },
+        {
+          "icon": "👥",
+          "label": "Max 24 people",
+          "detail": "Groups are limited to 24. A private option is available for your own group."
+        },
+        {
+          "icon": "📍",
+          "label": "Prinz-Eugen-Straße",
+          "detail": "Meets in front of the Art Corner restaurant, Prinz-Eugen-Straße 56, a few minutes from the Upper Belvedere. Be there 10 minutes early: late arrivals cannot join."
+        }
+      ],
+      "pick": "It's your first time at the Belvedere and you want The Kiss and Schiele explained by a licensed guide without queuing for a ticket, for about €35 more than the ticket alone.",
+      "skip": "You use a wheelchair or travel with a big bag: the tour is not suitable for wheelchair users and there is no luggage storage. Then the official ticket is the better choice.",
+      "why": "<p><strong>Why it ranks #1:</strong> for €58.50 you get the €23 entry ticket, a licensed guide for two hours, a headset, the temporary exhibitions and a walk through the gardens. That makes the guide cost about €35, less than the cheapest Klimt course here once you add its ticket. It has the most reviews of any guided tour here (545 on GetYourGuide alone) at 4.8, and it runs in seven languages.</p><p>Where it loses: you're tied to a fixed start time and a meeting point a few minutes from the entrance, and 24 people is a big group in a busy room.</p>",
+      "questions": [
+        {
+          "q": "Is the Belvedere entry ticket included?",
+          "a": "Yes. Skip-the-line entry to the Upper Belvedere with a time slot is in the price, plus the temporary exhibitions."
+        },
+        {
+          "q": "Does the tour include the Lower Belvedere?",
+          "a": "No. It covers the Upper Belvedere and the gardens. The Lower Belvedere and Belvedere 21 are not included."
+        },
+        {
+          "q": "Will I see The Kiss?",
+          "a": "Yes. Klimt's The Kiss is in the Upper Belvedere and is part of every tour."
+        },
+        {
+          "q": "Can I stay after the tour?",
+          "a": "Yes. Your ticket stays valid, so you can keep exploring the museum after the guide leaves."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before the tour."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "good-vienna",
+      "title": "Belvedere Palace Skip-the-Line Tour",
+      "kicker": "Best short guided tour",
+      "operator": "Good Vienna Tours",
+      "summary": "90-minute guided Upper Belvedere tour in 11 languages, ticket included",
+      "scores": {
+        "value": 8,
+        "art": 7,
+        "ease": 8,
+        "ratings": 9,
+        "extras": 6
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-atlantes-upper-belvedere.webp",
+          "alt": "Sala Terrena with white stucco atlantes at the Upper Belvedere entrance",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/koloman-moser-nude-youth-between-rocks.webp",
+          "alt": "Koloman Moser's Nude Youth Standing between Two Rocks",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/belvedere-baroque-hall-marble-angel.webp",
+          "alt": "Marble angel statue in a blue baroque gallery of the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-window-view-baroque-garden.webp",
+          "alt": "Belvedere gardens and the Vienna skyline seen from an Upper Belvedere window",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 53,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-belvedere-palace-skip-the-line-tour-t743368/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 327,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-belvedere-palace-skip-the-line-tour-t743368/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎟️",
+          "label": "Ticket included",
+          "detail": "Skip-the-line entry to the Upper Belvedere is in the price."
+        },
+        {
+          "icon": "⏱️",
+          "label": "90 minutes",
+          "detail": "A shorter tour than #1, so it fits before lunch or between two other sights."
+        },
+        {
+          "icon": "🗣️",
+          "label": "11 languages",
+          "detail": "English, German, Italian, Spanish, Polish, Russian, Ukrainian, Serbian, Croatian, Korean and Chinese, the widest choice here."
+        },
+        {
+          "icon": "👥",
+          "label": "Small-group option",
+          "detail": "Standard groups take up to 24 people. A small-group option caps it at 8, and private tours are possible."
+        },
+        {
+          "icon": "🎧",
+          "label": "Headsets",
+          "detail": "An audio device with headphones is included."
+        },
+        {
+          "icon": "📍",
+          "label": "At the palace",
+          "detail": "Meets at the Upper Belvedere, Prinz-Eugen-Straße 27. No refund if you arrive late."
+        },
+        {
+          "icon": "🔄",
+          "label": "Free cancellation",
+          "detail": "Cancel for free up to 24 hours before, or reserve now and pay later."
+        }
+      ],
+      "pick": "You want a guided Belvedere visit in 90 minutes, in a language other than English, or in a group of 8 rather than 24.",
+      "skip": "You want the gardens and the temporary exhibitions in the same tour: #1 includes both for about €5 more.",
+      "why": "<p><strong>Why it ranks #2:</strong> the same idea as #1, ticket plus licensed guide, for €53 and half an hour less. It meets right at the palace, offers 11 languages and has a small-group option of up to 8 people. Guests rate it 4.8 from 327 reviews, and one called it ideal if you know little about art history but want to learn.</p><p>Where it loses to #1: no garden walk or temporary exhibitions listed, and fewer reviews.</p>",
+      "questions": [
+        {
+          "q": "Is the ticket included?",
+          "a": "Yes, skip-the-line entry to the Upper Belvedere is in the price."
+        },
+        {
+          "q": "How long is the tour?",
+          "a": "About 90 minutes. You can stay in the museum afterwards."
+        },
+        {
+          "q": "Is there a small-group option?",
+          "a": "Yes. The small-group version has a maximum of 8 people, and private tours are available too."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "At the Upper Belvedere, Prinz-Eugen-Straße 27, 1030 Vienna."
+        },
+        {
+          "q": "Which languages are offered?",
+          "a": "Eleven, including English, German, Spanish, Italian, Korean and Chinese."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "official-ticket",
+      "title": "Upper Belvedere Entry Ticket",
+      "kicker": "Cheapest way in",
+      "operator": "Belvedere (official)",
+      "summary": "Official timed ticket for The Kiss and the whole permanent collection",
+      "scores": {
+        "value": 9,
+        "art": 5,
+        "ease": 10,
+        "ratings": 9,
+        "extras": 4
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp",
+          "alt": "View from the Upper Belvedere over the baroque gardens to St. Stephen's Cathedral",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/messerschmidt-character-heads.webp",
+          "alt": "Franz Xaver Messerschmidt's character heads on plinths in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/monet-le-pere-paul-gallery.webp",
+          "alt": "Gallery with Monet's Le Père Paul and a sculpture in a glass case",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/platzer-samsons-revenge.webp",
+          "alt": "Johann Georg Platzer's painting Samson's Revenge on a red wall",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/portraits-courtly-society-room.webp",
+          "alt": "Portraits of a Courtly Society room in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/gothic-winged-altars-belvedere.webp",
+          "alt": "Gothic winged altars in the Belvedere medieval collection",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 23,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-art-and-architecture-in-the-belvedere-t47912/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 18793,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-art-and-architecture-in-the-belvedere-t47912/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.3,
+          "count": 984,
+          "url": "https://www.viator.com/tours/Vienna/Belvedere-Museum-Vienna-Admission-Including-Klimts-Kiss/d454-76532P1"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎟️",
+          "label": "Official ticket",
+          "detail": "Sold by the Belvedere itself at the museum's own price of €23. You go straight to the entrance with the ticket on your phone."
+        },
+        {
+          "icon": "🕘",
+          "label": "Time slot",
+          "detail": "You pick an entry time. Arrive 15 minutes before it. Once inside, you can stay as long as you like."
+        },
+        {
+          "icon": "👶",
+          "label": "Under 19 free",
+          "detail": "Children and teenagers under 19 get in free. Seniors over 65 and students under 26 pay €19 at the museum."
+        },
+        {
+          "icon": "🖼️",
+          "label": "Whole collection",
+          "detail": "The Kiss, the Klimt and Schiele rooms, Monet, Van Gogh, the Messerschmidt heads, the baroque state rooms and the medieval art."
+        },
+        {
+          "icon": "🧥",
+          "label": "Free lockers",
+          "detail": "Coats, backpacks and handbags go in free lockers. Large luggage is not accepted."
+        },
+        {
+          "icon": "🎧",
+          "label": "Audio guide extra",
+          "detail": "The audio guide costs €5 at the museum, in 12 languages. Bring your own 3.5 mm headphones."
+        },
+        {
+          "icon": "🔄",
+          "label": "Free cancellation",
+          "detail": "Free cancellation up to 24 hours before, and you can reserve now and pay later."
+        }
+      ],
+      "pick": "You know what you want to see, you like your own pace, or you're visiting with kids under 19, who get in free.",
+      "skip": "You want to understand what you're looking at: there is little information on the walls, and a guide or the €5 audio guide makes a big difference.",
+      "why": "<p><strong>Why it ranks #3:</strong> it's the cheapest way in, the most flexible, and the best-reviewed listing here (4.6 from almost 19,000 reviews). The price is the same as at the museum's own website, and your visit has no time limit once you're in.</p><p>Where it loses to #1 and #2: there's no guide, and the wall labels are short. For the Klimt rooms that matters.</p>",
+      "questions": [
+        {
+          "q": "Does the ticket include The Kiss?",
+          "a": "Yes. The Kiss and the rest of the permanent collection are in the Upper Belvedere, and this ticket covers it."
+        },
+        {
+          "q": "Is it the same as buying at the museum?",
+          "a": "Yes. It is the official Belvedere ticket at the museum price of €23."
+        },
+        {
+          "q": "Do children need a ticket?",
+          "a": "No. Children and teenagers under 19 get in free."
+        },
+        {
+          "q": "Is an audio guide included?",
+          "a": "No. You can rent one at the museum for €5."
+        },
+        {
+          "q": "How long can I stay?",
+          "a": "As long as you like. You only need to enter during your time slot."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "klimt-1900",
+      "title": "Klimt & Vienna around 1900",
+      "kicker": "Best for art lovers",
+      "operator": "Kolja Kramer, History of Art Academy",
+      "summary": "A crash course on Klimt and The Kiss with a PhD art historian, inside the museum",
+      "scores": {
+        "value": 6,
+        "art": 10,
+        "ease": 6,
+        "ratings": 7,
+        "extras": 3
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/koloman-moser-nude-youth-between-rocks.webp",
+          "alt": "Koloman Moser's Nude Youth Standing between Two Rocks",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/schiele-death-and-the-maiden.webp",
+          "alt": "Egon Schiele's Death and the Maiden on a pink wall in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/monet-le-pere-paul-belvedere.webp",
+          "alt": "Monet's portrait Le Père Paul in the Upper Belvedere",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 55,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-klimt-2-hour-guided-city-walk-museum-tour-t274307/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 58,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-klimt-2-hour-guided-city-walk-museum-tour-t274307/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎓",
+          "label": "PhD art historian",
+          "detail": "Led by Kolja Kramer, an art historian who wrote a book about The Kiss."
+        },
+        {
+          "icon": "🖼️",
+          "label": "Klimt & Vienna 1900",
+          "detail": "The Secession, The Kiss, symbolism, impressionism and expressionism, with Monet, Van Gogh and Munch along the way."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Ticket not included",
+          "detail": "Buy your own Upper Belvedere ticket (€23) for the matching time slot. No refund if you arrive without one or in the wrong slot."
+        },
+        {
+          "icon": "⏱️",
+          "label": "About 1 hour",
+          "detail": "Listed as one hour of guiding inside the Upper Belvedere. You can stay longer on your own ticket."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English or German",
+          "detail": "The course runs in English and German."
+        },
+        {
+          "icon": "📍",
+          "label": "Inside the museum",
+          "detail": "Starts inside the Upper Belvedere, Prinz-Eugen-Straße 27."
+        }
+      ],
+      "pick": "You care about Klimt more than about palaces and want the meaning behind The Kiss from someone who wrote a book on it.",
+      "skip": "You want one price for everything: with the €23 ticket it costs €78, more than #1, which includes the ticket and the gardens.",
+      "why": "<p><strong>Why it ranks #4:</strong> no other option here goes as deep on Klimt. One guest called it the best guided tour they had done anywhere, and with a small group it can feel like a private tour. But the ticket is extra, so the real price is about €78 and you have to line up two bookings.</p>",
+      "questions": [
+        {
+          "q": "Is the Belvedere ticket included?",
+          "a": "No. Buy an Upper Belvedere ticket for the same time slot before you go."
+        },
+        {
+          "q": "Who is the guide?",
+          "a": "Kolja Kramer, an art historian with a PhD and author of a book on The Kiss."
+        },
+        {
+          "q": "Is it a walking tour of the city?",
+          "a": "No. It takes place inside the Upper Belvedere."
+        },
+        {
+          "q": "What does it cost in total?",
+          "a": "€55 for the course plus €23 for the ticket, so €78 per adult."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "klimt-3-museums",
+      "title": "Gustav Klimt's Art in 3 Museums with Tickets",
+      "kicker": "Best Klimt day",
+      "operator": "ART WITH ME! Museum Tours",
+      "summary": "Belvedere, the Secession and the Leopold Museum with an art historian and a taxi",
+      "scores": {
+        "value": 4,
+        "art": 10,
+        "ease": 6,
+        "ratings": 7,
+        "extras": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/koloman-moser-nude-youth-between-rocks.webp",
+          "alt": "Koloman Moser's Nude Youth Standing between Two Rocks",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/schiele-death-and-the-maiden.webp",
+          "alt": "Egon Schiele's Death and the Maiden on a pink wall in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-atlantes-upper-belvedere.webp",
+          "alt": "Sala Terrena with white stucco atlantes at the Upper Belvedere entrance",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 310,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-tour-of-gustav-klimts-art-in-3-museums-with-tickets-t430780/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 5.0,
+          "count": 29,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-tour-of-gustav-klimts-art-in-3-museums-with-tickets-t430780/"
+        },
+        {
+          "site": "Viator",
+          "score": 5.0,
+          "count": 18,
+          "url": "https://www.viator.com/tours/Vienna/Albertina-Art-Tour-from-Albrecht-Durer-to-Gerhard-Richter/d454-68629P28"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏛️",
+          "label": "3 museums",
+          "detail": "The Upper Belvedere for The Kiss, the Secession for the Beethoven Frieze and the Leopold Museum for Klimt and Schiele."
+        },
+        {
+          "icon": "🎟️",
+          "label": "All tickets included",
+          "detail": "Entry to all three museums is in the price."
+        },
+        {
+          "icon": "🚕",
+          "label": "Taxi included",
+          "detail": "A taxi takes you from the Belvedere to the Secession."
+        },
+        {
+          "icon": "🎓",
+          "label": "Art historian",
+          "detail": "Your guide is an art historian."
+        },
+        {
+          "icon": "⏱️",
+          "label": "3 hours",
+          "detail": "Three museums in three hours, so it is a full half-day."
+        },
+        {
+          "icon": "🗣️",
+          "label": "3 languages",
+          "detail": "English, German or Russian."
+        },
+        {
+          "icon": "📍",
+          "label": "Belvedere",
+          "detail": "Starts at the Belvedere, Prinz-Eugen-Straße 27."
+        }
+      ],
+      "pick": "Klimt is the reason you came to Vienna and you want The Kiss, the Beethoven Frieze and the Leopold Klimts in one guided half-day.",
+      "skip": "You only care about the Belvedere: #1 covers it with a guide for a fifth of the price.",
+      "why": "<p><strong>Why it ranks #5:</strong> it's the only option that puts all of Vienna's big Klimt works in one go, with three tickets and a taxi included. Every review is 5 stars on both sites. At €310 per adult it's a splurge, and the scores reflect that.</p>",
+      "questions": [
+        {
+          "q": "Which museums do you visit?",
+          "a": "The Upper Belvedere, the Secession and the Leopold Museum."
+        },
+        {
+          "q": "Are the museum tickets included?",
+          "a": "Yes, entry to all three museums is included."
+        },
+        {
+          "q": "How do you get between museums?",
+          "a": "A taxi from the Belvedere to the Secession is included. The Leopold Museum is a short walk from there."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "About 3 hours."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "small-group-art-historian",
+      "title": "Belvedere Palace & Museum Tour",
+      "kicker": "Best small-group tour",
+      "operator": "insightcities",
+      "summary": "2.5-hour palace, gardens and gallery tour with an art historian, ticket included",
+      "scores": {
+        "value": 4,
+        "art": 9,
+        "ease": 6,
+        "ratings": 8,
+        "extras": 5
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-frescoed-hall.webp",
+          "alt": "Frescoed baroque hall with marbled walls in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/belvedere-baroque-hall-marble-angel.webp",
+          "alt": "Marble angel statue in a blue baroque gallery of the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp",
+          "alt": "View from the Upper Belvedere over the baroque gardens to St. Stephen's Cathedral",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/belvedere-baroque-altar-room.webp",
+          "alt": "Baroque altarpiece in a gilded stucco room of the Upper Belvedere",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 150,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/belvedere-world-class-art-aristocratic-utopias-tour-t48988/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 20,
+          "url": "https://www.getyourguide.com/vienna-l7/belvedere-world-class-art-aristocratic-utopias-tour-t48988/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.7,
+          "count": 84,
+          "url": "https://www.viator.com/tours/Vienna/Belvedere-Palace-3-Hour-Small-Group-History-Tour-in-Vienna-World-Class-Art-in-an-Aristocratic-Utopia/d454-10847P27"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎓",
+          "label": "Art historian guide",
+          "detail": "Led by an art historian, in English."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2.5 hours",
+          "detail": "The longest single-museum tour here: architecture, gardens and the collection."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Ticket included",
+          "detail": "Upper Belvedere entry for adults is included."
+        },
+        {
+          "icon": "🌳",
+          "label": "Palace & gardens",
+          "detail": "Covers Prince Eugene's baroque palace and the gardens as well as the paintings."
+        },
+        {
+          "icon": "👥",
+          "label": "Small or private",
+          "detail": "Runs as a small group, with a private option."
+        },
+        {
+          "icon": "📍",
+          "label": "Ticket office",
+          "detail": "Meet at the ticket office entrance, on the right as you enter the garden from Prinz-Eugen-Straße, not at the main palace door."
+        }
+      ],
+      "pick": "You want a slow, deep visit in a small English-speaking group and the palace's history as much as the paintings.",
+      "skip": "You're watching your budget: #1 gives you a guide and the ticket for about a third of the price.",
+      "why": "<p><strong>Why it ranks #6:</strong> the most complete single-museum tour, with an art historian, the palace, the gardens and the collection over 2.5 hours, in a small group. Guests rate the guides highly. The €150 price is what holds it back.</p>",
+      "questions": [
+        {
+          "q": "Is the entry ticket included?",
+          "a": "Yes, Upper Belvedere entry for adults is included."
+        },
+        {
+          "q": "How big are the groups?",
+          "a": "Small groups, with a private option available."
+        },
+        {
+          "q": "Where do we meet?",
+          "a": "At the ticket office entrance, on the right as you enter the garden from Prinz-Eugen-Straße."
+        },
+        {
+          "q": "Is it only in English?",
+          "a": "Yes, the tour is in English."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "big-bus-pass",
+      "title": "Vienna 3, 4 or 5-Attraction Pass: Schönbrunn, Belvedere, Bus",
+      "kicker": "Best combo",
+      "operator": "Big Bus Vienna",
+      "summary": "Belvedere ticket, Schönbrunn Grand Tour and 48 hours of hop-on hop-off bus",
+      "scores": {
+        "value": 7,
+        "art": 4,
+        "ease": 6,
+        "ratings": 7,
+        "extras": 10
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-window-view-baroque-garden.webp",
+          "alt": "Belvedere gardens and the Vienna skyline seen from an Upper Belvedere window",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/sala-terrena-atlantes-upper-belvedere.webp",
+          "alt": "Sala Terrena with white stucco atlantes at the Upper Belvedere entrance",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 95,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-3-4-or-5-attraction-pass-schonbrunn-belvedere-bus-t771490/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 158,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-3-4-or-5-attraction-pass-schonbrunn-belvedere-bus-t771490/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏰",
+          "label": "Schönbrunn Grand Tour",
+          "detail": "The 40-room Grand Tour of Schönbrunn Palace with audio guide."
+        },
+        {
+          "icon": "🖼️",
+          "label": "Belvedere ticket",
+          "detail": "Entry to the Belvedere exhibition, including Klimt's The Kiss."
+        },
+        {
+          "icon": "🚌",
+          "label": "48h hop-on hop-off",
+          "detail": "48 hours on the Big Bus hop-on hop-off buses, which stop at both palaces."
+        },
+        {
+          "icon": "🛳️",
+          "label": "Cruise & Ferris wheel",
+          "detail": "The 4-attraction version adds a Danube or canal cruise, the 5-attraction version adds the Giant Ferris Wheel with fast-track entry."
+        },
+        {
+          "icon": "📅",
+          "label": "7 days to use it",
+          "detail": "You can spread the attractions over 7 days from first use."
+        },
+        {
+          "icon": "🔁",
+          "label": "Exchange first",
+          "detail": "Swap your voucher with Big Bus staff at any stop before you visit the attractions."
+        },
+        {
+          "icon": "👶",
+          "label": "Under 4 free",
+          "detail": "Children up to 4 ride free and need no ticket."
+        }
+      ],
+      "pick": "You're in Vienna for 2 or 3 days and want Schönbrunn, The Kiss and a way to get around on one ticket.",
+      "skip": "You only want the Belvedere, or you hate the extra step of exchanging a voucher at a bus stop first.",
+      "why": "<p><strong>Why it ranks #7:</strong> the most for your money if you were going to do Schönbrunn and a bus tour anyway. A 48-hour bus ticket, the Schönbrunn Grand Tour and the Belvedere cost more separately. It drops in the ranking because it says nothing about the art, and some guests report hiccups activating the voucher.</p><p>See how Big Bus compares with the other operator in my <a href=\"/best-hop-on-hop-off-bus-vienna\">hop-on hop-off bus guide</a>.</p>",
+      "questions": [
+        {
+          "q": "Which Belvedere does it include?",
+          "a": "A Belvedere ticket with access to the exhibition and Klimt's The Kiss, which is in the Upper Belvedere."
+        },
+        {
+          "q": "Do I have to use everything on one day?",
+          "a": "No. You have 7 days from first use."
+        },
+        {
+          "q": "How do I get the tickets?",
+          "a": "Exchange your mobile voucher or QR code with Big Bus staff at any stop."
+        },
+        {
+          "q": "Is a river cruise included?",
+          "a": "Only in the 4 and 5-attraction versions."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "lower-belvedere",
+      "title": "Lower Belvedere Ticket & Temporary Exhibitions",
+      "kicker": "Best add-on",
+      "operator": "Belvedere (official)",
+      "summary": "Prince Eugene's residence, the Orangery and the palace stables",
+      "scores": {
+        "value": 7,
+        "art": 4,
+        "ease": 9,
+        "ratings": 6,
+        "extras": 5
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/gothic-winged-altars-belvedere.webp",
+          "alt": "Gothic winged altars in the Belvedere medieval collection",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/art-in-the-service-of-faith-room.webp",
+          "alt": "Art in the Service of Faith room with medieval Madonna statues",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/romanesque-crucifix-belvedere.webp",
+          "alt": "Romanesque wooden crucifix lit in a dark room of the Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/belvedere-altar-room-stucco-ceiling.webp",
+          "alt": "Small Gothic altar under a painted stucco ceiling in the Belvedere",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 20,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-entry-ticket-for-lower-belvedere-t446786/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.1,
+          "count": 437,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-entry-ticket-for-lower-belvedere-t446786/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.0,
+          "count": 39,
+          "url": "https://www.viator.com/tours/Vienna/Belvedere-Museum-Lower-Belvedere/d454-76532P2"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏛️",
+          "label": "Prince Eugene's home",
+          "detail": "The Lower Belvedere was the prince's residence, finished in 1716, with baroque state rooms."
+        },
+        {
+          "icon": "🖼️",
+          "label": "Temporary exhibitions",
+          "detail": "Current shows: Erna Rosenstein until 10 January 2027 and Erika Giovanna Klien until 31 January 2027."
+        },
+        {
+          "icon": "🌿",
+          "label": "Orangery & stables",
+          "detail": "Entry to the Orangery and the Prunkstall (palace stables) is included."
+        },
+        {
+          "icon": "🚫",
+          "label": "No Kiss",
+          "detail": "The Kiss is in the Upper Belvedere, not here. For both, the museum's 2-in-1 ticket costs €32."
+        },
+        {
+          "icon": "🕘",
+          "label": "Time slot",
+          "detail": "Pick a time when booking and arrive 15 minutes early. Open daily 10:00 to 18:00."
+        },
+        {
+          "icon": "👶",
+          "label": "Under 19 free",
+          "detail": "Children and teenagers under 19 get in free."
+        }
+      ],
+      "pick": "You've already seen the Upper Belvedere, or you're mainly here for a temporary exhibition.",
+      "skip": "It's your first visit and you came for Klimt: The Kiss is in the Upper Belvedere at the other end of the garden.",
+      "why": "<p><strong>Why it ranks #8:</strong> a fair price for the palace rooms and the changing exhibitions, and a short walk through the free gardens from the Upper Belvedere. It ranks low because it doesn't include the main collection, and reviews (4.1) are lower than for the Upper Belvedere.</p>",
+      "questions": [
+        {
+          "q": "Is The Kiss in the Lower Belvedere?",
+          "a": "No. The Kiss hangs in the Upper Belvedere."
+        },
+        {
+          "q": "Can I visit both palaces on one day?",
+          "a": "Yes. The museum's 2-in-1 ticket for both costs €32."
+        },
+        {
+          "q": "What are the opening hours?",
+          "a": "Daily 10:00 to 18:00; on 24 December until 14:00."
+        },
+        {
+          "q": "Is there a guide?",
+          "a": "No, this is an entry ticket."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "private-livtours",
+      "title": "Belvedere & The Best of Gustav Klimt Private Tour",
+      "kicker": "Best private tour",
+      "operator": "LivTours",
+      "summary": "2-hour private tour of the Upper Belvedere and gardens, tickets included",
+      "scores": {
+        "value": 2,
+        "art": 9,
+        "ease": 7,
+        "ratings": 6,
+        "extras": 5
+      },
+      "photos": [
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/schiele-death-and-the-maiden.webp",
+          "alt": "Egon Schiele's Death and the Maiden on a pink wall in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/klimt-the-kiss-crowd-upper-belvedere.webp",
+          "alt": "Crowd in front of Klimt's The Kiss in the Upper Belvedere",
+          "own": true
+        },
+        {
+          "src": "/images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp",
+          "alt": "View from the Upper Belvedere over the baroque gardens to St. Stephen's Cathedral",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 449,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-belvedere-the-best-of-gustav-klimt-private-tour-t569820/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.9,
+          "count": 8,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-belvedere-the-best-of-gustav-klimt-private-tour-t569820/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "👤",
+          "label": "Private guide",
+          "detail": "Just your party and the guide."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Tickets included",
+          "detail": "Timed-entry tickets to the Upper Belvedere are included."
+        },
+        {
+          "icon": "🖼️",
+          "label": "Klimt and more",
+          "detail": "The Kiss and other Klimt works, plus Schiele, Monet, Van Gogh and Rodin."
+        },
+        {
+          "icon": "🌳",
+          "label": "Garden walk",
+          "detail": "Includes a walk in the Belvedere gardens."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2 hours",
+          "detail": "The tour ends inside the museum, so you can keep exploring."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English",
+          "detail": "Live guide in English."
+        }
+      ],
+      "pick": "You want a guide all to yourselves, at your pace, and price is not the deciding factor.",
+      "skip": "You're one or two people on a normal budget: #1 covers the same rooms for €58.50 each.",
+      "why": "<p><strong>Why it ranks #9:</strong> a fully private Klimt tour with tickets and the gardens, rated 4.9. But with only 8 reviews and a price from €449, it can't beat the group tours on value.</p>",
+      "questions": [
+        {
+          "q": "Is it really private?",
+          "a": "Yes, only your group and the guide."
+        },
+        {
+          "q": "Are tickets included?",
+          "a": "Yes, timed-entry tickets for the Upper Belvedere."
+        },
+        {
+          "q": "Which artists do we see?",
+          "a": "Klimt, including The Kiss, plus Schiele, Monet, Van Gogh and Rodin."
+        },
+        {
+          "q": "Can we stay after the tour?",
+          "a": "Yes. It ends inside the museum."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, for free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

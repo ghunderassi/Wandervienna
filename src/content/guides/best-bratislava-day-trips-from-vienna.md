@@ -10,6 +10,9 @@ heroAlt: Bratislava Castle above the old town
 author: Balázs Sipos
 cards: best-bratislava-day-trips-from-vienna
 related:
+  - title: Belvedere Tickets & Klimt Tours
+    href: /best-belvedere-tickets-and-tours
+    image: /images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp
   - title: Best Wachau Valley Day Trips from Vienna
     href: /best-wachau-day-trips-from-vienna
     image: /images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp

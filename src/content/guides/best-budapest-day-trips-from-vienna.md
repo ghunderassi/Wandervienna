@@ -10,6 +10,9 @@ heroAlt: Hungarian Parliament across the Danube in Budapest
 author: Balázs Sipos
 cards: best-budapest-day-trips-from-vienna
 related:
+  - title: Belvedere Tickets & Klimt Tours
+    href: /best-belvedere-tickets-and-tours
+    image: /images/best-belvedere-tickets-and-tours/upper-belvedere-view-gardens-st-stephens.webp
   - title: Best Bratislava Day Trips from Vienna
     href: /best-bratislava-day-trips-from-vienna
     image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp

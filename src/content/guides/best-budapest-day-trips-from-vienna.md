@@ -10,6 +10,9 @@ heroAlt: Hungarian Parliament across the Danube in Budapest
 author: Balázs Sipos
 cards: best-budapest-day-trips-from-vienna
 related:
+  - title: Vienna Chocolate Museum & Workshops
+    href: /vienna-chocolate-museum
+    image: /images/vienna-chocolate-museum/heindl-schokomuseum-chocolate-fountain.webp
   - title: Best Bratislava Day Trips from Vienna
     href: /best-bratislava-day-trips-from-vienna
     image: /images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp

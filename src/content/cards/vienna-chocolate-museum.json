@@ -1,0 +1,560 @@
+{
+  "heading": "The ranking: 7 chocolate and sweet experiences in Vienna, scored",
+  "photoWaiver": "product galleries not reachable from the build environment; owner's own SchokoMuseum photos are used in the Heindl section, card photos to follow",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "sweet",
+      "label": "Chocolate & sweets",
+      "weight": 30,
+      "explain": "How much chocolate or pastry you actually make, taste and take away. Hands-on chocolate scores highest."
+    },
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Price per person set against the time, the tastings and what you carry home."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product. Fewer than 50 reviews caps the score at 7, fewer than 10 at 6."
+    },
+    {
+      "key": "ease",
+      "label": "Time & location",
+      "weight": 15,
+      "explain": "How long it takes, how easy the start point is to reach by U-Bahn, and how well it fits into a sightseeing day."
+    },
+    {
+      "key": "extras",
+      "label": "Freebies & take-home",
+      "weight": 10,
+      "explain": "Everything included on top: drinks, snacks, recipes, certificates, boxes, aprons, museum entry."
+    }
+  ],
+  "cards": [
+    {
+      "id": "chocolate-bar",
+      "title": "Chocolate Workshop in the Chocolate Museum Vienna",
+      "kicker": "Best overall",
+      "operator": "Chocolate Museum Vienna (BO-YO)",
+      "summary": "Temper and decorate 3 chocolate bars, drink an Aztec hot chocolate, take it all home",
+      "scores": { "sweet": 9, "value": 8, "ratings": 9, "ease": 8, "extras": 9 },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-kunsthistorisches-museum.webp",
+          "alt": "Vienna's Ringstrasse museums, a short U-Bahn ride from the Chocolate Museum Vienna",
+          "own": false
+        }
+      ],
+      "price": { "from": 47, "currency": "EUR", "unit": "person" },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-chocolate-museum-tour-make-your-own-chocolate-bar-t212307/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 1991,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-chocolate-museum-tour-make-your-own-chocolate-bar-t212307/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍫",
+          "label": "3 bars to take home",
+          "detail": "You design and decorate three chocolate bars of your own and take them home the same day."
+        },
+        {
+          "icon": "⚙️",
+          "label": "Tempering machine",
+          "detail": "You work with a professional chocolate tempering machine, led by a chocolatier. No experience needed."
+        },
+        {
+          "icon": "☕",
+          "label": "Aztec hot chocolate",
+          "detail": "You make and taste \"Xocolate\", a spiced Aztec-style hot chocolate. Snacks are included too."
+        },
+        {
+          "icon": "🏛️",
+          "label": "Museum entry included",
+          "detail": "Entry to the small interactive museum is in the price. Plan about 15 minutes for it."
+        },
+        {
+          "icon": "📜",
+          "label": "Certificate",
+          "detail": "Everyone gets a signed chocolatier certificate at the end."
+        },
+        {
+          "icon": "⏱️",
+          "label": "1 hour",
+          "detail": "Short enough to fit between two sights. The museum is open daily from 10:00 to 18:00."
+        },
+        {
+          "icon": "📍",
+          "label": "Schönbrunner Str. 99",
+          "detail": "In the 5th district, a 3-minute walk from Pilgramgasse on the U4. Buses 12A and 14A stop outside. The U4 continues to Schönbrunn Palace."
+        },
+        {
+          "icon": "👨‍👩‍👧",
+          "label": "Kids from 5",
+          "detail": "Made for children and adults. Not recommended under 5; under-12s need an adult with a ticket. English or German."
+        }
+      ],
+      "pick": "You want to make chocolate yourself in one hour, close to the centre, and leave with something to eat or give away. Works on any day of the week, with kids too.",
+      "skip": "You want a big museum or a factory to look around: the museum part is about 15 minutes. For production lines and tastings, go to the Heindl SchokoMuseum instead.",
+      "why": "<p><strong>Why it ranks #1:</strong> it is the most chocolate per euro and per minute on this list. For €47 you get the museum, an Aztec hot chocolate, snacks, a certificate and three bars you tempered and decorated yourself, all in an hour, near a U4 stop and open seven days a week. Nearly 2,000 reviews average 4.6.</p><p>Where it loses: the museum itself is small, and the Mozartkugel workshop in the same building gives you more to take home.</p>",
+      "questions": [
+        { "q": "Do I take the chocolate home?", "a": "Yes. The three bars you decorate are yours to take home." },
+        { "q": "Is museum entry included?", "a": "Yes. Entry to the Chocolate Museum Vienna is part of the workshop price." },
+        { "q": "Can children join?", "a": "Yes, the workshop is made for children and adults. It is not recommended under 5, and children under 12 need an adult who also has a ticket." },
+        { "q": "What language is the workshop in?", "a": "English or German, led by a chocolatier." },
+        { "q": "Can I cancel?", "a": "Yes, free cancellation up to 24 hours before for a full refund." }
+      ]
+    },
+    {
+      "id": "mozartkugel",
+      "title": "Mozartkugel Workshop",
+      "kicker": "Best edible souvenir",
+      "operator": "Chocolate Museum Vienna (BO-YO)",
+      "summary": "Make 24 Mozartkugeln, wrap them in foil and carry them home in a box",
+      "scores": { "sweet": 10, "value": 7, "ratings": 9, "ease": 7, "extras": 9 },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-walking-tour-josefsplatz.webp",
+          "alt": "Josefsplatz in Vienna's old town, a short ride from the Mozartkugel workshop",
+          "own": false
+        }
+      ],
+      "price": { "from": 70, "currency": "EUR", "unit": "person" },
+      "book": { "url": "https://www.getyourguide.com/vienna-l7/mozartkugel-workshop-t533940/" },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 168,
+          "url": "https://www.getyourguide.com/vienna-l7/mozartkugel-workshop-t533940/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎁",
+          "label": "24 Mozartkugeln",
+          "detail": "You go home with 24 Mozartkugeln you made yourself, packed in a box: the best souvenir on this list."
+        },
+        {
+          "icon": "🍫",
+          "label": "Pick your coating",
+          "detail": "Milk, white or dark chocolate, and a choice of coloured foils to wrap them in."
+        },
+        {
+          "icon": "🍊",
+          "label": "Orange hot chocolate",
+          "detail": "Ingredients for a \"Maria Antonietta\" orange hot chocolate are included."
+        },
+        {
+          "icon": "🧰",
+          "label": "Everything provided",
+          "detail": "Ingredients, tools, foils, the box and a chocolatier to guide you."
+        },
+        {
+          "icon": "⏱️",
+          "label": "1.5 hours",
+          "detail": "Half an hour longer than the chocolate bar workshop."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English only",
+          "detail": "The workshop runs in English."
+        },
+        {
+          "icon": "📍",
+          "label": "Schönbrunner Str. 99",
+          "detail": "Same building as the #1 workshop, a 3-minute walk from Pilgramgasse (U4)."
+        },
+        {
+          "icon": "⚠️",
+          "label": "Contains nuts",
+          "detail": "Classic Mozartkugeln have a pistachio marzipan and nougat centre, and the workshop is not suitable with a nut allergy."
+        }
+      ],
+      "pick": "You want a present to bring home from Austria and like the idea that you made every single one of the 24 chocolates in the box.",
+      "skip": "You have a nut allergy, or you only have an hour: the #1 workshop is shorter and €23 cheaper.",
+      "why": "<p><strong>Why it ranks #2:</strong> no other experience here gives you this much chocolate to take away. You make 24 Mozartkugeln, Austria's best-known sweet, from the filling to the foil, and drink an orange hot chocolate while they set. A 4.7 average from 168 reviews.</p><p>Where it loses: €70 is €23 more than the bar workshop for 30 extra minutes, it is in English only, and it is out for anyone with a nut allergy.</p>",
+      "questions": [
+        { "q": "How many Mozartkugeln do I make?", "a": "24, and they go home with you in a box." },
+        { "q": "Can I choose the chocolate?", "a": "Yes: milk, white or dark coating, and a selection of foils." },
+        { "q": "Is it suitable with a nut allergy?", "a": "No. The workshop is not suitable for people with nut allergies." },
+        { "q": "Can children take part?", "a": "Children can join with an adult; unaccompanied minors are not allowed." },
+        { "q": "Can I cancel?", "a": "Yes, free cancellation up to 24 hours before for a full refund." }
+      ]
+    },
+    {
+      "id": "strudel-show",
+      "title": "Gerstner Apple Strudel Show & Tasting at Schönbrunn",
+      "kicker": "Best quick stop",
+      "operator": "Gerstner K. u. K. Hofzuckerbäcker",
+      "summary": "20-minute strudel show at Schönbrunn Palace, with strudel, coffee and the recipe",
+      "scores": { "sweet": 6, "value": 9, "ratings": 9, "ease": 9, "extras": 8 },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Schönbrunn Palace courtyard, where the Gerstner strudel show takes place",
+          "own": false
+        }
+      ],
+      "price": { "from": 19.9, "currency": "EUR", "unit": "person" },
+      "book": { "url": "https://www.getyourguide.com/vienna-l7/wien-gerstner-kuk-hofzuckerbacker-backshow-verkostung-t652816/" },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 1055,
+          "url": "https://www.getyourguide.com/vienna-l7/wien-gerstner-kuk-hofzuckerbacker-backshow-verkostung-t652816/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🥧",
+          "label": "Strudel tasting",
+          "detail": "A slice of the freshly baked apple strudel from the show."
+        },
+        {
+          "icon": "☕",
+          "label": "Viennese coffee",
+          "detail": "A cup of traditional Viennese coffee is included."
+        },
+        {
+          "icon": "📜",
+          "label": "Original recipe",
+          "detail": "You take home the original Viennese apple strudel recipe."
+        },
+        {
+          "icon": "👀",
+          "label": "Live baking show",
+          "detail": "Watch the dough stretched until it is thin enough to read a newspaper through."
+        },
+        {
+          "icon": "⏱️",
+          "label": "20 minutes",
+          "detail": "The shortest experience here. Easy to add before or after a palace tour."
+        },
+        {
+          "icon": "📍",
+          "label": "Schönbrunn Palace",
+          "detail": "In the vaults of the Kavalierstrakt (lower level), Schönbrunner Schloßstraße 47, 1130 Vienna. U4 Schönbrunn."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English & German",
+          "detail": "The show is presented in English and German."
+        }
+      ],
+      "pick": "You are visiting Schönbrunn anyway and want a sweet 20-minute break with a famous Viennese pastry, a coffee and a recipe to try at home.",
+      "skip": "You came for chocolate: there is none here, and you watch rather than bake. Pick #1 or #2.",
+      "why": "<p><strong>Why it ranks #3:</strong> it is the cheapest and quickest sweet experience in Vienna that is still worth booking. For about €20 you watch a strudel being made in the palace vaults, eat it with a coffee and leave with the recipe. A 4.8 average from more than 1,000 reviews.</p><p>Where it loses: no chocolate and nothing hands-on, so it scores low on the main criterion.</p>",
+      "questions": [
+        { "q": "Is the strudel included?", "a": "Yes, a tasting of the apple strudel and a cup of Viennese coffee are in the price." },
+        { "q": "Do I get the recipe?", "a": "Yes, the original Viennese apple strudel recipe." },
+        { "q": "Where exactly is it?", "a": "Gerstner K. u. K. Hofzuckerbäcker, lower level of the Kavalierstrakt at Schönbrunn Palace, Schönbrunner Schloßstraße 47, 1130 Vienna." },
+        { "q": "How long is the show?", "a": "About 20 minutes. Start times show when you check availability." },
+        { "q": "Can I cancel?", "a": "Yes, free cancellation up to 24 hours before for a full refund." }
+      ]
+    },
+    {
+      "id": "pastry-tour",
+      "title": "Vienna Coffee House Tour: Austrian Pastries, Cakes & Coffee",
+      "kicker": "Best guided sweet tour",
+      "operator": "Wolfy's Adventures",
+      "summary": "3.5-hour small-group walk with pastries, 2 homemade cakes, coffee and winter hot chocolate",
+      "scores": { "sweet": 9, "value": 6, "ratings": 10, "ease": 6, "extras": 8 },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-walking-tour-hofburg-michaelertor.webp",
+          "alt": "Michaelertor gate of the Hofburg in the old town, where the pastry tour walks",
+          "own": false
+        }
+      ],
+      "price": { "from": 121, "currency": "USD", "unit": "person" },
+      "book": { "url": "https://www.viator.com/tours/Vienna/Pastries-of-Vienna/d454-279009P3" },
+      "ratings": [
+        {
+          "site": "Viator",
+          "score": 5.0,
+          "count": 510,
+          "url": "https://www.viator.com/tours/Vienna/Pastries-of-Vienna/d454-279009P3"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍰",
+          "label": "2 homemade cakes",
+          "detail": "Two homemade cake tastings, each with coffee, tea or a soft drink."
+        },
+        {
+          "icon": "🥐",
+          "label": "Austrian pastries",
+          "detail": "Traditional Austrian pastries along the way, plus savoury local bites on the small-group tour."
+        },
+        {
+          "icon": "🍫",
+          "label": "Hot chocolate in winter",
+          "detail": "In winter you get a hot chocolate; in summer it switches to homemade ice cream."
+        },
+        {
+          "icon": "👥",
+          "label": "Max 12 people",
+          "detail": "Small group with an English-speaking local food guide. Private tours available."
+        },
+        {
+          "icon": "⏱️",
+          "label": "3.5 hours",
+          "detail": "Plan a full morning or afternoon."
+        },
+        {
+          "icon": "📍",
+          "label": "Stephansplatz",
+          "detail": "Meets at Jasomirgottstraße 3, by the Wein & Co shop off St. Stephen's Cathedral, and ends there."
+        },
+        {
+          "icon": "🚋",
+          "label": "Bring a transport ticket",
+          "detail": "The small-group tour uses public transport; the ticket (about €10) is not included."
+        },
+        {
+          "icon": "🔞",
+          "label": "Age 12+",
+          "detail": "All small-group guests must be 12 or older."
+        }
+      ],
+      "pick": "You want a local to walk you to the cafés and bakeries worth eating at, and you'd rather taste a lot of Viennese cake than make chocolate yourself.",
+      "skip": "You're travelling with kids under 12, or on a tight budget: the #1 workshop costs less than half and is one hour.",
+      "why": "<p><strong>Why it ranks #4:</strong> it has the best reviews of anything here, 5.0 from 510 travellers, and it is the only guided tour built around Viennese cake and coffee house culture, with a hot chocolate in winter.</p><p>Where it loses: about $121 (roughly €104) is the highest price here, it takes 3.5 hours, and you taste rather than make anything.</p>",
+      "questions": [
+        { "q": "What is included?", "a": "Traditional pastries, two homemade cake tastings with coffee, tea or a soft drink, and hot chocolate in winter or ice cream in summer, with an English-speaking guide." },
+        { "q": "Where does it start?", "a": "Jasomirgottstraße 3, 1010 Vienna, in front of the Wein & Co shop next to St. Stephen's Cathedral. It ends at the same place." },
+        { "q": "Is public transport included?", "a": "Not on the small-group tour; a ticket costs about €10. Private tours include it." },
+        { "q": "Can children join?", "a": "Small-group guests must be 12 or older." },
+        { "q": "Can I cancel?", "a": "Yes, full refund if you cancel at least 24 hours before." }
+      ]
+    },
+    {
+      "id": "sachertorte",
+      "title": "Bake a Sachertorte & Discover Coffee House Culture",
+      "kicker": "Best hands-on baking",
+      "operator": "HAB - Baking Workshops in Vienna",
+      "summary": "Bake Vienna's famous chocolate cake from scratch in a group of max 5",
+      "scores": { "sweet": 9, "value": 8, "ratings": 7, "ease": 6, "extras": 9 },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Fountain in the Schönbrunn gardens, a 15-minute walk from the Sachertorte workshop",
+          "own": false
+        }
+      ],
+      "price": { "from": 65, "currency": "EUR", "unit": "person" },
+      "book": { "url": "https://www.getyourguide.com/vienna-l7/workshop-wiener-kaffeehauskultur-sachertorte-t1400544/" },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.9,
+          "count": 11,
+          "url": "https://www.getyourguide.com/vienna-l7/workshop-wiener-kaffeehauskultur-sachertorte-t1400544/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎂",
+          "label": "Mini Sachertorte to keep",
+          "detail": "You bake and decorate your own mini Sachertorte and take it home."
+        },
+        {
+          "icon": "☕",
+          "label": "Coffee included",
+          "detail": "Freshly roasted Viennese coffee and soft drinks during the class."
+        },
+        {
+          "icon": "📜",
+          "label": "Recipe + local tips",
+          "detail": "The recipe, plus your host's recommendations and maps for cafés in Vienna."
+        },
+        {
+          "icon": "🧑‍🍳",
+          "label": "Apron & ingredients",
+          "detail": "All ingredients, tools and an apron are provided."
+        },
+        {
+          "icon": "👥",
+          "label": "Max 5 people",
+          "detail": "The smallest group on this list, in a private home kitchen."
+        },
+        {
+          "icon": "⏱️",
+          "label": "2.5 hours",
+          "detail": "Includes an introduction to Viennese coffee house culture."
+        },
+        {
+          "icon": "📍",
+          "label": "Linzer Str. 104",
+          "detail": "In the 14th district, about 15 minutes on foot from Schönbrunn Palace."
+        },
+        {
+          "icon": "🔞",
+          "label": "Age 14+",
+          "detail": "Not suitable for children under 14. In English."
+        }
+      ],
+      "pick": "You love baking and want to learn the real Sachertorte in a tiny group, then carry your own cake back to the hotel.",
+      "skip": "You want something fast or central: it takes 2.5 hours in the 14th district. The #1 workshop is an hour near the U4.",
+      "why": "<p><strong>Why it ranks #5:</strong> it is the only class where you bake Vienna's famous chocolate cake yourself, in a group of five at most, with coffee, an apron, the recipe and your own mini torte included. All 11 reviews so far average 4.9.</p><p>Where it loses: with only 11 reviews it is still new, and the location outside the centre makes it a half-day plan.</p>",
+      "questions": [
+        { "q": "Do I take the cake home?", "a": "Yes, your own decorated mini Sachertorte." },
+        { "q": "How big is the group?", "a": "Five participants at most." },
+        { "q": "Where is it?", "a": "Linzer Straße 104, 1140 Vienna, in a private home kitchen about 15 minutes' walk from Schönbrunn Palace." },
+        { "q": "Can children join?", "a": "No, it is not suitable for children under 14." },
+        { "q": "Can I cancel?", "a": "Yes, free cancellation up to 24 hours before for a full refund. You can also reserve now and pay later." }
+      ]
+    },
+    {
+      "id": "kaiserschmarrn",
+      "title": "Kaiserschmarrn Cooking Class & Tasting",
+      "kicker": "Cheapest hands-on class",
+      "operator": "mal anders gmbh",
+      "summary": "Cook and eat the Emperor's shredded pancake in 1 to 1.5 hours",
+      "scores": { "sweet": 6, "value": 8, "ratings": 9, "ease": 7, "extras": 6 },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-burgtheater-fiaker.webp",
+          "alt": "Fiaker carriage passing the Burgtheater in central Vienna",
+          "own": false
+        }
+      ],
+      "price": { "from": 39, "currency": "EUR", "unit": "person" },
+      "book": { "url": "https://www.getyourguide.com/vienna-l7/wien-kaiserschmarrn-workshop-mit-verkostung-t449922/" },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 288,
+          "url": "https://www.getyourguide.com/vienna-l7/wien-kaiserschmarrn-workshop-mit-verkostung-t449922/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🥞",
+          "label": "Kaiserschmarrn tasting",
+          "detail": "You cook the dish yourself and eat it at the end. A Schnitzel option is also sold."
+        },
+        {
+          "icon": "🥤",
+          "label": "Drinks included",
+          "detail": "Drinks are part of the price."
+        },
+        {
+          "icon": "📜",
+          "label": "Original recipe",
+          "detail": "You take home the recipe."
+        },
+        {
+          "icon": "📖",
+          "label": "Food stories",
+          "detail": "Stories about typical Viennese dishes while you cook."
+        },
+        {
+          "icon": "⏱️",
+          "label": "1 to 1.5 hours",
+          "detail": "Short, indoors and runs in any weather."
+        },
+        {
+          "icon": "♿",
+          "label": "Wheelchair accessible",
+          "detail": "Listed as wheelchair accessible. The meeting point depends on the option you book."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English & German",
+          "detail": "The instructor speaks English and German."
+        }
+      ],
+      "pick": "You want a cheap, short, hands-on class with a proper Austrian dessert you can cook again at home.",
+      "skip": "You want chocolate: Kaiserschmarrn is a pancake with powdered sugar and fruit compote. Book #1 instead.",
+      "why": "<p><strong>Why it ranks #6:</strong> at €39 it is the cheapest class where you cook something yourself, it takes an hour or so, drinks and the recipe are included, and 288 reviews average 4.6.</p><p>Where it loses: no chocolate, and fewer extras than the chocolate workshops.</p>",
+      "questions": [
+        { "q": "What do I cook?", "a": "Kaiserschmarrn, the shredded pancake named after the Emperor. A Schnitzel version of the class is also sold." },
+        { "q": "Are drinks included?", "a": "Yes, drinks are part of the price." },
+        { "q": "Do I get the recipe?", "a": "Yes, the original recipe to take home." },
+        { "q": "Where does it take place?", "a": "It depends on the option; the exact meeting point shows when you check availability." },
+        { "q": "Can I cancel?", "a": "Yes, free cancellation up to 24 hours before for a full refund." }
+      ]
+    },
+    {
+      "id": "coffee-house",
+      "title": "Vienna Coffee House Culture Tour with Tastings",
+      "kicker": "Best for coffee lovers",
+      "operator": "mal anders gmbh",
+      "summary": "Coffee tasting with an expert, Viennese sweets and coffee house stories",
+      "scores": { "sweet": 5, "value": 7, "ratings": 8, "ease": 7, "extras": 6 },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-view-parliament.webp",
+          "alt": "View of the Parliament on Vienna's Ringstrasse",
+          "own": false
+        }
+      ],
+      "price": { "from": 36, "currency": "EUR", "unit": "person" },
+      "book": { "url": "https://www.getyourguide.com/vienna-l7/vienna-coffee-house-culture-tour-with-tastings-t389005/" },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.5,
+          "count": 90,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-coffee-house-culture-tour-with-tastings-t389005/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "☕",
+          "label": "Coffee tasting",
+          "detail": "A professional coffee tasting with an expert."
+        },
+        {
+          "icon": "🍬",
+          "label": "Viennese sweets",
+          "detail": "Viennese sweets are included with the tasting."
+        },
+        {
+          "icon": "🏛️",
+          "label": "3 to 4 coffee houses",
+          "detail": "The longer option visits 3 to 4 coffee houses and their specialities."
+        },
+        {
+          "icon": "📖",
+          "label": "Coffee history",
+          "detail": "Stories about how coffee came to Vienna and why the coffee house matters here."
+        },
+        {
+          "icon": "⏱️",
+          "label": "1 to 2.5 hours",
+          "detail": "Depends on the option you book."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English & German",
+          "detail": "Live guide in English and German. Not suitable for children under 12."
+        }
+      ],
+      "pick": "You care more about the coffee than the cake and want to understand Vienna's coffee house tradition before you sit down in one.",
+      "skip": "You want to eat a lot of cake or chocolate: the pastry tour (#4) and the workshops give you far more.",
+      "why": "<p><strong>Why it ranks #7:</strong> it is the cheapest guided experience here, and the only one with a proper coffee tasting.</p><p>Where it loses: sweets are a side note, and 4.5 from 90 reviews is the lowest rating on the list.</p>",
+      "questions": [
+        { "q": "Is cake included?", "a": "Viennese sweets come with the tasting; on the longer option you visit 3 to 4 coffee houses and their specialities." },
+        { "q": "How long is it?", "a": "1 to 2.5 hours, depending on the option." },
+        { "q": "Can children join?", "a": "It is not suitable for children under 12." },
+        { "q": "What languages?", "a": "English and German." },
+        { "q": "Can I cancel?", "a": "Yes, free cancellation up to 24 hours before for a full refund." }
+      ]
+    }
+  ]
+}

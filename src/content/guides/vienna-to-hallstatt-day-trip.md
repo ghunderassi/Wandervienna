@@ -180,6 +180,9 @@ related:
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
+  - title: Best Wachau Valley Day Trips from Vienna
+    href: /best-wachau-day-trips-from-vienna
+    image: /images/untitled-design-15-1442ab6e.webp
 ---
 
 Is the day trip worth it from Vienna to Hallstatt?
@@ -755,6 +758,7 @@ After Hallstatt, the journey continues to **Salzburg**. On the way, the landscap
 6.  **Bring motion sickness medication** if you're sensitive to winding mountain roads.
 7.  **Research what you want to see** in advance to maximize your limited free time.
 8.  **Plan the day before or after in Vienna**: a [hop-on hop-off bus ticket](/best-hop-on-hop-off-bus-vienna) covers Schönbrunn, the Hofburg and the Prater without working out the trams.
+9.  **Want a shorter day out?** The Wachau Valley is half the distance: see the best [Wachau and Melk Abbey day trips from Vienna](/best-wachau-day-trips-from-vienna).
 
 Hallstatt is more than just a scenic village—it’s an experience that will stay with you forever.
 

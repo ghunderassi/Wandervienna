@@ -16,6 +16,9 @@ related:
   - title: How to get to Hallstatt from Vienna
     href: /how-to-get-to-hallstatt-from-vienna
     image: /images/vienna-to-hallstatt-day-trip-horizontal-1-aa9c4c3b.webp
+  - title: Best Wachau Valley Day Trips from Vienna
+    href: /best-wachau-day-trips-from-vienna
+    image: /images/untitled-design-15-1442ab6e.webp
 faq:
   - q: Which is better in Vienna, Big Bus or Vienna Sightseeing?
     a: Vienna Sightseeing wins overall (8.7 vs 8.5 out of 10) thanks to a lower price per day, up to 4 routes and 19 languages. Big Bus wins on punctuality, its live-tracking app and comfort, and is the better pick for a single day.
@@ -37,7 +40,7 @@ faq:
 
 If it's your first time in Vienna, book the **[Vienna Sightseeing 24-hour ticket from €37, starting at the State Opera](#vienna-sightseeing)**. It wins our ranking because it covers the most for the least: up to 4 routes, Schönbrunn about 35 minutes from the Opera on the Yellow route, and commentary in 19 languages. Staying three days? The 72-hour ticket brings it down to about €18 a day.
 
-**I rode the runner-up, Big Bus, for a full day on 10 different buses and timed every wait.** It beat Vienna Sightseeing on punctuality, its app and comfort, and lost only on price and route count. Below are all 6 tickets ranked by score, from a €35 evening loop to a €103 Vienna PASS with 90 sights. Leaving the city for a day? See the best [day trips from Vienna to Hallstatt](/vienna-to-hallstatt-day-trip), or [how to get to Hallstatt on your own](/how-to-get-to-hallstatt-from-vienna).
+**I rode the runner-up, Big Bus, for a full day on 10 different buses and timed every wait.** It beat Vienna Sightseeing on punctuality, its app and comfort, and lost only on price and route count. Below are all 6 tickets ranked by score, from a €35 evening loop to a €103 Vienna PASS with 90 sights. Leaving the city for a day? See the best [day trips from Vienna to Hallstatt](/vienna-to-hallstatt-day-trip), [how to get to Hallstatt on your own](/how-to-get-to-hallstatt-from-vienna), or the best [Wachau Valley and Melk Abbey day trips](/best-wachau-day-trips-from-vienna).
 
 {{hero-list}}
 

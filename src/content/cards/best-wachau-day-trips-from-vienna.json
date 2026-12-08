@@ -1,0 +1,740 @@
+{
+  "heading": "The ranking: 7 Wachau day trips from Vienna, scored",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Adult price set against what it includes: Melk Abbey entry, boat, wine tastings, meals, pickup. Private tours scored per person for 2 travellers, the minivan for a group of 6."
+    },
+    {
+      "key": "sights",
+      "label": "Sights covered",
+      "weight": 25,
+      "explain": "Whether the day includes a guided visit inside Melk Abbey, a Danube boat stretch, Dürnstein and Krems or Spitz, and how long you get at each."
+    },
+    {
+      "key": "comfort",
+      "label": "Group & comfort",
+      "weight": 20,
+      "explain": "Group size, vehicle, hotel pickup, and how much of the day is spent waiting for a large group."
+    },
+    {
+      "key": "flex",
+      "label": "Flexibility",
+      "weight": 10,
+      "explain": "Days it runs, whether it runs all year, and whether you can change the plan or the start time."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product, per site. Fewer than 20 reviews caps the score at 7."
+    }
+  ],
+  "cards": [
+    {
+      "id": "vienna-explorer-wine",
+      "title": "Wachau Valley Small-Group Tour with Wine Tastings",
+      "kicker": "Best overall",
+      "operator": "Vienna Explorer",
+      "summary": "8 seats, two winery tastings, Danube boat in summer",
+      "scores": {
+        "value": 7,
+        "sights": 8,
+        "comfort": 9,
+        "flex": 7,
+        "ratings": 9
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-15-1442ab6e.webp",
+          "alt": "Vineyard terraces above the Danube in the Wachau Valley",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 199,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/small-group-premium-winery-tour-wachau-valley-t18371/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 460,
+          "url": "https://www.getyourguide.com/vienna-l7/small-group-premium-winery-tour-wachau-valley-t18371/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.8,
+          "count": 654,
+          "url": "https://www.viator.com/tours/Vienna/Wachau-Valley-Small-Group-Tour-and-Wine-Tasting-from-Vienna/d454-3943BOUTIQUE"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "👥",
+          "label": "Max 8 guests",
+          "detail": "You travel in an 8-seat van with one driver-guide, so stops are short to organise and nobody waits for a coach of 50."
+        },
+        {
+          "icon": "🍷",
+          "label": "2 winery tastings",
+          "detail": "A 1-hour tasting in Dürnstein and a 75-minute tasting in Spitz, both included, plus samples of local delicacies."
+        },
+        {
+          "icon": "⛴️",
+          "label": "Boat May-Sep",
+          "detail": "From May to September the day includes a 1-hour Danube cruise from Spitz. Outside that season there is no boat."
+        },
+        {
+          "icon": "⛪",
+          "label": "Melk Abbey in spring & autumn",
+          "detail": "A guided tour of Melk Abbey is included from 1 March to 3 May and from 7 October to 31 December. In summer Melk is a 20-minute photo stop instead."
+        },
+        {
+          "icon": "⏱️",
+          "label": "9 hours",
+          "detail": "Dürnstein wine tasting (1 h) and free time (1 h), lunch in Weißenkirchen (75 min, optional, paid on the spot), tasting in Spitz (75 min), boat (1 h in season), Melk."
+        },
+        {
+          "icon": "📍",
+          "label": "Franz-Josefs-Kai 45",
+          "detail": "Starts and ends at the operator's office on the Danube Canal, near Schwedenplatz and Schottenring (U2/U4). Hotel pickup is not included but can be requested."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English",
+          "detail": "Guided in English by the driver-guide."
+        },
+        {
+          "icon": "💶",
+          "label": "Lunch extra",
+          "detail": "Lunch, drinks beyond the tastings and tips are not included."
+        }
+      ],
+      "pick": "You want the Wachau as wine country, not only as a monastery: two real winery tastings, a small van instead of a coach, and a boat in summer. Couples and friends who like to ask the guide questions get the most from it.",
+      "skip": "Melk Abbey's interior is the main reason for your trip and you travel between May and early October: in those months Melk is only a photo stop. Book the Vienna Sightseeing all-inclusive tour instead.",
+      "why": "<p><strong>Why it ranks #1:</strong> it is the only group tour that combines a small group, two included winery tastings and a summer boat, and it has the best ratings of any tour here with hundreds of reviews on both sites. You spend your time in wineries and villages, not in coach car parks.</p><p>Where it loses: at about €199 it costs €80 more than the big-coach tour, and in summer it trades the Melk Abbey interior for a photo stop. In spring, autumn and December you get the abbey tour too, which makes it the most complete day on this list.</p>",
+      "questions": [
+        {
+          "q": "Is Melk Abbey included?",
+          "a": "A guided tour of the abbey is included from 1 March to 3 May and from 7 October to 31 December. From May to early October the tour stops at Melk for photos only."
+        },
+        {
+          "q": "How many wines do you taste?",
+          "a": "There are two tastings at local wineries, about an hour in Dürnstein and 75 minutes in Spitz, plus local specialities to try."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "No. There is a 75-minute lunch stop in Weißenkirchen where you order and pay yourself."
+        },
+        {
+          "q": "Does it run in winter?",
+          "a": "Yes, there is no boat from October, but the abbey tour is included in winter."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "At the Vienna Explorer office, Franz-Josefs-Kai 45, near the Schottenring and Schwedenplatz U-Bahn stations. Hotel pickup can be requested but is not included."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "vienna-sightseeing",
+      "title": "UNESCO Wachau Valley & Melk Abbey Tour by Bus and Boat",
+      "kicker": "Best for Melk Abbey",
+      "operator": "Vienna Sightseeing Tours",
+      "summary": "Melk Abbey guided tour, boat in summer, from the Opera",
+      "scores": {
+        "value": 8,
+        "sights": 9,
+        "comfort": 6,
+        "flex": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-wachau-day-trips-from-vienna/melk-abbey-from-a1-motorway.webp",
+          "alt": "Melk Abbey's yellow facade and twin towers seen from the A1 motorway",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 119,
+        "currency": "EUR",
+        "unit": "adult, basic"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/wachaudanube-valley-by-bus-and-boat-from-vienna-t1805/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.5,
+          "count": 1671,
+          "url": "https://www.getyourguide.com/vienna-l7/wachaudanube-valley-by-bus-and-boat-from-vienna-t1805/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.2,
+          "count": 1614,
+          "url": "https://www.viator.com/tours/Vienna/Danube-Valley-and-Melk-Abbey-Guided-Day-Trip-from-Vienna/d454-3585AT008VS"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⛪",
+          "label": "Melk Abbey guided",
+          "detail": "75-minute guided tour of the abbey with a local guide. Included in winter; in summer only with the all-inclusive option."
+        },
+        {
+          "icon": "⛴️",
+          "label": "Boat in summer",
+          "detail": "From spring to autumn part of the route is a Danube cruise through the Wachau. The winter season (13 Nov 2026 to 18 Mar 2027) is by coach only, with the abbey included."
+        },
+        {
+          "icon": "🏘️",
+          "label": "Krems & Dürnstein",
+          "detail": "Guided walk in Krems (about 1.5 h) and Dürnstein (about 45 min), depending on the season, then 1 hour of free time in Melk."
+        },
+        {
+          "icon": "⏱️",
+          "label": "8.75 hours",
+          "detail": "Leaves at 9:00 from Operngasse 8 behind the State Opera and is back around 17:45 to 18:00."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English & Spanish",
+          "detail": "Live guide in English and Spanish."
+        },
+        {
+          "icon": "🚌",
+          "label": "Air-conditioned coach",
+          "detail": "Air-conditioned coach; expect a much bigger group than on the van tours."
+        },
+        {
+          "icon": "📅",
+          "label": "5 days a week",
+          "detail": "Runs on Monday, Wednesday, Thursday, Saturday and Sunday, all year."
+        },
+        {
+          "icon": "🥪",
+          "label": "No lunch",
+          "detail": "Lunch is not included. Bring a snack or eat in Melk during the free hour."
+        }
+      ],
+      "pick": "Melk Abbey is the point of the trip and you want it with a proper guided tour, at the lowest price of any guided tour that includes the abbey. Good for first-timers who like a fixed, well-run schedule.",
+      "skip": "You want wine tastings or a small group, or you travel on a Tuesday or Friday, when it does not run. In summer, remember the basic ticket includes the boat but not the abbey: pick all-inclusive.",
+      "why": "<p><strong>Why it ranks #2:</strong> it covers the most sights for the money. In one day you get Krems, Dürnstein, Melk with a guided abbey tour and, in summer, a stretch on the Danube by boat. It is the most reviewed Wachau tour by far, and guests rate the coach and the guides highly.</p><p>Where it loses to #1: a full coach instead of 8 seats, no wine tasting, and value for money is its lowest-rated point. Choose the summer option carefully: the abbey is only in the all-inclusive version.</p>",
+      "questions": [
+        {
+          "q": "Basic or all-inclusive?",
+          "a": "In summer, basic includes the boat but not Melk Abbey; all-inclusive adds the abbey tour. In winter, basic includes the abbey and there is no boat."
+        },
+        {
+          "q": "Where is the meeting point?",
+          "a": "Operngasse 8, behind the Vienna State Opera. Be there 10 to 15 minutes before the 9:00 departure."
+        },
+        {
+          "q": "Which days does it run?",
+          "a": "Monday, Wednesday, Thursday, Saturday and Sunday."
+        },
+        {
+          "q": "Is there time for lunch?",
+          "a": "There is about an hour of free time in Melk; lunch is not included, so many guests bring something."
+        },
+        {
+          "q": "Is it suitable for older travellers?",
+          "a": "Yes. Guests describe the pace as relaxed and well organised."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "private-wachau",
+      "title": "Private Wachau Tour to Dürnstein and Melk",
+      "kicker": "Best private tour for couples",
+      "operator": "Private chauffeur tour",
+      "summary": "Hotel pickup, your own pace, bubbly and snacks included",
+      "scores": {
+        "value": 6,
+        "sights": 7,
+        "comfort": 10,
+        "flex": 9,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-15-1442ab6e.webp",
+          "alt": "Dürnstein's blue and white abbey tower on the Danube",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 194,
+        "currency": "EUR",
+        "unit": "per person, varies by group size"
+      },
+      "book": {
+        "url": "https://www.viator.com/tours/Vienna/Private-exclusive-Wachau-tour-to-Durnstein-and-Melk/d454-483853P2"
+      },
+      "ratings": [
+        {
+          "site": "Viator",
+          "score": 5.0,
+          "count": 15,
+          "url": "https://www.viator.com/tours/Vienna/Private-exclusive-Wachau-tour-to-Durnstein-and-Melk/d454-483853P2"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚗",
+          "label": "Private car, pickup",
+          "detail": "Just you and your chauffeur in an air-conditioned car. Pickup at your address in Vienna is arranged before the tour; start around 9:00."
+        },
+        {
+          "icon": "⏱️",
+          "label": "5 to 7 hours",
+          "detail": "A shorter day than the coach tours, with stops in Dürnstein and Melk and a pass by the Domäne Wachau winery shop."
+        },
+        {
+          "icon": "🥂",
+          "label": "Free sparkling wine",
+          "detail": "One glass of sparkling wine per person is included."
+        },
+        {
+          "icon": "🍫",
+          "label": "Mozartkugeln & snacks",
+          "detail": "Bottled water, snacks and Mozartkugeln chocolates are included in the car."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Entries extra",
+          "detail": "Melk Abbey admission and meals are not included; you pay on the spot for what you want to see."
+        },
+        {
+          "icon": "🗓️",
+          "label": "Any day",
+          "detail": "Private tours run on the date you choose; free cancellation up to 24 hours before."
+        }
+      ],
+      "pick": "A couple or a family who wants door-to-door comfort, a shorter day and the freedom to stay longer where they like. The small extras make it feel like a treat.",
+      "skip": "You are travelling alone on a budget: the per-person price is highest for one or two people. The coach tour costs less than a third.",
+      "why": "<p><strong>Why it ranks #3:</strong> perfect comfort and flexibility scores, 5 out of 5 from every reviewer so far, and little gifts the group tours do not offer. It loses points on value, because abbey tickets and food are extra, and on ratings, because 15 reviews is still a small sample.</p>",
+      "questions": [
+        {
+          "q": "Is Melk Abbey entry included?",
+          "a": "No, entrance fees are paid on the spot. Your driver can drop you at the abbey and wait."
+        },
+        {
+          "q": "Where are we picked up?",
+          "a": "At your hotel or address in Vienna; it is arranged with the operator before the day."
+        },
+        {
+          "q": "What is included?",
+          "a": "Private car and driver, bottled water, snacks, Mozartkugeln and a glass of sparkling wine per person."
+        },
+        {
+          "q": "How long is it?",
+          "a": "About 5 to 7 hours, so you are back in Vienna for the evening."
+        },
+        {
+          "q": "Is the price per person?",
+          "a": "The price shown is per person and drops as your group gets bigger."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "three-castles",
+      "title": "3 Castles & Wine Private Tour with Melk",
+      "kicker": "Best premium private tour",
+      "operator": "Private guide + driver",
+      "summary": "Separate guide and driver, Klosterneuburg treasury, wine",
+      "scores": {
+        "value": 4,
+        "sights": 8,
+        "comfort": 10,
+        "flex": 8,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-15-1442ab6e.webp",
+          "alt": "Castle ruin above the Danube in the Wachau Valley",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 432,
+        "currency": "EUR",
+        "unit": "per person, varies by group size"
+      },
+      "book": {
+        "url": "https://www.viator.com/tours/Vienna/3-Castles-and-Wine-tasting-in-Danube-Valley-from-Vienna/d454-363215P20"
+      },
+      "ratings": [
+        {
+          "site": "Viator",
+          "score": 5.0,
+          "count": 26,
+          "url": "https://www.viator.com/tours/Vienna/3-Castles-and-Wine-tasting-in-Danube-Valley-from-Vienna/d454-363215P20"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🧑‍🏫",
+          "label": "Guide + separate driver",
+          "detail": "A private professional guide who tells the stories and a separate private driver, so the guide is with you all day instead of behind the wheel."
+        },
+        {
+          "icon": "🏰",
+          "label": "Castles & abbeys",
+          "detail": "A full-day route along the Danube with castles, Melk's abbey church and Klosterneuburg Abbey."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Treasury ticket incl.",
+          "detail": "Entrance to the Klosterneuburg Abbey treasury is included."
+        },
+        {
+          "icon": "🍷",
+          "label": "Wine tasting",
+          "detail": "Includes a wine tasting stop in the Wachau."
+        },
+        {
+          "icon": "🏨",
+          "label": "Hotel pickup",
+          "detail": "Door-to-door from your hotel in Vienna; the operator confirms the exact time the day before."
+        },
+        {
+          "icon": "⏱️",
+          "label": "8 to 9 hours",
+          "detail": "A full day, with lunch at your own cost."
+        },
+        {
+          "icon": "💧",
+          "label": "Water included",
+          "detail": "Bottled water in the car. Lunch and tips are not included."
+        }
+      ],
+      "pick": "You want the best possible guiding and do not mind paying for it: a special occasion, older parents, or history fans who want the stories told properly while someone else drives.",
+      "skip": "Price matters: for two people this costs several times the small-group tour, and lunch and most entries are still extra.",
+      "why": "<p><strong>Why it ranks #4:</strong> the most complete private day, with a dedicated guide and a separate driver, two abbeys and a castle route, and 26 five-star reviews. It ranks below the private car tour only because of price: value for money is the heaviest criterion here.</p>",
+      "questions": [
+        {
+          "q": "Is lunch included?",
+          "a": "No, lunch and tips are extra."
+        },
+        {
+          "q": "Which entries are included?",
+          "a": "The Klosterneuburg Abbey treasury ticket is included; check the listing for the other sites on the day."
+        },
+        {
+          "q": "Why a separate driver?",
+          "a": "So your guide can talk to you the whole day and you get safer driving."
+        },
+        {
+          "q": "Is pickup included?",
+          "a": "Yes, from your hotel in Vienna."
+        },
+        {
+          "q": "Do children pay less?",
+          "a": "Yes, there are discounted rates for children."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "private-minivan",
+      "title": "Private Minivan Tour to Melk and Dürnstein for up to 6",
+      "kicker": "Best for families & groups",
+      "operator": "Private minivan tour",
+      "summary": "One price for up to 6 people, hotel pickup, WiFi",
+      "scores": {
+        "value": 7,
+        "sights": 7,
+        "comfort": 9,
+        "flex": 9,
+        "ratings": 5
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-15-1442ab6e.webp",
+          "alt": "Danube river boat passing vineyards in the Wachau",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 829,
+        "currency": "EUR",
+        "unit": "per group up to 6"
+      },
+      "book": {
+        "url": "https://www.viator.com/tours/Vienna/Private-Wachau-tour-and-wine-tasting-with-pick-up/d454-363661P3"
+      },
+      "ratings": [
+        {
+          "site": "Viator",
+          "score": 5.0,
+          "count": 4,
+          "url": "https://www.viator.com/tours/Vienna/Private-Wachau-tour-and-wine-tasting-with-pick-up/d454-363661P3"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "👨‍👩‍👧‍👦",
+          "label": "Up to 6 people",
+          "detail": "One price for the whole van. For 6 people it works out at about €138 each, close to the coach tour."
+        },
+        {
+          "icon": "🏨",
+          "label": "Pickup at your door",
+          "detail": "Pickup from any address in Vienna, usually 9:00; confirm the time with the operator."
+        },
+        {
+          "icon": "📶",
+          "label": "WiFi & water",
+          "detail": "Luxury minivan with WiFi on board and bottled water."
+        },
+        {
+          "icon": "⛴️",
+          "label": "Optional boat",
+          "detail": "You can add the Danube boat for about €39 per adult; children up to 9 travel free, 10 to 15 pay half."
+        },
+        {
+          "icon": "🍷",
+          "label": "Optional wine & lunch",
+          "detail": "Wine tasting from about €10 and lunch from about €15 per person, paid on the day, plus Melk Abbey admission."
+        },
+        {
+          "icon": "⏱️",
+          "label": "6 to 7 hours",
+          "detail": "Melk, Dürnstein and the valley at your own pace, without other guests."
+        }
+      ],
+      "pick": "A family or group of friends of 4 to 6 who want a private day for about the price of a group tour, with kids' boat tickets at a discount.",
+      "skip": "You are 2 or 3: the group price becomes expensive per person. Also note the boat, wine, lunch and abbey are all paid extra.",
+      "why": "<p><strong>Why it ranks #5:</strong> for a group of 6 it is the cheapest way to have the valley to yourselves, with pickup and full flexibility. It drops in the ranking because only 4 guests have reviewed it so far and the extras add up.</p>",
+      "questions": [
+        {
+          "q": "What does the price cover?",
+          "a": "A private minivan with driver-guide for up to 6 people, hotel pickup, WiFi and water."
+        },
+        {
+          "q": "How much is the boat?",
+          "a": "About €39 per adult; children up to 9 free and 10 to 15 half price."
+        },
+        {
+          "q": "Is Melk Abbey included?",
+          "a": "No, admission is paid on the spot."
+        },
+        {
+          "q": "Can we change the route?",
+          "a": "Yes, it is a private tour, so you can agree the stops with your guide."
+        },
+        {
+          "q": "Is it good with kids?",
+          "a": "Yes: no other guests, flexible breaks and free boat tickets for children up to 9."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "dd-premium",
+      "title": "Wachau Day Tour: Melk, Dürnstein & Krems",
+      "kicker": "Cheapest guided day",
+      "operator": "D&D Premium Tours",
+      "summary": "Lowest price, longest time in Krems, free schnapps tasting",
+      "scores": {
+        "value": 8,
+        "sights": 6,
+        "comfort": 6,
+        "flex": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-15-1442ab6e.webp",
+          "alt": "Old town street in Krems an der Donau",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 99,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/krems-an-der-donau-l154016/vienna-to-wachau-valley-day-tour-krems-durnstein-melk-t1318633/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 144,
+          "url": "https://www.getyourguide.com/krems-an-der-donau-l154016/vienna-to-wachau-valley-day-tour-krems-durnstein-melk-t1318633/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🥃",
+          "label": "Free schnapps tasting",
+          "detail": "Optional complimentary tasting of local schnapps and non-alcoholic specialities at a traditional distillery in Dürnstein."
+        },
+        {
+          "icon": "🏘️",
+          "label": "2 hours in Krems",
+          "detail": "About 2 hours in Krems with a guided walk and free time, the longest Krems stop of any tour here."
+        },
+        {
+          "icon": "⏱️",
+          "label": "10 hours",
+          "detail": "Leaves at 8:00 from Operngasse 8 by the State Opera and returns around 18:00."
+        },
+        {
+          "icon": "⛪",
+          "label": "Melk, entry extra",
+          "detail": "The tour stops in Melk, but abbey admission is not included. Budget for the ticket if you want to go inside."
+        },
+        {
+          "icon": "🚌",
+          "label": "Modern coach",
+          "detail": "Air-conditioned coach with a professional driver and guide."
+        },
+        {
+          "icon": "🗣️",
+          "label": "English",
+          "detail": "Guided in English. Suitable for all ages."
+        }
+      ],
+      "pick": "You want a guided day out on a budget and prefer towns and riverside walks over the abbey interior. It is sometimes discounted below €99.",
+      "skip": "Melk Abbey is your main reason to go: once you add the ticket, the Vienna Sightseeing tour with the guided abbey visit is the better deal.",
+      "why": "<p><strong>Why it ranks #6:</strong> the lowest price for a guided Wachau day and a strong 4.8 rating, with a free schnapps tasting as a bonus. It ranks lower because the abbey entry and all food are extra and there is no boat, so it covers fewer sights than the tours above.</p>",
+      "questions": [
+        {
+          "q": "Is Melk Abbey entry included?",
+          "a": "No, entrance fees are extra. The tour stops in Melk and you can buy a ticket there."
+        },
+        {
+          "q": "What time does it start?",
+          "a": "8:00 at Operngasse 8, near the State Opera; back around 18:00."
+        },
+        {
+          "q": "Is there a boat ride?",
+          "a": "No, it is a coach tour with walking time in the towns."
+        },
+        {
+          "q": "What is the free tasting?",
+          "a": "An optional tasting of local schnapps and non-alcoholic specialities at a distillery in Dürnstein."
+        },
+        {
+          "q": "Is food included?",
+          "a": "No, food and drinks are at your own cost."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "ddsg-cruise",
+      "title": "Dürnstein & Wachau Sunday Cruise from Vienna",
+      "kicker": "Best by boat only",
+      "operator": "DDSG Blue Danube",
+      "summary": "All day on the Danube, three meals included, Sundays May-Oct",
+      "scores": {
+        "value": 8,
+        "sights": 5,
+        "comfort": 7,
+        "flex": 3,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-15-1442ab6e.webp",
+          "alt": "Cruise ship on the Danube near Dürnstein",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 103,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/from-vienna-durnstein-and-wachau-sunday-cruise-t212391/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.5,
+          "count": 377,
+          "url": "https://www.getyourguide.com/vienna-l7/from-vienna-durnstein-and-wachau-sunday-cruise-t212391/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍽️",
+          "label": "3 meals included",
+          "detail": "Breakfast, a lunchtime snack and a buffet dinner on board are included. Drinks are extra."
+        },
+        {
+          "icon": "🚢",
+          "label": "MS Kaiserin Elisabeth",
+          "detail": "The whole trip is on the DDSG ship MS Kaiserin Elisabeth II, with an onboard restaurant focused on regional food."
+        },
+        {
+          "icon": "📅",
+          "label": "Sundays, May-Oct",
+          "detail": "Runs every Sunday from May to October only."
+        },
+        {
+          "icon": "⏱️",
+          "label": "About 14 hours",
+          "detail": "Boarding 7:30 to 8:15, departure 8:30, Dürnstein at 14:30, back on board for 16:40, Vienna at about 21:15."
+        },
+        {
+          "icon": "🏘️",
+          "label": "2 hours in Dürnstein",
+          "detail": "About two hours to explore Dürnstein on your own. There is no stop in Melk."
+        },
+        {
+          "icon": "📍",
+          "label": "Reichsbrücke pier",
+          "detail": "Leaves from the DDSG pier at Handelskai 343 (Reichsbrücke), not from the city centre."
+        }
+      ],
+      "pick": "You love slow travel and river views, and want a relaxed Sunday on the water with meals taken care of. Good for couples and older travellers who would rather not do coach stops.",
+      "skip": "You want Melk Abbey or more than one village, travel between November and April, or are not free on a Sunday. Long day: most of it is on board.",
+      "why": "<p><strong>Why it ranks #7:</strong> the only way on this list to see the Wachau entirely from the water, and three included meals make it good value. It ranks last on our criteria because it runs one day a week in season and reaches only Dürnstein. For the right traveller it is the most relaxing day here.</p>",
+      "questions": [
+        {
+          "q": "Which days does it run?",
+          "a": "Every Sunday from May to October."
+        },
+        {
+          "q": "What food is included?",
+          "a": "Breakfast, a lunchtime snack and a buffet dinner. Drinks are extra."
+        },
+        {
+          "q": "How long do you get in Dürnstein?",
+          "a": "About two hours, from 14:30 to 16:40."
+        },
+        {
+          "q": "Where does the ship leave from?",
+          "a": "Handelskai 343 at the Reichsbrücke, reachable by U1 (Vorgartenstraße)."
+        },
+        {
+          "q": "Is there a guide?",
+          "a": "No, there is a host on board but no guided tour. You explore Dürnstein on your own."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

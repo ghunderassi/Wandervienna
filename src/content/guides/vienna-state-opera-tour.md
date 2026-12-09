@@ -61,6 +61,7 @@ Prices are the Opera's own for the 2026 season. Children's prices apply from age
 | Option | Price | Time | What you see | How to book |
 | --- | --- | --- | --- | --- |
 | **Standard guided tour** | €18 adults, €14 under 27, seniors, kids; under 6 free | 40 min | Foyer, grand staircase, state rooms, auditorium and stage view | Online, or on site from 30 min before if places are left |
+| **[Vienna PASS](#vienna-pass)** | From €109 for 1 day | 40 min tour + 85 sights | The standard Opera tour, free, plus Schönbrunn, Belvedere, museums and hop-on hop-off buses | On GetYourGuide |
 | **Backstage tour** | €48 adults, €36 kids 6 to 15 | 90 min | Stage, rehearsal halls, technical levels, prop storage across 8 floors (no state rooms) | Online only, select Sundays |
 | **Private house tour** | €480 per group up to 20 | Arranged | State rooms, auditorium, the centre box and the Tea Room | By email or phone with the Opera |
 | **Standing room** | €13 balcony, €15 gallery, €18 parterre | Whole performance | The auditorium full, with the orchestra and a live opera or ballet | Online from 10:00 on the day, or at the box office 80 min before |
@@ -118,6 +119,7 @@ There is no written dress code. Smart casual works on any normal night, and in s
 ## Which should you book?
 
 - **One day in Vienna, curious about the building:** the €18 standard tour, in the morning or early afternoon.
+- **Opera tour plus Schönbrunn, the Belvedere and museums in 1 to 3 days:** the [Vienna PASS](#vienna-pass), which includes the Opera tour free.
 - **You want to hear an opera on a budget:** parterre standing room for €18 on the day.
 - **Sold out, or you'd rather have a seat and a shorter evening:** opera arias with a full orchestra at one of the [best classical concerts in Vienna](/best-classical-concerts-vienna).
 - **You love opera and want a seat:** book 1 to 2 months ahead; repertoire nights in the €50 to €100 range have the best view for the money.

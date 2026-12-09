@@ -19,6 +19,9 @@ related:
   - title: 5 Best Vienna to Hallstatt Day Trip Tours
     href: /vienna-to-hallstatt-day-trip
     image: /images/hero-e2e3cd5f.webp
+  - title: Best Day Trips from Vienna, Ranked
+    href: /best-day-trips-from-vienna
+    image: /images/hero-e2e3cd5f.webp
 faq:
   - q: What is the best Budapest day trip from Vienna?
     a: The GOAT CE Bratislava and Budapest day trip ranks #1 (8.5 out of 10), with door-to-door pickup, snacks, a tasting and a 4.8 rating from over 1,100 reviews. If you only want Budapest, the White Alligator small-group tour (max 8) is the best pick.

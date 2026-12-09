@@ -1,0 +1,650 @@
+{
+  "heading": "The ranking: 6 day trips from Vienna, scored",
+  "photoWaiver": "roundup of destinations; photos come from each destination article (owner approved launching with current photos on 2026-12-08)",
+  "checked": "2026-12-09",
+  "criteria": [
+    {
+      "key": "sights",
+      "label": "Worth the trip",
+      "weight": 30,
+      "explain": "How memorable the place is: scenery, landmarks and how different it feels from Vienna."
+    },
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 20,
+      "explain": "Price of the best tour to get there, set against what it includes and how long it lasts."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews of the top-ranked tour for that destination."
+    },
+    {
+      "key": "time",
+      "label": "Travel time",
+      "weight": 15,
+      "explain": "Hours on the road or rail from Vienna. A short trip scores higher than a long one."
+    },
+    {
+      "key": "season",
+      "label": "Good all year",
+      "weight": 15,
+      "explain": "Whether the trip is just as good in winter as in summer, or loses key parts out of season."
+    }
+  ],
+  "cards": [
+    {
+      "id": "hallstatt",
+      "title": "Hallstatt and the Salzkammergut",
+      "kicker": "Best overall",
+      "operator": "7 TRAVEL (our #1 Hallstatt tour)",
+      "summary": "Alpine lake village, Schloss Ort and 3 hours in Hallstatt",
+      "scores": {
+        "sights": 10,
+        "value": 9,
+        "ratings": 9,
+        "time": 4,
+        "season": 8
+      },
+      "photos": [
+        {
+          "src": "/images/hero-e2e3cd5f.webp",
+          "alt": "Hallstatt village and lake with the Alps in the background",
+          "own": false
+        },
+        {
+          "src": "/images/spring-in-hallstatt-1f9b6cc1.webp",
+          "alt": "Hallstatt in spring",
+          "own": false
+        },
+        {
+          "src": "/images/swans-of-hallstatt-b8793e1f.webp",
+          "alt": "Swans on Lake Hallstatt",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 71,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-hallstatt-alpine-peaks-day-trip-with-skywalk-lift-t316897/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 7393,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-hallstatt-alpine-peaks-day-trip-with-skywalk-lift-t316897/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏔️",
+          "label": "Alpine lake village",
+          "detail": "Hallstatt sits between a lake and the mountains, a UNESCO World Heritage region."
+        },
+        {
+          "icon": "⏱️",
+          "label": "3 hours in Hallstatt",
+          "detail": "About 1 hour of sightseeing and 2 hours of free time in the village."
+        },
+        {
+          "icon": "🏰",
+          "label": "Schloss Ort stop",
+          "detail": "A 30-minute photo stop at Schloss Ort on Lake Traunsee on the way."
+        },
+        {
+          "icon": "🚡",
+          "label": "Skywalk option",
+          "detail": "The Skywalk viewing platform can be added when you book."
+        },
+        {
+          "icon": "🏨",
+          "label": "Hotel pickup option",
+          "detail": "Meet at Albertinaplatz behind the State Opera at 7:20, or add hotel pickup in central Vienna."
+        },
+        {
+          "icon": "🚌",
+          "label": "13 hours",
+          "detail": "A long day: about 4 hours each way by coach, back around 20:15."
+        }
+      ],
+      "pick": "You want the most spectacular scenery Austria offers in one day and don't mind 8 hours on a coach for it.",
+      "skip": "You only have one or two days in Vienna, or you get restless on long coach rides.",
+      "why": "<p><strong>Why it ranks #1:</strong> nothing else near Vienna looks like Hallstatt, and the best tour is also one of the cheapest full-day trips on this page, with more than 7,000 reviews. The only cost is the long drive. See all <a href=\"/vienna-to-hallstatt-day-trip\">5 Hallstatt day trip tours compared</a>.</p>",
+      "questions": [
+        {
+          "q": "How long is the drive to Hallstatt?",
+          "a": "About 4 hours each way by coach, so the whole day is about 13 hours."
+        },
+        {
+          "q": "How much time do you get in Hallstatt?",
+          "a": "About 3 hours: 1 hour of sightseeing and 2 hours of free time."
+        },
+        {
+          "q": "Is hotel pickup included?",
+          "a": "It is an option you choose when booking. Otherwise you meet at Albertinaplatz behind the State Opera."
+        },
+        {
+          "q": "Is Hallstatt worth it in winter?",
+          "a": "Yes. The village is quieter and often snowy; the boat trips only run from May to October."
+        },
+        {
+          "q": "Can I go by train instead?",
+          "a": "Yes, but it takes longer with changes. See our guide on how to get to Hallstatt from Vienna."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "budapest",
+      "title": "Budapest",
+      "kicker": "Best city trip",
+      "operator": "GOAT CE (our #1 Budapest tour)",
+      "summary": "Two capitals in one day, with door-to-door pickup",
+      "scores": {
+        "sights": 9,
+        "value": 7,
+        "ratings": 9,
+        "time": 5,
+        "season": 9
+      },
+      "photos": [
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp",
+          "alt": "Hungarian Parliament across the Danube in Budapest",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-chain-bridge-buda-castle-night.webp",
+          "alt": "Chain Bridge and Buda Castle lit up at night",
+          "own": true
+        },
+        {
+          "src": "/images/best-budapest-day-trips-from-vienna/budapest-fishermans-bastion.webp",
+          "alt": "Fisherman's Bastion on Castle Hill in Budapest",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 186,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-and-budapest-guided-day-trip-t1042046/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 1114,
+          "url": "https://www.getyourguide.com/bratislava-l765/from-vienna-bratislava-and-budapest-guided-day-trip-t1042046/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏨",
+          "label": "Door-to-door",
+          "detail": "Pickup and drop-off at your Vienna address."
+        },
+        {
+          "icon": "🇸🇰",
+          "label": "Bratislava on the way",
+          "detail": "A stop in Bratislava breaks up the drive."
+        },
+        {
+          "icon": "🥨",
+          "label": "Snacks & water",
+          "detail": "Snacks and water on board are included."
+        },
+        {
+          "icon": "🍷",
+          "label": "Free tasting",
+          "detail": "An optional local wine tasting where available."
+        },
+        {
+          "icon": "🧳",
+          "label": "End in Budapest",
+          "detail": "You can stay in Budapest with your luggage instead of returning."
+        },
+        {
+          "icon": "⏱️",
+          "label": "12.5 hours",
+          "detail": "A long day, with about 6 hours of driving in total."
+        }
+      ],
+      "pick": "You want a big capital city with grand views of the Danube, and Budapest isn't already on your route.",
+      "skip": "You can spend a night in Budapest: the train takes 2 hours 40 minutes and a stay is far better than a day.",
+      "why": "<p><strong>Why it ranks #2:</strong> the Parliament, Buda Castle and the Danube bridges make Budapest the most impressive city within reach of Vienna, and it is great in winter too. It ranks below Hallstatt on price and drive time. See all <a href=\"/best-budapest-day-trips-from-vienna\">5 Budapest day trips ranked</a>.</p>",
+      "questions": [
+        {
+          "q": "How far is Budapest from Vienna?",
+          "a": "About 2.5 to 3 hours by road, or 2 hours 40 minutes by direct train."
+        },
+        {
+          "q": "Is a day enough for Budapest?",
+          "a": "For the highlights, yes. A guided day covers both the Buda and Pest sides."
+        },
+        {
+          "q": "Do I need a passport?",
+          "a": "Carry a valid passport or EU ID card. Hungary is in Schengen, so checks are rare."
+        },
+        {
+          "q": "Which currency is used?",
+          "a": "The Hungarian forint. Cards are accepted almost everywhere."
+        },
+        {
+          "q": "Is Budapest good in December?",
+          "a": "Yes. The Christmas markets at St Stephen's Basilica and Vörösmarty Square run until the end of December."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "bratislava",
+      "title": "Bratislava",
+      "kicker": "Best short trip",
+      "operator": "GOAT CE (our #1 Bratislava tour)",
+      "summary": "Devín Castle, Hainburg and the old town, one hour away",
+      "scores": {
+        "sights": 6,
+        "value": 9,
+        "ratings": 8,
+        "time": 9,
+        "season": 8
+      },
+      "photos": [
+        {
+          "src": "/images/4213cdc9-d24b-4f21-a993-26a29cf724d0-cf65b0d6.webp",
+          "alt": "Bratislava Castle above the old town",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 97,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-guided-bratislava-devin-castle-tour-via-hainburg-t1126313/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.6,
+          "count": 347,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-guided-bratislava-devin-castle-tour-via-hainburg-t1126313/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏰",
+          "label": "3 castles",
+          "detail": "Hainburg Castle, Bratislava Castle and the ruins of Devín Castle where the Morava meets the Danube."
+        },
+        {
+          "icon": "🚶",
+          "label": "3 h in Bratislava",
+          "detail": "A 45-minute guided walk through the old town, then about 3 hours of free time."
+        },
+        {
+          "icon": "🍷",
+          "label": "Free tasting",
+          "detail": "A small tasting of Slovak, Hungarian and Austrian wines or spirits is included."
+        },
+        {
+          "icon": "🥨",
+          "label": "Snacks & water",
+          "detail": "Local snacks and bottled water are included."
+        },
+        {
+          "icon": "🏨",
+          "label": "Hotel pickup",
+          "detail": "Pickup from your accommodation in Vienna, then a car or minibus for the day."
+        },
+        {
+          "icon": "⏱️",
+          "label": "8 hours",
+          "detail": "Bratislava is about an hour from Vienna, so most of the day is spent sightseeing."
+        }
+      ],
+      "pick": "You want a second country in a short, cheap day, or you have only one free day and don't want long travel.",
+      "skip": "You want grand sights: Bratislava's old town is small and you see most of it in a few hours.",
+      "why": "<p><strong>Why it ranks #3:</strong> the easiest and cheapest trip on this page, only an hour away, with a tour that adds three castles, a tasting and snacks. It is less spectacular than Hallstatt or Budapest. See all <a href=\"/best-bratislava-day-trips-from-vienna\">7 Bratislava day trips ranked</a>.</p>",
+      "questions": [
+        {
+          "q": "How far is Bratislava from Vienna?",
+          "a": "About an hour by train, bus or car."
+        },
+        {
+          "q": "Can I go without a tour?",
+          "a": "Yes. Trains run often and the old town is walkable. A tour adds Devín Castle and Hainburg."
+        },
+        {
+          "q": "Which currency is used?",
+          "a": "The euro."
+        },
+        {
+          "q": "Do I need a passport?",
+          "a": "Carry a valid passport or EU ID card. Slovakia is in Schengen."
+        },
+        {
+          "q": "Is hotel pickup included?",
+          "a": "Yes, on the #1 tour."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "wachau",
+      "title": "Wachau Valley and Melk Abbey",
+      "kicker": "Best for wine",
+      "operator": "Vienna Explorer (our #1 Wachau tour)",
+      "summary": "Danube wine villages, Dürnstein and Melk Abbey",
+      "scores": {
+        "sights": 8,
+        "value": 7,
+        "ratings": 9,
+        "time": 7,
+        "season": 6
+      },
+      "photos": [
+        {
+          "src": "/images/best-wachau-day-trips-from-vienna/durnstein-rooftops-blue-tower-danube.webp",
+          "alt": "Dürnstein rooftops and the blue abbey tower on the Danube",
+          "own": true
+        },
+        {
+          "src": "/images/best-wachau-day-trips-from-vienna/durnstein-vineyard-round-tower-winter.webp",
+          "alt": "Vineyard and round tower above Dürnstein in winter",
+          "own": true
+        },
+        {
+          "src": "/images/best-wachau-day-trips-from-vienna/melk-abbey-from-a1-motorway.webp",
+          "alt": "Melk Abbey seen from the A1 motorway",
+          "own": true
+        }
+      ],
+      "price": {
+        "from": 199,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/small-group-premium-winery-tour-wachau-valley-t18371/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 460,
+          "url": "https://www.getyourguide.com/vienna-l7/small-group-premium-winery-tour-wachau-valley-t18371/"
+        },
+        {
+          "site": "Viator",
+          "score": 4.8,
+          "count": 654,
+          "url": "https://www.viator.com/tours/Vienna/Wachau-Valley-Small-Group-Tour-and-Wine-Tasting-from-Vienna/d454-3943BOUTIQUE"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🍷",
+          "label": "2 winery tastings",
+          "detail": "Wine tastings in Dürnstein and Spitz are included."
+        },
+        {
+          "icon": "👥",
+          "label": "Max 8 guests",
+          "detail": "A small group in a minivan instead of a coach."
+        },
+        {
+          "icon": "⛴️",
+          "label": "Boat in summer",
+          "detail": "A Danube boat ride from May to September."
+        },
+        {
+          "icon": "⛪",
+          "label": "Melk Abbey off-season",
+          "detail": "A guided Melk Abbey tour is included from 1 March to 3 May and from 7 October to 31 December; in summer Melk is a photo stop."
+        },
+        {
+          "icon": "🏘️",
+          "label": "Dürnstein",
+          "detail": "Free time in Dürnstein, with its castle ruin and blue abbey tower."
+        },
+        {
+          "icon": "⏱️",
+          "label": "9 hours",
+          "detail": "Starts and ends at Franz-Josefs-Kai on the Danube Canal. Lunch is optional and paid on the spot."
+        }
+      ],
+      "pick": "You like wine, river scenery and small villages, and you'd rather spend the day outside than in a city.",
+      "skip": "You want the Danube boat in winter: it only runs from spring to autumn.",
+      "why": "<p><strong>Why it ranks #4:</strong> a beautiful, relaxed day close to Vienna with very well-rated small-group tours. It drops behind the cities on price, and in winter the boat stops. See all <a href=\"/best-wachau-day-trips-from-vienna\">7 Wachau day trips ranked</a>.</p>",
+      "questions": [
+        {
+          "q": "Where does the #1 Wachau tour start?",
+          "a": "At Franz-Josefs-Kai 45 on the Danube Canal, near Schwedenplatz."
+        },
+        {
+          "q": "Is Melk Abbey included?",
+          "a": "On the #1 tour, from 1 March to 3 May and from 7 October to 31 December. In summer you get a Danube boat ride and a photo stop at Melk."
+        },
+        {
+          "q": "Is the Wachau worth it in winter?",
+          "a": "Yes for Melk Abbey and Dürnstein, but the boats and most wine taverns are closed."
+        },
+        {
+          "q": "Can I go by train?",
+          "a": "Yes, to Melk or Krems. Linking the villages needs a bus or, in season, the boat."
+        },
+        {
+          "q": "How many wines do you taste?",
+          "a": "The #1 tour includes tastings at two wineries, in Dürnstein and Spitz."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "vienna-woods",
+      "title": "Vienna Woods",
+      "kicker": "Best half day",
+      "operator": "Metatours (our #1 Vienna Woods tour)",
+      "summary": "Underground lake boat ride and a wine tavern in 4.5 hours",
+      "scores": {
+        "sights": 5,
+        "value": 9,
+        "ratings": 8,
+        "time": 10,
+        "season": 7
+      },
+      "photos": [
+        {
+          "src": "/images/untitled-design-18-30721905.webp",
+          "alt": "Boat on the Seegrotte underground lake near Vienna",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 110,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-vienna-woods-tour-with-underground-lake-and-wine-t823268/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.7,
+          "count": 310,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-vienna-woods-tour-with-underground-lake-and-wine-t823268/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "⛵",
+          "label": "Underground lake boat",
+          "detail": "The boat ride on the Seegrotte, Europe's largest underground lake, is included."
+        },
+        {
+          "icon": "🍷",
+          "label": "3 wines + snacks",
+          "detail": "A tasting of 3 wines with snacks at a tavern in Gumpoldskirchen, included."
+        },
+        {
+          "icon": "🌲",
+          "label": "Guided forest drive",
+          "detail": "A guided drive through the Vienna Woods."
+        },
+        {
+          "icon": "⏱️",
+          "label": "4 to 4.5 hours",
+          "detail": "A half day, so you keep the rest of the day for Vienna."
+        },
+        {
+          "icon": "📍",
+          "label": "State Opera",
+          "detail": "Meet at the State Opera; hotel pickup in the inner districts is an extra."
+        },
+        {
+          "icon": "🚐",
+          "label": "Minivan or bus",
+          "detail": "Transport by minivan or small bus."
+        }
+      ],
+      "pick": "You only have half a day to spare but want to get out of the city for an underground lake and local wine.",
+      "skip": "You want a big-name sight: this is a relaxed countryside trip, not a landmark.",
+      "why": "<p><strong>Why it ranks #5:</strong> the shortest and one of the cheapest trips on this page, with the boat ride and wine tasting included. It is pleasant rather than spectacular, which keeps it behind the full-day trips. See all <a href=\"/best-vienna-woods-tours\">3 Vienna Woods tours ranked</a>.</p>",
+      "questions": [
+        {
+          "q": "How long is a Vienna Woods tour?",
+          "a": "The #1 tour takes 4 to 4.5 hours."
+        },
+        {
+          "q": "Is the Seegrotte boat ride included?",
+          "a": "Yes, on the #1 tour."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "At the side entrance of the Vienna State Opera."
+        },
+        {
+          "q": "Is it good in winter?",
+          "a": "The Seegrotte is underground, so yes, but the forest is at its best from spring to autumn."
+        },
+        {
+          "q": "What should I wear?",
+          "a": "Bring a warm layer: the Seegrotte is cool all year."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "salzburg",
+      "title": "Salzburg (with a Hallstatt stop)",
+      "kicker": "Most sights in a day",
+      "operator": "Vienna Sightseeing Tours",
+      "summary": "Mozart's city plus 1.5 hours in Hallstatt, lunch included",
+      "scores": {
+        "sights": 9,
+        "value": 8,
+        "ratings": 7,
+        "time": 3,
+        "season": 8
+      },
+      "photos": [
+        {
+          "src": "/images/salzburg-56748912.webp",
+          "alt": "Salzburg old town and fortress",
+          "own": false
+        },
+        {
+          "src": "/images/salzburg1-591aacb1.webp",
+          "alt": "Salzburg on the Salzach river",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 125,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/salzburg-day-trip-from-vienna-t1819/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 672,
+          "url": "https://www.getyourguide.com/vienna-l7/salzburg-day-trip-from-vienna-t1819/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🎼",
+          "label": "Salzburg old town",
+          "detail": "About 2.5 hours in Salzburg, including lunch, to explore on your own."
+        },
+        {
+          "icon": "🏔️",
+          "label": "Hallstatt stop",
+          "detail": "About 1.5 hours of free time in Hallstatt on the way."
+        },
+        {
+          "icon": "🍽️",
+          "label": "Lunch included",
+          "detail": "Lunch is included in the price."
+        },
+        {
+          "icon": "🎧",
+          "label": "Audioguide, 22 languages",
+          "detail": "A guide in English plus an audioguide in 22 languages."
+        },
+        {
+          "icon": "🚌",
+          "label": "Coach",
+          "detail": "Air-conditioned coach from Opernring 2, by the State Opera."
+        },
+        {
+          "icon": "⏱️",
+          "label": "13 hours",
+          "detail": "The longest trip on this page, with about 9 hours on the coach."
+        }
+      ],
+      "pick": "You want to tick off both Salzburg and Hallstatt and accept a rushed, long day to do it.",
+      "skip": "You want time in either place: Salzburg is 2 hours 20 minutes by direct train and better as a stay.",
+      "why": "<p><strong>Why it ranks #6:</strong> two famous places and lunch for €125, but with about 9 hours on a coach you get only 4 hours on the ground, and the ratings are the lowest here. Salzburg deserves its own trip by train.</p>",
+      "questions": [
+        {
+          "q": "How far is Salzburg from Vienna?",
+          "a": "About 3 hours by road, or 2 hours 20 minutes by direct train."
+        },
+        {
+          "q": "How long do you get in Salzburg?",
+          "a": "About 2.5 hours, including lunch."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "Yes."
+        },
+        {
+          "q": "Does it also go to Hallstatt?",
+          "a": "Yes, with about 1.5 hours of free time there."
+        },
+        {
+          "q": "Is it better to go by train?",
+          "a": "If you only want Salzburg, yes: the train is faster and lets you stay as long as you like."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

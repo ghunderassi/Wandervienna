@@ -66,7 +66,7 @@ They share a name in most search results, but they are two very different visits
 | Getting there | About 20 min on the Badner Bahn from Oper, or bus from U1 / U6 | 3 min walk from U4 Pilgramgasse |
 | Open | Tue to Fri 9:00 to 16:00, Sat 9:00 to 17:00 | Daily 10:00 to 18:00 |
 | Entry | €12 adult, €35 family | From €47 with the workshop |
-| Tastings & freebies | Free drink, pralines, Pischinger wafers, chocolate fountains | Aztec hot chocolate, snacks, your own bars |
+| Tastings | Pralines, Pischinger wafers, chocolate fountains | Aztec hot chocolate, snacks, your own bars |
 | Hands-on | Praline workshops in German (English on request) | Chocolate bar and Mozartkugel workshops in English |
 | Take home | A sweet reward with the kids' quiz ticket | 3 bars or 24 Mozartkugeln you made |
 | Book | At the museum or on its own website | [Chocolate workshop](#chocolate-bar), [Mozartkugel workshop](#mozartkugel) |
@@ -79,7 +79,7 @@ They share a name in most search results, but they are two very different visits
 
 ![Yellow and red Heindl factory building on Willendorfer Gasse on a rainy day](/images/vienna-chocolate-museum/heindl-schokomuseum-building-willendorfer-gasse.webp)
 
-The SchokoMuseum sits in the Heindl factory, a long yellow and red building on a quiet street in Liesing, far from any sight. Lucija and I went on a rainy day, and it is a good rainy-day plan: everything is indoors. The reception has cocoa pods hanging from the ceiling, and **our tickets came with a free drink**.
+The SchokoMuseum sits in the Heindl factory, a long yellow and red building on a quiet street in Liesing, far from any sight. Lucija and I went on a rainy day, and it is a good rainy-day plan: everything is indoors. The reception has cocoa pods hanging from the ceiling.
 
 ![Heindl SchokoMuseum reception desk with cocoa pods hanging from the ceiling](/images/vienna-chocolate-museum/heindl-schokomuseum-reception.webp)
 
@@ -91,7 +91,6 @@ Right behind the desk is the "Herzlich Willkommen" photo wall, the place for you
 
 **What your €12 ticket includes:**
 
-- **A free drink**, handed out with the ticket when we visited.
 - **Tastings of Heindl pralines and Pischinger wafer specialities**, fresh from the production next door.
 - **The chocolate fountains**, which you taste from.
 - **The SchokoKino**, a short film about how chocolate is made.
@@ -150,11 +149,11 @@ What each experience includes on top of the main activity:
 - **Chocolate bar workshop:** museum entry, snacks, an Aztec hot chocolate, a signed certificate, and your 3 bars.
 - **Mozartkugel workshop:** an orange hot chocolate, your choice of coating and foils, a box, and the 24 Mozartkugeln you made.
 - **Strudel show:** a slice of apple strudel, a Viennese coffee and the original recipe.
-- **Pastry tour:** traditional pastries, 2 homemade cakes with coffee, tea or a soft drink, hot chocolate in winter (ice cream in summer), and personal café tips.
+- **Pastry tour:** traditional pastries, 2 homemade cakes with coffee, tea or a soft drink, hot chocolate in winter (ice cream in summer), public transport tickets, the tip for your guide, and personal café tips.
 - **Sachertorte class:** coffee and soft drinks, an apron, the recipe, local tips and maps, and your own mini Sachertorte.
 - **Kaiserschmarrn class:** drinks, the tasting and the recipe.
 - **Coffee house tour:** a coffee tasting with an expert and Viennese sweets.
-- **Heindl SchokoMuseum:** a free drink with your ticket, praline and wafer tastings, the chocolate fountains and the SchokoKino film.
+- **Heindl SchokoMuseum:** praline and wafer tastings, the chocolate fountains and the SchokoKino film.
 
 ## How I scored them
 
@@ -167,7 +166,7 @@ Every experience got a score from 1 to 10 on five criteria. The overall score is
 - **Most visitors, and families:** [Chocolate Workshop in the Chocolate Museum Vienna](#chocolate-bar), our #1.
 - **A souvenir to bring home:** [Mozartkugel Workshop](#mozartkugel).
 - **Visiting Schönbrunn anyway:** [Gerstner Apple Strudel Show](#strudel-show).
-- **Cake lovers who want a guide:** [Vienna Coffee House Tour: Austrian Pastries, Cakes & Coffee](#pastry-tour).
+- **Cake lovers who want a guide:** [Coffeehouse Tour with Pastries, Bites & Stories](#pastry-tour).
 - **Keen bakers:** [Bake a Sachertorte](#sachertorte).
 - **Cheapest hands-on class:** [Kaiserschmarrn Cooking Class](#kaiserschmarrn).
 - **Coffee first, cake second:** [Coffee House Culture Tour](#coffee-house).
@@ -177,6 +176,6 @@ Have a free afternoon after the chocolate? The [Vienna Woods tour](/best-vienna-
 
 ## How I compared them
 
-I compared the exact experiences you can book from this page: price, inclusions, what you make or take home, meeting point, duration, languages, age limits and cancellation terms, checked on 8 December 2026. Heindl SchokoMuseum prices, opening hours and directions are from the museum's own website on the same date; the photos in that section are our own. Prices are adult prices on a normal date and can change; the pastry tour is priced in US dollars at checkout.
+I compared the exact experiences you can book from this page: price, inclusions, what you make or take home, meeting point, duration, languages, age limits and cancellation terms, checked on 8 December 2026. Heindl SchokoMuseum prices, opening hours and directions are from the museum's own website on the same date; the photos in that section are our own. Prices are adult prices on a normal date and can change.
 
 {{faq}}

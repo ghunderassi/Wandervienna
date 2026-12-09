@@ -33,6 +33,10 @@
   "footerText": "WanderVienna.com is your free guide to help choose the best day trips around Vienna. We test, evaluate and review daytrips in the most popular locations around Vienna for your benefit.",
   "footerDaytrips": [
     {
+      "label": "All day trips, ranked",
+      "href": "/best-day-trips-from-vienna"
+    },
+    {
       "label": "Christmas markets",
       "href": "/vienna-christmas-markets"
     },

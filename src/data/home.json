@@ -6,6 +6,12 @@
   "intro": "All of our guides were created by personally testing out the daytrips in all cities.",
   "cards": [
     {
+      "title": "Best Day Trips from Vienna, Ranked",
+      "href": "/best-day-trips-from-vienna",
+      "image": "/images/hero-e2e3cd5f.webp",
+      "alt": "Hallstatt village and lake with the Alps in the background"
+    },
+    {
       "title": "Vienna Christmas Markets",
       "href": "/vienna-christmas-markets",
       "image": "/images/vienna-christmas-markets/rathausplatz-christmas-market-crowd-tree-night.webp",

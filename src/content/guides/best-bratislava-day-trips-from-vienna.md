@@ -22,6 +22,9 @@ related:
   - title: Best Budapest Day Trips from Vienna
     href: /best-budapest-day-trips-from-vienna
     image: /images/best-budapest-day-trips-from-vienna/budapest-parliament-across-danube.webp
+  - title: Best Day Trips from Vienna, Ranked
+    href: /best-day-trips-from-vienna
+    image: /images/hero-e2e3cd5f.webp
 faq:
   - q: What is the best Bratislava day trip from Vienna?
     a: The GOAT CE small-group tour via Hainburg and Devín Castle ranks #1 (8.5 out of 10). For about €97 it includes hotel pickup, three castles, about 3 hours of free time in Bratislava, snacks and a small tasting.

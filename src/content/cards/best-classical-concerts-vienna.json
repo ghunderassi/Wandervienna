@@ -1,0 +1,1184 @@
+{
+ "heading": "The ranking: 11 opera and classical concerts in Vienna, scored",
+ "photoWaiver": "product gallery photos not reachable from the build environment; owner's own photos for Minoritenkirche, St Stephen's, Hofburg and Schönbrunn, nearby-landmark site photos elsewhere (2026-12-08)",
+ "checked": "2026-12-08",
+ "criteria": [
+  {
+   "key": "venue",
+   "label": "Venue",
+   "weight": 25,
+   "explain": "How special the hall or church is, and how well you see and hear from a normal seat."
+  },
+  {
+   "key": "music",
+   "label": "Music & performers",
+   "weight": 25,
+   "explain": "Size of the ensemble, opera singers, ballet, and how strong the programme is."
+  },
+  {
+   "key": "value",
+   "label": "Value for money",
+   "weight": 20,
+   "explain": "The lowest normal adult price set against length and what you get."
+  },
+  {
+   "key": "ratings",
+   "label": "Traveller ratings",
+   "weight": 20,
+   "explain": "Average rating and number of reviews on the exact product. Under 500 reviews caps the score at 8, under 50 at 7."
+  },
+  {
+   "key": "ease",
+   "label": "Time & ease",
+   "weight": 10,
+   "explain": "Location, start times and length: how easily it fits a city day."
+  }
+ ],
+ "cards": [
+  {
+   "id": "musikverein-mozart",
+   "title": "Mozart Concert at the Musikverein",
+   "kicker": "Best overall: opera arias at the Musikverein",
+   "operator": "Wiener Mozart Konzert",
+   "summary": "Vienna Mozart Orchestra in period costume with opera singers from the State Opera and Volksoper",
+   "scores": {
+    "venue": 10,
+    "music": 9,
+    "value": 7,
+    "ratings": 9,
+    "ease": 7
+   },
+   "photos": [
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-ringstrasse-opera.webp",
+     "alt": "Vienna Sightseeing hop-on hop-off bus on the Ring next to the State Opera",
+     "own": false
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-kunsthistorisches-museum.webp",
+     "alt": "Kunsthistorisches Museum from the upper deck of the Big Bus",
+     "own": false
+    }
+   ],
+   "price": {
+    "from": 69,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-mozart-concert-at-konzerthaus-wien-t613/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.6,
+     "count": 6296,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-mozart-concert-at-konzerthaus-wien-t613/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎭",
+     "label": "Opera arias + Strauss",
+     "detail": "Mozart overtures, arias and duets from his best-known operas, closing with the Blue Danube waltz and the Radetzky March."
+    },
+    {
+     "icon": "🎻",
+     "label": "30 musicians in costume",
+     "detail": "The Vienna Mozart Orchestra (founded 1986) plays in 18th-century costumes and wigs, with two opera singers from the State Opera and Volksoper and international soloists."
+    },
+    {
+     "icon": "🏛️",
+     "label": "Musikverein",
+     "detail": "The home of the Vienna Philharmonic, Musikvereinsplatz 1, 5 minutes from the State Opera. Most dates are in the Golden Hall, some in the smaller Brahms Hall: check the hall for your date."
+    },
+    {
+     "icon": "⏱️",
+     "label": "2 hours",
+     "detail": "An evening concert with a break. Box office pickup starts at 19:15, or swap your voucher at the orchestra office the day before (9:30 to 18:00) to skip the evening queue."
+    },
+    {
+     "icon": "🎟️",
+     "label": "Reduced tickets",
+     "detail": "Reduced prices for ages 5 to 18 and for students up to 27 with an ISIC card (photo ID needed at pickup)."
+    },
+    {
+     "icon": "👔",
+     "label": "Smart casual",
+     "detail": "No formal dress needed. A cloakroom and printed programme are included."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 12 hours before for a full refund."
+    }
+   ],
+   "pick": "You want one evening that feels like a night at the opera, with real opera singers, a full orchestra and the most famous concert hall in Vienna.",
+   "skip": "You only want a quiet hour of chamber music, or you are on a tight budget: the Musikverein classical concert from €15 uses the same building.",
+   "why": "<p><strong>Why it ranks #1:</strong> it is the closest thing to an opera night you can book as a ready ticket. Singers from the State Opera and Volksoper perform Mozart arias with a 30-piece orchestra in the Musikverein, home of the New Year’s Concert. Over 6,000 guests rate it 4.6, and many say the encores feel like the New Year’s Concert.</p><p>Where it loses: €69 is mid-to-high for Vienna, and the cheapest gallery seats have a poor view of the stage. Pay one category up.</p>",
+   "questions": [
+    {
+     "q": "Is it in the Golden Hall?",
+     "a": "Most dates are in the Golden Hall; some are in the Brahms Hall of the same building. The hall is shown when you pick your date."
+    },
+    {
+     "q": "Are there opera singers?",
+     "a": "Yes, two opera singers from the Vienna State Opera and Volksoper sing Mozart arias and duets."
+    },
+    {
+     "q": "Which seats should I book?",
+     "a": "Avoid the cheapest gallery seats if you want to see the stage; the middle categories have a full view."
+    },
+    {
+     "q": "Are kids welcome?",
+     "a": "Yes, with reduced tickets from age 5 to 18."
+    },
+    {
+     "q": "How do I get my tickets?",
+     "a": "Pick them up at the box office from 19:15, or exchange your voucher at the orchestra office the day before."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "karlskirche-vivaldi",
+   "title": "Vivaldi's Four Seasons in Karlskirche",
+   "kicker": "Most popular: baroque church, period instruments",
+   "operator": "Orchester 1756",
+   "summary": "Vivaldi's Four Seasons on historical instruments under the painted dome of Karlskirche",
+   "scores": {
+    "venue": 9,
+    "music": 7,
+    "value": 8,
+    "ratings": 10,
+    "ease": 8
+   },
+   "photos": [
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-ringstrasse-opera.webp",
+     "alt": "Vienna Sightseeing hop-on hop-off bus on the Ring next to the State Opera",
+     "own": false
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-burgtheater-fiaker.webp",
+     "alt": "Burgtheater with a horse-drawn fiaker passing, seen from the bus",
+     "own": false
+    }
+   ],
+   "price": {
+    "from": 38,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-concert-vivaldi-s-four-seasons-in-karlskirche-t44883/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.7,
+     "count": 18595,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-concert-vivaldi-s-four-seasons-in-karlskirche-t44883/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎻",
+     "label": "Four Seasons",
+     "detail": "Vivaldi’s Four Seasons in full, plus one or two pieces that change weekly (Mozart, Bach or Biber)."
+    },
+    {
+     "icon": "🪕",
+     "label": "Historical instruments",
+     "detail": "Orchester 1756 plays on period instruments: a string quartet with basso continuo, for the sound of Vivaldi’s own time."
+    },
+    {
+     "icon": "⛪",
+     "label": "Karlskirche",
+     "detail": "The baroque church on Karlsplatz, 5 minutes from the State Opera. Doors open 30 minutes before."
+    },
+    {
+     "icon": "⏱️",
+     "label": "75 minutes",
+     "detail": "An evening concert without a long break, easy to fit after dinner."
+    },
+    {
+     "icon": "🧥",
+     "label": "Bring a layer",
+     "detail": "Guests say the church is cold, even in summer. Keep your coat on."
+    },
+    {
+     "icon": "🚸",
+     "label": "6+ only",
+     "detail": "Not suitable for children under 6, and not wheelchair accessible."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before; reserve now and pay later."
+    }
+   ],
+   "pick": "You want the classic Vienna concert in a stunning baroque church for under €40 and an hour and a quarter of your evening.",
+   "skip": "You want opera singing or a big orchestra: this is a small ensemble. If you sit at the back, sound is quieter, so book the front category.",
+   "why": "<p><strong>Why it ranks #2:</strong> it is the most-booked concert in Vienna for a reason. Over 18,500 guests rate it 4.7, the Karlskirche is one of the most beautiful churches in the city, and €38 is fair for 75 minutes of live baroque music on historical instruments.</p><p>Where it loses: there is no singing, the church is cold, and seats at the back hear less.</p>",
+   "questions": [
+    {
+     "q": "How long is it?",
+     "a": "About 75 minutes."
+    },
+    {
+     "q": "Is it warm inside?",
+     "a": "No, the church is cold most of the year. Bring a jacket or scarf."
+    },
+    {
+     "q": "Where should I sit?",
+     "a": "Category 1 near the front has the best sound; at the back the music is quieter."
+    },
+    {
+     "q": "Can I bring children?",
+     "a": "From age 6."
+    },
+    {
+     "q": "What is played?",
+     "a": "The Four Seasons plus one or two changing pieces by Mozart, Bach or Biber."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "musikverein-classic",
+   "title": "Classical Concert at the Musikverein",
+   "kicker": "Best value: the famous hall from €15",
+   "operator": "Classic Exclusive",
+   "summary": "Mozart, Haydn and Beethoven (or Vivaldi on selected nights) in the Golden or Brahms Hall",
+   "scores": {
+    "venue": 9,
+    "music": 6,
+    "value": 10,
+    "ratings": 9,
+    "ease": 7
+   },
+   "photos": [
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-kunsthistorisches-museum.webp",
+     "alt": "Kunsthistorisches Museum from the upper deck of the Big Bus",
+     "own": false
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-view-parliament.webp",
+     "alt": "Austrian Parliament on the Ringstrasse seen from the upper deck",
+     "own": false
+    }
+   ],
+   "price": {
+    "from": 15,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-vivaldi-the-four-seasons-mozart-in-the-musikverein-t329566/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.6,
+     "count": 8705,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-vivaldi-the-four-seasons-mozart-in-the-musikverein-t329566/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎼",
+     "label": "Viennese classics",
+     "detail": "Mozart, Haydn, Beethoven and other Viennese composers; on selected evenings Vivaldi’s Four Seasons with soloists."
+    },
+    {
+     "icon": "🏛️",
+     "label": "Musikverein",
+     "detail": "Golden Hall or Brahms Hall depending on the option you book. Musikvereinsplatz 1."
+    },
+    {
+     "icon": "💶",
+     "label": "From €15",
+     "detail": "The cheapest way into the Musikverein. Cheapest seats have little view of the orchestra; category 3 and up see the stage."
+    },
+    {
+     "icon": "⏱️",
+     "label": "2 hours",
+     "detail": "Pick up tickets in the lobby from an hour before; doors open 30 minutes before."
+    },
+    {
+     "icon": "🧾",
+     "label": "Cloakroom included",
+     "detail": "A cloakroom and paper programme are included. Bring coins anyway, the coat queue is long at the end."
+    },
+    {
+     "icon": "🚸",
+     "label": "5+ only",
+     "detail": "Children under 5 are not admitted and every guest needs a ticket."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before for a full refund."
+    }
+   ],
+   "pick": "You want to say you heard music in the Musikverein without paying €70, and you don’t mind which composer.",
+   "skip": "You want opera singers or a named orchestra: the Mozart concert at #1 has both.",
+   "why": "<p><strong>Why it ranks #3:</strong> €15 gets you into one of the best concert halls in the world for two hours of Viennese classics, and more than 8,700 guests rate it 4.6. No other ticket on this list costs so little for this venue.</p><p>Where it loses: the ensemble isn’t named, the cheapest seats see almost nothing of the stage, and the cloakroom gets crowded at the end.</p>",
+   "questions": [
+    {
+     "q": "Which hall is it in?",
+     "a": "The Golden Hall or the Brahms Hall, depending on the option you pick."
+    },
+    {
+     "q": "Can I see the orchestra from the cheapest seats?",
+     "a": "Barely. Category 3 or higher gives a clear view."
+    },
+    {
+     "q": "What is played?",
+     "a": "Mozart, Haydn, Beethoven and others; Vivaldi’s Four Seasons on selected evenings."
+    },
+    {
+     "q": "When should I arrive?",
+     "a": "Pick up tickets in the lobby an hour before; doors open 30 minutes before."
+    },
+    {
+     "q": "Can I clap between movements?",
+     "a": "It’s better not to; wait until the end of each piece."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "hofburg-strauss-mozart",
+   "title": "Strauss and Mozart Concert at the Hofburg",
+   "kicker": "Most imperial: palace halls, singers and ballet",
+   "operator": "Wiener Hofburg Orchester",
+   "summary": "Up to 40 musicians, opera singers and ballet dancers in the Hofburg palace",
+   "scores": {
+    "venue": 9,
+    "music": 9,
+    "value": 5,
+    "ratings": 8,
+    "ease": 8
+   },
+   "photos": [
+    {
+     "src": "/images/best-classical-concerts-vienna/hofburg-neue-burg-heldenplatz.webp",
+     "alt": "Neue Burg wing of the Hofburg on Heldenplatz",
+     "own": true
+    },
+    {
+     "src": "/images/best-classical-concerts-vienna/hofburg-neue-burg-lawn.webp",
+     "alt": "Hofburg palace wing seen across the lawn",
+     "own": true
+    },
+    {
+     "src": "/images/vienna-state-opera/neue-burg-heldenplatz.webp",
+     "alt": "Neue Burg wing of the Hofburg on Heldenplatz in Vienna",
+     "own": true
+    }
+   ],
+   "price": {
+    "from": 90,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-strauss-mozart-concert-at-hofburg-palace-t475944/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.7,
+     "count": 215,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-strauss-mozart-concert-at-hofburg-palace-t475944/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎭",
+     "label": "Arias, operetta, waltzes",
+     "detail": "Mozart arias and duets from Figaro and The Magic Flute, Strauss waltzes and polkas, the Fledermaus overture and operetta by Kálmán and Lehár, ending with the Blue Danube."
+    },
+    {
+     "icon": "💃",
+     "label": "Singers and ballet",
+     "detail": "The Vienna Hofburg Orchestra with up to 40 musicians, opera singers and ballet dancers."
+    },
+    {
+     "icon": "🏰",
+     "label": "Hofburg palace",
+     "detail": "In the imperial palace on Heldenplatz, a short walk from the Opera and the Burgtheater."
+    },
+    {
+     "icon": "⏱️",
+     "label": "1.5 hours",
+     "detail": "An evening concert; arrive early for a better seat in your category."
+    },
+    {
+     "icon": "♿",
+     "label": "Wheelchair accessible",
+     "detail": "The venue is listed as wheelchair accessible."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before; reserve now and pay later."
+    }
+   ],
+   "pick": "You want the full imperial package, operetta and ballet included, in the Habsburgs’ own palace.",
+   "skip": "You are on a budget: at €90 it’s the priciest ticket here. Palais Auersperg has singers and ballet for €49.",
+   "why": "<p><strong>Why it ranks #4:</strong> it has the biggest show of the list: a 40-piece orchestra, opera singers and dancers, with Mozart, Strauss and operetta in one evening at the Hofburg. Guests rate it 4.7.</p><p>Where it loses: €90 is the highest price here, and some guests mention noisy neighbours singing along.</p>",
+   "questions": [
+    {
+     "q": "Is there ballet?",
+     "a": "Yes, ballet dancers perform during the waltzes."
+    },
+    {
+     "q": "Which operas are sung?",
+     "a": "Arias and duets from Mozart’s Figaro and The Magic Flute, plus operetta by Kálmán and Lehár."
+    },
+    {
+     "q": "How long is it?",
+     "a": "About 1.5 hours."
+    },
+    {
+     "q": "Is it accessible?",
+     "a": "Yes, the venue is wheelchair accessible."
+    },
+    {
+     "q": "Where is it?",
+     "a": "In the Hofburg on Heldenplatz, Vienna’s 1st district."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "palais-auersperg",
+   "title": "Imperial Gala Concert at Palais Auersperg",
+   "kicker": "Best with dinner",
+   "operator": "Palais Auersperg Event GmbH",
+   "summary": "Mozart and Strauss with a soprano and ballet in a baroque palace, with a dinner option",
+   "scores": {
+    "venue": 8,
+    "music": 8,
+    "value": 8,
+    "ratings": 8,
+    "ease": 7
+   },
+   "photos": [
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-burgtheater-fiaker.webp",
+     "alt": "Burgtheater with a horse-drawn fiaker passing, seen from the bus",
+     "own": false
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-view-parliament.webp",
+     "alt": "Austrian Parliament on the Ringstrasse seen from the upper deck",
+     "own": false
+    }
+   ],
+   "price": {
+    "from": 49,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/imperial-gala-concert-in-palais-auersperg-t1102243/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.7,
+     "count": 283,
+     "url": "https://www.getyourguide.com/vienna-l7/imperial-gala-concert-in-palais-auersperg-t1102243/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎼",
+     "label": "Best-of Mozart & Strauss",
+     "detail": "Mozart, Johann Strauss, Vivaldi and other Viennese favourites, with soloists of the Vienna Mozart Orchestra and a conductor who explains the pieces."
+    },
+    {
+     "icon": "💃",
+     "label": "Soprano and ballet",
+     "detail": "Professional ballet dancers and a soprano take part."
+    },
+    {
+     "icon": "🍽️",
+     "label": "Dinner option",
+     "detail": "Book concert then dinner (concert 18:00, dinner 19:30) or dinner then concert (18:15 and 20:00) with a 4-course menu; vegetarian and children’s menus available."
+    },
+    {
+     "icon": "🥂",
+     "label": "VIP drink",
+     "detail": "The VIP option adds an intermission drink and a meet-and-greet with the performers."
+    },
+    {
+     "icon": "🏛️",
+     "label": "Palais Auersperg",
+     "detail": "A baroque palace in the 8th district, Auerspergstrasse 1, 10 minutes’ walk from Parliament. No lift."
+    },
+    {
+     "icon": "⏱️",
+     "label": "1.5 to 3 hours",
+     "detail": "Depends on whether you add dinner."
+    },
+    {
+     "icon": "🚸",
+     "label": "5+ only",
+     "detail": "Not suitable for children under 5 or wheelchair users."
+    }
+   ],
+   "pick": "You want dinner and a concert in one booking, in a palace, without paying Hofburg prices.",
+   "skip": "You need step-free access: the palace has no lift. And foodies: guests call the dinner fine, not special.",
+   "why": "<p><strong>Why it ranks #5:</strong> for €49 you get singers, ballet and a conductor who talks you through the music in a baroque palace, and it is the only concert here where a sit-down dinner is part of the booking. Guests rate it 4.7 and value it above most others.</p><p>Where it loses: it’s outside the 1st district, there is no lift, and the food is average.</p>",
+   "questions": [
+    {
+     "q": "Is dinner included?",
+     "a": "Only if you book a dinner option; the basic ticket is the concert."
+    },
+    {
+     "q": "What is the VIP option?",
+     "a": "An intermission drink and a meet-and-greet with the performers."
+    },
+    {
+     "q": "Is there opera singing?",
+     "a": "A soprano sings during the programme."
+    },
+    {
+     "q": "Is it accessible?",
+     "a": "No, the palace has no lift."
+    },
+    {
+     "q": "What time does it start?",
+     "a": "18:00 or 20:00 depending on whether you eat before or after."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "schonbrunn-orangery",
+   "title": "Mozart and Strauss Concert at Schönbrunn",
+   "kicker": "Best palace setting",
+   "operator": "Palace Concerts Schoenbrunn",
+   "summary": "The Schönbrunn Palace Orchestra with two opera singers in the Orangery",
+   "scores": {
+    "venue": 9,
+    "music": 8,
+    "value": 7,
+    "ratings": 8,
+    "ease": 6
+   },
+   "photos": [
+    {
+     "src": "/images/best-classical-concerts-vienna/schonbrunn-palace-courtyard-lion.webp",
+     "alt": "Schönbrunn Palace courtyard with a stone lion in the foreground",
+     "own": true
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gardens-hop-off.webp",
+     "alt": "Schönbrunn Palace and its flower gardens",
+     "own": false
+    }
+   ],
+   "price": {
+    "from": 58,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-mozart-and-strauss-concert-at-schonbrunn-t15190/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.5,
+     "count": 3629,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-mozart-and-strauss-concert-at-schonbrunn-t15190/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎭",
+     "label": "Two opera singers",
+     "detail": "Mozart and Johann Strauss with a soprano and a baritone."
+    },
+    {
+     "icon": "🏰",
+     "label": "Orangery Schönbrunn",
+     "detail": "The palace Orangery where Mozart competed with Salieri in 1786; on some dates the concert moves into the palace’s Great Gallery."
+    },
+    {
+     "icon": "⏱️",
+     "label": "20:30 to 22:15",
+     "detail": "Doors 20:00, concert 20:30, ends around 22:15."
+    },
+    {
+     "icon": "🥂",
+     "label": "VIP option",
+     "detail": "VIP tickets add front-row seats, priority entry, a glass of sparkling wine, a programme and the cloakroom."
+    },
+    {
+     "icon": "🚇",
+     "label": "Next to the U4",
+     "detail": "A few minutes from Schönbrunn station, about 15 minutes from Karlsplatz."
+    },
+    {
+     "icon": "💺",
+     "label": "Free seating in your category",
+     "detail": "You choose your seat within the category you booked, so arrive early."
+    },
+    {
+     "icon": "↩️",
+     "label": "3 days’ notice",
+     "detail": "Free cancellation up to 3 days before, longer than most on this list."
+    }
+   ],
+   "pick": "You want an evening at Schönbrunn with singers, maybe after visiting the palace by day.",
+   "skip": "You want an early night or to stay in the centre: it ends after 22:00 out at Schönbrunn.",
+   "why": "<p><strong>Why it ranks #6:</strong> a palace concert with two opera singers in the Orangery where Mozart himself performed, rated 4.5 by over 3,600 guests. The VIP ticket, with front seats and a drink, is the one guests say is worth it.</p><p>Where it loses: it’s out of the centre, finishes late, and the programme and cloakroom cost extra on standard tickets.</p>",
+   "questions": [
+    {
+     "q": "Where exactly is it?",
+     "a": "In the Orangery of Schönbrunn Palace, sometimes in the palace’s Great Gallery."
+    },
+    {
+     "q": "Are there singers?",
+     "a": "Yes, a soprano and a baritone."
+    },
+    {
+     "q": "Is the VIP ticket worth it?",
+     "a": "Guests who booked it say yes: front seats, a drink, a programme and the cloakroom."
+    },
+    {
+     "q": "What time does it end?",
+     "a": "Around 22:15."
+    },
+    {
+     "q": "How do I get there?",
+     "a": "U4 to Schönbrunn, then a short walk."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "st-peters",
+   "title": "Classic Ensemble Vienna in St. Peter’s Church",
+   "kicker": "Best short concert in the old town",
+   "operator": "Classic Ensemble Vienna",
+   "summary": "Vivaldi, Mozart, Schubert and Bach for an hour in the baroque Peterskirche off the Graben",
+   "scores": {
+    "venue": 8,
+    "music": 6,
+    "value": 7,
+    "ratings": 9,
+    "ease": 9
+   },
+   "photos": [
+    {
+     "src": "/images/vienna-state-opera/st-stephens-cathedral-sunset.webp",
+     "alt": "St Stephen's Cathedral in Vienna lit by the evening sun",
+     "own": true
+    },
+    {
+     "src": "/images/best-classical-concerts-vienna/st-stephens-cathedral-spire.webp",
+     "alt": "South tower of St Stephen's Cathedral in Vienna",
+     "own": true
+    }
+   ],
+   "price": {
+    "from": 39,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-classic-ensemble-vienna-at-st-peter-s-church-t69684/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.7,
+     "count": 5698,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-classic-ensemble-vienna-at-st-peter-s-church-t69684/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎼",
+     "label": "Popular classics",
+     "detail": "Vivaldi, Schubert, Beethoven, Haydn, Mozart and Bach: Eine kleine Nachtmusik and the Four Seasons are regulars."
+    },
+    {
+     "icon": "⛪",
+     "label": "Peterskirche",
+     "detail": "The baroque church just off the Graben, 3 minutes from St Stephen’s Cathedral."
+    },
+    {
+     "icon": "⏱️",
+     "label": "65 minutes",
+     "detail": "The shortest concert on this list, easy to fit before dinner."
+    },
+    {
+     "icon": "👕",
+     "label": "No shorts",
+     "detail": "Shorts aren’t allowed, and the church is cold: bring a jacket."
+    },
+    {
+     "icon": "🧾",
+     "label": "Programme included",
+     "detail": "The ticket includes a programme and the cloakroom."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before; reserve now and pay later."
+    }
+   ],
+   "pick": "You’re sightseeing in the old town and want an hour of live music without a trip across the city.",
+   "skip": "You want singers or a big orchestra: it’s a small chamber ensemble.",
+   "why": "<p><strong>Why it ranks #7:</strong> it is the easiest concert to fit into a city day, an hour in a beautiful baroque church in the very centre, and nearly 5,700 guests rate it 4.7.</p><p>Where it loses: the music is chamber-sized, and €39 for 65 minutes is more per minute than Karlskirche.</p>",
+   "questions": [
+    {
+     "q": "How long is it?",
+     "a": "65 minutes."
+    },
+    {
+     "q": "Is there a dress code?",
+     "a": "Shorts are not allowed."
+    },
+    {
+     "q": "Is it cold inside?",
+     "a": "It can be; bring a jacket."
+    },
+    {
+     "q": "Where is it?",
+     "a": "Peterskirche, just off the Graben in the 1st district."
+    },
+    {
+     "q": "What is played?",
+     "a": "Popular pieces by Vivaldi, Mozart, Schubert, Haydn, Beethoven and Bach."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "minoritenkirche",
+   "title": "Classical Concerts in the Minoritenkirche",
+   "kicker": "Cheapest church concert",
+   "operator": "Klangkultur Entertainment",
+   "summary": "Changing programmes, from baroque to Italian opera songs, in a 14th-century Gothic church",
+   "scores": {
+    "venue": 7,
+    "music": 6,
+    "value": 9,
+    "ratings": 8,
+    "ease": 8
+   },
+   "photos": [
+    {
+     "src": "/images/best-classical-concerts-vienna/minoritenkirche-gothic-facade.webp",
+     "alt": "Gothic facade and tower of the Minoritenkirche in Vienna",
+     "own": true
+    },
+    {
+     "src": "/images/best-classical-concerts-vienna/minoritenkirche-square.webp",
+     "alt": "Minoritenplatz square with the Minoritenkirche",
+     "own": true
+    },
+    {
+     "src": "/images/best-classical-concerts-vienna/balazs-selfie-minoritenkirche.webp",
+     "alt": "Balázs in front of the Minoritenkirche in Vienna",
+     "own": true
+    }
+   ],
+   "price": {
+    "from": 19,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-classical-concerts-in-the-minorite-church-ticket-t529857/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.7,
+     "count": 764,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-classical-concerts-in-the-minorite-church-ticket-t529857/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎶",
+     "label": "Changing programme",
+     "detail": "Each night is different: baroque evenings (Torelli, Handel, Bach, Vivaldi) or \"Trio Caruso\", three tenors singing Verdi, Puccini and Neapolitan songs."
+    },
+    {
+     "icon": "⛪",
+     "label": "Minoritenkirche",
+     "detail": "A Gothic church from the 1300s on Minoritenplatz, 5 minutes from the Hofburg. The entrance is under the arcade."
+    },
+    {
+     "icon": "🔥",
+     "label": "Heated church",
+     "detail": "Guests mention the church is heated, unlike most church concerts."
+    },
+    {
+     "icon": "⏱️",
+     "label": "70 minutes",
+     "detail": "Concerts at 20:00; doors open 30 minutes before."
+    },
+    {
+     "icon": "💺",
+     "label": "Unreserved seats",
+     "detail": "Staff seat you as you arrive, so come early for the front."
+    },
+    {
+     "icon": "🚸",
+     "label": "6+ only",
+     "detail": "Not suitable for children under 6. Wheelchair accessible."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before."
+    }
+   ],
+   "pick": "You want a cheap, warm church concert in the centre and like to pick by programme, especially the tenors’ nights.",
+   "skip": "You want the famous names: neither the venue nor the ensembles are as well known as Karlskirche or the Musikverein.",
+   "why": "<p><strong>Why it ranks #8:</strong> at €19 it’s the cheapest church concert in the centre, it is heated, and the 4.7 rating holds up across 764 reviews. Tenors’ evenings bring Italian opera into the programme.</p><p>Where it loses: what you hear depends on the night, so read the programme before you book.</p>",
+   "questions": [
+    {
+     "q": "Is it the same concert every night?",
+     "a": "No, the programme changes; check your date."
+    },
+    {
+     "q": "Is there opera?",
+     "a": "On the Trio Caruso nights three tenors sing Verdi, Puccini and Neapolitan songs."
+    },
+    {
+     "q": "Is the church heated?",
+     "a": "Guests say yes."
+    },
+    {
+     "q": "Are seats numbered?",
+     "a": "No, staff seat guests as they arrive."
+    },
+    {
+     "q": "Where is the entrance?",
+     "a": "Under the arcade of the church on Minoritenplatz."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "borse-ballet-opera",
+   "title": "Börse Palace Concert with Ballet and Opera",
+   "kicker": "Two start times a night",
+   "operator": "Wiener Residenzorchester",
+   "summary": "Mozart and Strauss with opera singers and ballet dancers, at 18:30 or 20:30",
+   "scores": {
+    "venue": 6,
+    "music": 8,
+    "value": 7,
+    "ratings": 8,
+    "ease": 8
+   },
+   "photos": [
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-view-parliament.webp",
+     "alt": "Austrian Parliament on the Ringstrasse seen from the upper deck",
+     "own": false
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-view-burgtheater-fiaker.webp",
+     "alt": "Burgtheater with a horse-drawn fiaker passing, seen from the bus",
+     "own": false
+    }
+   ],
+   "price": {
+    "from": 55,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-mozart-strauss-ticket-in-old-stock-exchange-palace-t16554/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.6,
+     "count": 1034,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-mozart-strauss-ticket-in-old-stock-exchange-palace-t16554/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎭",
+     "label": "Singers and ballet",
+     "detail": "Mozart and Strauss waltzes, overtures, arias and instrumental pieces with opera singers and ballet dancers."
+    },
+    {
+     "icon": "🕡",
+     "label": "18:30 or 20:30",
+     "detail": "Two concerts every day, the most flexible timing here."
+    },
+    {
+     "icon": "🏛️",
+     "label": "Check your venue",
+     "detail": "Usually the old stock exchange palace on the Ring; on some dates the Schubert Hall of the Konzerthaus. Check the venue on your ticket."
+    },
+    {
+     "icon": "⏱️",
+     "label": "About 75 minutes",
+     "detail": "Listed as 1.5 hours; the orchestra says the concert runs about 75 minutes without a break."
+    },
+    {
+     "icon": "💺",
+     "label": "Reserved seat",
+     "detail": "Reserved seating depending on category, with a printed programme and cloakroom."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before; reserve now and pay later."
+    }
+   ],
+   "pick": "You want singers and dancers but need an early (18:30) or late slot around dinner.",
+   "skip": "You’re set on a famous venue: the hall can change, and the show is shorter than listed.",
+   "why": "<p><strong>Why it ranks #9:</strong> it packs singers and ballet into 75 minutes, with two start times every day, and guests rate it 4.6.</p><p>Where it loses: the venue can switch to the Konzerthaus, and some guests felt short-changed by the length.</p>",
+   "questions": [
+    {
+     "q": "Is there ballet?",
+     "a": "Yes, ballet dancers perform with the orchestra."
+    },
+    {
+     "q": "Where is it?",
+     "a": "Usually the Börse palace on the Ring; on some dates the Konzerthaus Schubert Hall."
+    },
+    {
+     "q": "How long is it?",
+     "a": "About 75 minutes without a break."
+    },
+    {
+     "q": "What times?",
+     "a": "18:30 and 20:30 daily."
+    },
+    {
+     "q": "Are seats reserved?",
+     "a": "Yes, depending on the category."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "st-stephens",
+   "title": "Classical Concert at St. Stephen’s Cathedral",
+   "kicker": "Most iconic church",
+   "operator": "Kunst & Kultur ohne Grenzen",
+   "summary": "Mozart, Bach and Vivaldi, organ nights and Mozart’s Requiem in Vienna’s cathedral",
+   "scores": {
+    "venue": 9,
+    "music": 6,
+    "value": 7,
+    "ratings": 6,
+    "ease": 9
+   },
+   "photos": [
+    {
+     "src": "/images/best-classical-concerts-vienna/st-stephens-cathedral-stephansplatz.webp",
+     "alt": "St Stephen's Cathedral and Stephansplatz at sunset",
+     "own": true
+    },
+    {
+     "src": "/images/best-classical-concerts-vienna/st-stephens-cathedral-spire.webp",
+     "alt": "South tower of St Stephen's Cathedral in Vienna",
+     "own": true
+    },
+    {
+     "src": "/images/best-classical-concerts-vienna/balazs-selfie-st-stephens.webp",
+     "alt": "Balázs in front of St Stephen's Cathedral",
+     "own": true
+    }
+   ],
+   "price": {
+    "from": 15,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-classic-concert-at-st-stephen-s-cathedral-t384070/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.2,
+     "count": 5112,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-classic-concert-at-st-stephen-s-cathedral-t384070/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎼",
+     "label": "Several programmes",
+     "detail": "Classical or Christmas programmes with Mozart, Bach, Vivaldi and Beethoven, organ concerts, and Mozart’s Requiem on special dates."
+    },
+    {
+     "icon": "⛪",
+     "label": "St Stephen’s Cathedral",
+     "detail": "Inside the Gothic cathedral on Stephansplatz, in the middle of the old town."
+    },
+    {
+     "icon": "💺",
+     "label": "Fixed seats by category",
+     "detail": "Seats are assigned in your category; book early for better ones. Categories 3 and 4 can’t see the performers."
+    },
+    {
+     "icon": "⏱️",
+     "label": "1 to 1.5 hours",
+     "detail": "Depends on the programme. Entry 30 minutes before."
+    },
+    {
+     "icon": "🔈",
+     "label": "Sit forward",
+     "detail": "Guests say the sound is weak at the back; choose category 1 or 2."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before; reserve now and pay later."
+    }
+   ],
+   "pick": "You want to hear music inside Vienna’s most famous church, ideally Mozart’s Requiem on one of its dates.",
+   "skip": "You’d book the cheapest seats: in categories 3 and 4 you don’t see the musicians and hear less.",
+   "why": "<p><strong>Why it ranks #10:</strong> the setting is the best known in Vienna and prices start at €15, with the Requiem and Advent concerts as special nights.</p><p>Where it loses: 4.2 is the lowest rating here, mostly because the cheap seats see and hear little.</p>",
+   "questions": [
+    {
+     "q": "Can I see the musicians?",
+     "a": "From categories 1 and 2. Categories 3 and 4 have no view."
+    },
+    {
+     "q": "Is Mozart’s Requiem played?",
+     "a": "On selected dates; check the programme options."
+    },
+    {
+     "q": "How long is it?",
+     "a": "1 to 1.5 hours."
+    },
+    {
+     "q": "When should I arrive?",
+     "a": "Entry starts 30 minutes before."
+    },
+    {
+     "q": "Is it accessible?",
+     "a": "Listed as wheelchair accessible."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "mozarthaus",
+   "title": "Classical Concert at Mozarthaus with Museum Entry",
+   "kicker": "Best for Mozart fans",
+   "operator": "Wiener Ensemble",
+   "summary": "A candlelit trio in Mozart’s Vienna home, with entry to the Mozarthaus museum",
+   "scores": {
+    "venue": 7,
+    "music": 5,
+    "value": 7,
+    "ratings": 8,
+    "ease": 8
+   },
+   "photos": [
+    {
+     "src": "/images/vienna-state-opera/st-stephens-cathedral-sunset.webp",
+     "alt": "St Stephen's Cathedral in Vienna lit by the evening sun",
+     "own": true
+    },
+    {
+     "src": "/images/best-classical-concerts-vienna/balazs-selfie-st-stephens.webp",
+     "alt": "Balázs in front of St Stephen's Cathedral",
+     "own": true
+    }
+   ],
+   "price": {
+    "from": 59,
+    "currency": "EUR",
+    "unit": "adult"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-classical-concerts-by-wiener-ensemble-t445630/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.8,
+     "count": 428,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-classical-concerts-by-wiener-ensemble-t445630/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🏠",
+     "label": "Museum entry included",
+     "detail": "Visit Mozarthaus Vienna, the flat where Mozart lived from 1784 to 1787, before the concert (arrive before 16:50)."
+    },
+    {
+     "icon": "🕯️",
+     "label": "Candlelit trio",
+     "detail": "A trio plays Mozart, Beethoven, Schubert and Strauss by candlelight."
+    },
+    {
+     "icon": "⏱️",
+     "label": "70 minutes",
+     "detail": "The concert starts at 18:30."
+    },
+    {
+     "icon": "📍",
+     "label": "Domgasse 5",
+     "detail": "Two minutes behind St Stephen’s Cathedral."
+    },
+    {
+     "icon": "♿",
+     "label": "Lift",
+     "detail": "Wheelchair accessible with a lift."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before."
+    }
+   ],
+   "pick": "You’re a Mozart fan and want his home and his music in one afternoon-into-evening.",
+   "skip": "You want a big sound: it’s a trio, and guests find the museum displays dry.",
+   "why": "<p><strong>Why it ranks #11:</strong> the only ticket that adds a museum, Mozart’s own Vienna flat, and guests rate the concert 4.8.</p><p>Where it loses: a trio is the smallest line-up on this list, and €59 is a lot for 70 minutes if you don’t care for the museum.</p>",
+   "questions": [
+    {
+     "q": "Is the museum included?",
+     "a": "Yes, entry to Mozarthaus Vienna; arrive before 16:50."
+    },
+    {
+     "q": "Who plays?",
+     "a": "A trio of the Wiener Ensemble."
+    },
+    {
+     "q": "What time?",
+     "a": "18:30."
+    },
+    {
+     "q": "Where is it?",
+     "a": "Domgasse 5, behind St Stephen’s Cathedral."
+    },
+    {
+     "q": "Is it accessible?",
+     "a": "Yes, there is a lift."
+    }
+   ],
+   "tested": false
+  }
+ ]
+}

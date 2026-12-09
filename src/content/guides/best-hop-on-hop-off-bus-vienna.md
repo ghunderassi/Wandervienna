@@ -10,6 +10,9 @@ heroAlt: Vienna Sightseeing hop-on hop-off bus at the State Opera stop
 author: Lucija Kranjec
 cards: best-hop-on-hop-off-bus-vienna
 related:
+  - title: Vienna State Opera Tour, Tickets & Standing Room
+    href: /vienna-state-opera-tour
+    image: /images/vienna-state-opera/auditorium-boxes-stage.webp
   - title: 'Vienna Christmas Markets 2026: Dates, Prices & Tours'
     href: /vienna-christmas-markets
     image: /images/vienna-christmas-markets/rathausplatz-christmas-market-crowd-tree-night.webp
@@ -186,7 +189,7 @@ Big Bus promises a bus every 20 to 30 minutes on each route. **I tested it: I ho
 
 <figure><img src="/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-front-schonbrunn.webp" alt="View from the front of the upper deck arriving at Schönbrunn Palace"><figcaption>Arriving at Schönbrunn from the front row upstairs.</figcaption></figure>
 
-Both companies start at the State Opera and share the Ringstrasse sights: Hofburg, Parliament, Burgtheater, City Hall and Votivkirche. The difference is what comes after.
+Both companies start at the [State Opera](/vienna-state-opera-tour) and share the Ringstrasse sights: Hofburg, Parliament, Burgtheater, City Hall and Votivkirche. The difference is what comes after.
 
 - **Big Bus Red (City) route:** the Ring, then the Prater and the Giant Ferris Wheel, Danube Island and the Donau City skyline.
 - **Big Bus Blue (Palace) route:** Belvedere, Hundertwasserhaus and Schönbrunn.

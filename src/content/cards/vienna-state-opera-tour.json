@@ -1,0 +1,238 @@
+{
+ "heading": "Book a guided visit: the State Opera on GetYourGuide and Viator",
+ "photoWaiver": "single recommended product on a visitor guide; owner's own State Opera photos used, product gallery photos not reachable from the build environment (2026-12-08)",
+ "checked": "2026-12-08",
+ "cards": [
+  {
+   "id": "vienna-pass",
+   "title": "Vienna PASS with the State Opera Guided Tour",
+   "kicker": "Best on GetYourGuide: Opera tour + 85 sights",
+   "operator": "Vienna Pass",
+   "summary": "A digital city pass that covers one free State Opera guided tour plus Schönbrunn, Belvedere, museums and hop-on hop-off buses",
+   "photos": [
+    {
+     "src": "/images/vienna-state-opera/grand-staircase.webp",
+     "alt": "Grand staircase of the Vienna State Opera with marble statues and chandeliers",
+     "own": true
+    },
+    {
+     "src": "/images/vienna-state-opera/auditorium-chandelier-stalls.webp",
+     "alt": "Vienna State Opera auditorium with the chandelier ring, boxes and the stage set",
+     "own": true
+    },
+    {
+     "src": "/images/vienna-state-opera/tour-group-stalls-standing-room.webp",
+     "alt": "Tour group in the stalls of the Vienna State Opera",
+     "own": true
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-side-staatsoper.webp",
+     "alt": "Yellow and green Vienna Sightseeing hop-on hop-off bus beside the Vienna State Opera",
+     "own": false
+    },
+    {
+     "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gardens-hop-off.webp",
+     "alt": "Schönbrunn Palace and its flower gardens",
+     "own": false
+    }
+   ],
+   "price": {
+    "from": 109,
+    "currency": "EUR",
+    "unit": "adult, 1 day"
+   },
+   "book": {
+    "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-t50028/"
+   },
+   "ratings": [
+    {
+     "site": "GetYourGuide",
+     "score": 4.4,
+     "count": 3258,
+     "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-t50028/"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎭",
+     "label": "Opera tour included",
+     "detail": "One standard guided tour of the State Opera (normally €18) is free with the pass. Redemption steps come with your pass; tour places are limited, so plan the date early."
+    },
+    {
+     "icon": "🏰",
+     "label": "85+ attractions",
+     "detail": "Schönbrunn Palace, Belvedere, Albertina, the Kunsthistorisches Museum and more than 50 others, free entry once each."
+    },
+    {
+     "icon": "🚌",
+     "label": "Hop-on hop-off bus",
+     "detail": "Unlimited rides on up to 4 hop-on hop-off routes with up to 50 stops. The buses start at the State Opera."
+    },
+    {
+     "icon": "📅",
+     "label": "1, 2, 3 or 6 days",
+     "detail": "Valid for consecutive days from the first use; from €109 for one day."
+    },
+    {
+     "icon": "📱",
+     "label": "Digital, no app",
+     "detail": "The pass activates when you first use it. Show it on your phone, no card or app needed. Schönbrunn needs a timeslot booked online with your voucher."
+    },
+    {
+     "icon": "🧒",
+     "label": "Under 6 free",
+     "detail": "Children under 6 enter the included sights free with an adult who has a pass."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before for a full refund."
+    }
+   ],
+   "pick": "You'll do the Opera tour and at least two big sights (Schönbrunn, Belvedere, a museum) in the same days, and want the bus between them.",
+   "skip": "You only want the Opera: buy the €18 tour from the house and keep the €91 difference.",
+   "why": "<p><strong>Why it's the GetYourGuide pick:</strong> it is the only ticket on GetYourGuide that gets you on the State Opera guided tour, and it bundles the tour with the sights most first-time visitors book anyway. Over 3,200 guests rate it 4.4, and the hop-on hop-off bus starts right at the Opera.</p><p>Where it loses: it only pays off if you visit several sights a day, and some guests found the Schönbrunn timeslots busy.</p>",
+   "questions": [
+    {
+     "q": "Is the State Opera tour really included?",
+     "a": "Yes, one standard guided tour of the State Opera is free with the Vienna PASS."
+    },
+    {
+     "q": "Do I need to book the Opera tour?",
+     "a": "Tours have limited places. Follow the redemption steps that come with your pass and fix your tour date early."
+    },
+    {
+     "q": "How much do I save?",
+     "a": "The Opera tour alone is €18, Schönbrunn and the Belvedere cost more on top. With 3 or more sights in a day, the pass usually comes out ahead."
+    },
+    {
+     "q": "Is the hop-on hop-off bus included?",
+     "a": "Yes, unlimited rides on up to 4 routes."
+    },
+    {
+     "q": "When does it start?",
+     "a": "On first use, for 1, 2, 3 or 6 consecutive days."
+    }
+   ],
+   "tested": false
+  },
+  {
+   "id": "private-music-tour",
+   "title": "Private Vienna Music Tour with State Opera Visit",
+   "kicker": "Best with a private guide",
+   "operator": "Vienna Bespoke",
+   "summary": "Your own state-certified guide: 45 minutes inside the State Opera, then a music walk to Beethoven's and Mozart's Vienna",
+   "photos": [
+    {
+     "src": "/images/vienna-state-opera/grand-staircase.webp",
+     "alt": "Grand staircase of the Vienna State Opera with marble statues and chandeliers",
+     "own": true
+    },
+    {
+     "src": "/images/vienna-state-opera/auditorium-boxes-stage.webp",
+     "alt": "Red and gold boxes of the Vienna State Opera auditorium next to the stage",
+     "own": true
+    },
+    {
+     "src": "/images/vienna-state-opera/grand-staircase-statues-ceiling.webp",
+     "alt": "Painted ceiling and statues above the State Opera grand staircase",
+     "own": true
+    },
+    {
+     "src": "/images/vienna-state-opera/neue-burg-heldenplatz.webp",
+     "alt": "Neue Burg wing of the Hofburg on Heldenplatz in Vienna",
+     "own": true
+    },
+    {
+     "src": "/images/vienna-state-opera/st-stephens-cathedral-sunset.webp",
+     "alt": "St Stephen's Cathedral in Vienna lit by the evening sun",
+     "own": true
+    }
+   ],
+   "price": {
+    "from": 277,
+    "currency": "USD",
+    "unit": "per group (up to 15)"
+   },
+   "book": {
+    "url": "https://www.viator.com/tours/Vienna/Private-Vienna-Music-Tour/d454-185959P7"
+   },
+   "ratings": [
+    {
+     "site": "Viator",
+     "score": 5.0,
+     "count": 25,
+     "url": "https://www.viator.com/tours/Vienna/Private-Vienna-Music-Tour/d454-185959P7"
+    }
+   ],
+   "pills": [
+    {
+     "icon": "🎭",
+     "label": "45 min inside the Opera",
+     "detail": "The tour starts with about 45 minutes at the State Opera with fast-track entry. The opera's own admission fee is not included, so add the house tour price per person (€18 for adults in 2026)."
+    },
+    {
+     "icon": "🎼",
+     "label": "Music walk",
+     "detail": "After the Opera you walk past Palais Lobkowitz (where Beethoven's Eroica premiered), the Hofburg chapel of the Vienna Boys Choir, the Mozart memorial in the Burggarten, the Volksgarten, Beethoven's Pasqualatihaus and St Stephen's Cathedral."
+    },
+    {
+     "icon": "⏱️",
+     "label": "2.5 hours",
+     "detail": "Start time is arranged with the guide, any day between 9:00 and 16:00. Ends at Stephansplatz."
+    },
+    {
+     "icon": "👥",
+     "label": "Private, up to 15",
+     "detail": "One price for the whole group, so it gets cheap per head for families and friends. Guests have booked it as groups of 4 to 8, kids and teens included."
+    },
+    {
+     "icon": "🏨",
+     "label": "Hotel pickup in the centre",
+     "detail": "If your hotel is in the inner city, the guide can pick you up there. Otherwise you meet by the fountain on the right side of the Opera, Opernring 2."
+    },
+    {
+     "icon": "🗣️",
+     "label": "English",
+     "detail": "English plus one more language, with a state-certified Austrian guide."
+    },
+    {
+     "icon": "♿",
+     "label": "Wheelchair accessible",
+     "detail": "Listed as wheelchair and stroller accessible."
+    },
+    {
+     "icon": "↩️",
+     "label": "Free cancellation",
+     "detail": "Cancel up to 24 hours before for a full refund. You can reserve now and pay later."
+    }
+   ],
+   "pick": "You're a family or a small group who wants one guide to themselves, inside the Opera and around the composers' Vienna, at a time that suits you.",
+   "skip": "You're travelling solo or as a couple on a budget: the house's own 40-minute tour costs €18 a head and shows you the same rooms.",
+   "why": "<p><strong>Why it's the one to book:</strong> it is the only bookable guided tour of the State Opera with strong reviews right now. All 25 reviews are 5 stars, and guests keep naming the same guide for how much she knows about the house and the composers. You choose the start time, the guide can collect you from a central hotel, and the walk afterwards links the Opera to the places Beethoven, Mozart and Strauss lived and played.</p><p>Where it loses: the Opera admission is extra, and for two people the group price works out at over €100 each. Groups of 6 or more get the best value.</p>",
+   "questions": [
+    {
+     "q": "Is the State Opera ticket included?",
+     "a": "No. Fast-track entry is arranged, but you pay the Opera's admission on top (€18 for adults, €14 for under-27s, seniors and children in 2026)."
+    },
+    {
+     "q": "Do you see the auditorium?",
+     "a": "Yes, the visit covers the public areas of the house, which on the standard route means the foyer, grand staircase, state rooms and the auditorium."
+    },
+    {
+     "q": "Can we start at any time?",
+     "a": "You arrange the start time with the guide, any day between 9:00 and 16:00."
+    },
+    {
+     "q": "Is it good for kids?",
+     "a": "Families with children and teens rate it highly; the guide adapts the stories to the group."
+    },
+    {
+     "q": "Where does it end?",
+     "a": "At Stephansplatz in front of St Stephen's Cathedral, in the middle of the old town."
+    }
+   ],
+   "tested": false
+  }
+ ]
+}

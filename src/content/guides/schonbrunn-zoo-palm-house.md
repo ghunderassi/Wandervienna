@@ -117,7 +117,7 @@ The Desert House stands next to the Palm House and belongs to the zoo. Inside ar
 - **Zoo, Palm House, palace and more sights on one ticket:** [Vienna PASS](#vienna-pass).
 - **A December evening:** [Christmas bus tour and Imperial Lights](#christmas-lights-bus), or for couples the [lights and concert](#lights-concert).
 - **Staying a few days on a budget:** [Vienna City Card](#vienna-city-card).
-- **Zoo prepaid with free cancellation:** [zoo ticket](#zoo-ticket-viator).
+- **Zoo only, paid before the trip:** [zoo ticket](#zoo-ticket).
 
 ## How I scored them
 

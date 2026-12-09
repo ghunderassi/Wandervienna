@@ -666,11 +666,11 @@
       "tested": false
     },
     {
-      "id": "zoo-ticket-viator",
+      "id": "zoo-ticket",
       "title": "Schönbrunn Zoo Skip-the-Line Admission Ticket",
       "kicker": "Zoo ticket booked ahead",
-      "operator": "Vivatrek",
-      "summary": "Prepaid zoo entry with free cancellation, from $42",
+      "operator": "Tiergarten Schönbrunn",
+      "summary": "Prepaid skip-the-line zoo entry, booked before the trip",
       "scores": {
         "value": 4,
         "sights": 6,
@@ -691,53 +691,53 @@
         }
       ],
       "price": {
-        "from": 42.19,
-        "currency": "USD",
-        "unit": "person"
+        "from": 30,
+        "currency": "EUR",
+        "unit": "adult"
       },
       "book": {
-        "url": "https://www.viator.com/tours/Vienna/Vienna-Schonbrunn-Zoo-Skip-the-Line-Admission-Ticket/d454-5497382P145"
+        "url": "https://www.getyourguide.com/vienna-l7/schonbrunn-zoo-tickets-vienna-t7525/"
       },
       "ratings": [],
       "pills": [
         {
           "icon": "🐼",
           "label": "Zoo entry",
-          "detail": "Admission to Schönbrunn Zoo with access to the standard visitor areas and animal houses."
+          "detail": "Skip-the-line admission to Schönbrunn Zoo: around 500 species on 17 hectares, including the giant pandas, the Polarium and the Tyrolean farm."
         },
         {
-          "icon": "📱",
-          "label": "Mobile ticket",
-          "detail": "Confirmation on booking; show the ticket on your phone."
+          "icon": "🐼",
+          "label": "Giant pandas",
+          "detail": "Lan Yun and He Feng, who arrived in April 2025, are in the renovated panda house next to the Emperor's Pavilion."
         },
         {
           "icon": "🕘",
-          "label": "9:00 to 16:30",
-          "detail": "Valid days follow the zoo hours, 9:00 to 16:30 in winter."
+          "label": "9:00 to 16:30 in winter",
+          "detail": "From October to January the zoo opens 9:00 to 16:30, with last entry at 16:00. From April to September it stays open until 18:30."
         },
         {
-          "icon": "♿",
-          "label": "Accessible",
-          "detail": "Wheelchair and stroller accessible; service animals allowed."
+          "icon": "🚇",
+          "label": "U4 Hietzing",
+          "detail": "The main entrance at Hietzinger Tor is a short walk from Hietzing station, past the Palm House and the Desert House."
         },
         {
           "icon": "🧒",
-          "label": "Kids rates",
-          "detail": "Discounted rates for children."
+          "label": "Under 6 free",
+          "detail": "Children under 6 enter free; ages 6 to 18 pay the child rate, with photo ID."
         },
         {
-          "icon": "↩️",
-          "label": "Free cancellation",
-          "detail": "Cancel up to 24 hours ahead for a full refund, or reserve now and pay later."
+          "icon": "🏜️",
+          "label": "Desert House extra",
+          "detail": "The Desert House next to the Palm House belongs to the zoo but needs its own ticket (€9), or the €33.50 zoo and Desert House combination at the gate."
         }
       ],
       "pick": "You want the zoo paid and settled before the trip, with the option to cancel if the weather turns.",
-      "skip": "You are fine buying at the gate: the official day ticket is €30 and the zoo, Palm House and Desert House combined ticket is €38.",
-      "why": "<p>The only zoo-only ticket from our partners. It costs more than the gate price, so it is worth it only for the prepaid, cancel-anytime convenience.</p>",
+      "skip": "You are fine buying at the gate, or you want the Palm House too: the zoo, Palm House and Desert House combined ticket is €38.",
+      "why": "<p>The zoo-only ticket, paid before you travel so you walk straight in. If you also want the Palm House, the €38 combined ticket at the gate or the <a href=\"#vienna-pass\">Vienna PASS</a> is the better deal.</p>",
       "questions": [
         {
-          "q": "Is it cheaper than the gate?",
-          "a": "No. The adult gate price is €30."
+          "q": "How much is it?",
+          "a": "The adult day ticket is €30 at the gate; check the live price for your date."
         },
         {
           "q": "Does it include the Palm House?",
@@ -752,8 +752,8 @@
           "a": "The main entrance at Hietzinger Tor is closest to the Palm House and the U4 at Hietzing."
         },
         {
-          "q": "Can I cancel?",
-          "a": "Yes, free up to 24 hours before."
+          "q": "Are children free?",
+          "a": "Under 6 go free; ages 6 to 18 pay the child rate."
         }
       ],
       "tested": false

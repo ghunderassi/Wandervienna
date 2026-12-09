@@ -1,0 +1,762 @@
+{
+  "heading": "The ranking: 7 ways to book your Schönbrunn zoo and Palm House day",
+  "photoWaiver": "owner Palm House photos in use; zoo photos from the owner to follow (2026-12-08)",
+  "checked": "2026-12-08",
+  "criteria": [
+    {
+      "key": "value",
+      "label": "Value for money",
+      "weight": 25,
+      "explain": "Price set against what you get, compared with buying the same entries at the gate."
+    },
+    {
+      "key": "sights",
+      "label": "Schönbrunn covered",
+      "weight": 25,
+      "explain": "How much of the palace, gardens, zoo, Palm House and Desert House it covers or connects."
+    },
+    {
+      "key": "ease",
+      "label": "Ease & flexibility",
+      "weight": 15,
+      "explain": "Free cancellation, no fixed slot, getting between the sights."
+    },
+    {
+      "key": "winter",
+      "label": "Winter fit",
+      "weight": 15,
+      "explain": "How well it works in the cold months and Advent, when most visitors read this."
+    },
+    {
+      "key": "ratings",
+      "label": "Traveller ratings",
+      "weight": 20,
+      "explain": "Average rating and number of reviews on the exact product. Under 50 reviews caps the score at 7; no reviews scores 3."
+    }
+  ],
+  "cards": [
+    {
+      "id": "palace-gardens-tour",
+      "title": "Schönbrunn Palace and Gardens Skip-the-Line Tour",
+      "kicker": "Best overall",
+      "operator": "Rosotravel",
+      "summary": "Guided palace and gardens tour from €14, before the zoo and Palm House",
+      "scores": {
+        "value": 10,
+        "sights": 6,
+        "ease": 8,
+        "winter": 8,
+        "ratings": 10
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Schönbrunn Palace seen through the main gate",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Fountain and flowerbeds in the Schönbrunn Palace gardens",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-flowerbeds.webp",
+          "alt": "Formal flowerbeds in front of Schönbrunn Palace",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 14,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/wien-skip-the-line-tour-durch-schloss-und-garten-von-schonbrunn-t471518/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 8364,
+          "url": "https://www.getyourguide.com/vienna-l7/wien-skip-the-line-tour-durch-schloss-und-garten-von-schonbrunn-t471518/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🏰",
+          "label": "22 palace rooms",
+          "detail": "The 2.5-hour option includes skip-the-line entry and a guided walk through 22 highlight rooms of the palace."
+        },
+        {
+          "icon": "🌳",
+          "label": "Gardens included",
+          "detail": "Both options include the courtyards and the palace gardens with your guide. A 1-hour gardens-only option skips the palace interior."
+        },
+        {
+          "icon": "⏱️",
+          "label": "1 to 2.5 hours",
+          "detail": "Pick the 1-hour gardens tour or the 2.5-hour palace and gardens tour. Either leaves the afternoon free for the zoo and the Palm House."
+        },
+        {
+          "icon": "🗣️",
+          "label": "5 languages",
+          "detail": "Live guide in English, German, Spanish, French or Italian. Headsets inside the palace for groups of 10 or more."
+        },
+        {
+          "icon": "📍",
+          "label": "At Schönbrunn",
+          "detail": "Meets at Schönbrunn Palace; the exact point depends on the option you book and is on your voucher."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Skip-the-line",
+          "detail": "Your palace entry is booked for you, so you do not queue for a time slot at the ticket office."
+        },
+        {
+          "icon": "↩️",
+          "label": "Free cancellation",
+          "detail": "Cancel up to 24 hours ahead for a full refund, or reserve now and pay later."
+        }
+      ],
+      "pick": "You want the palace on the same day as the zoo and the Palm House and would rather have a guide explain the rooms than read an audio script.",
+      "skip": "You only care about the animals and the glasshouses; then skip the palace and buy the zoo and Palm House combined ticket at the gate.",
+      "why": "<p><strong>Why it ranks #1:</strong> it is the cheapest way here to add the palace to your Schönbrunn day, it comes with a live guide, and it has by far the most reviews in this list (4.8 from more than 8,000). Do it in the morning, then walk 15 minutes through the park to the zoo and the Palm House.</p>",
+      "questions": [
+        {
+          "q": "Does it include the zoo or the Palm House?",
+          "a": "No. It covers the palace and gardens. Buy the zoo, Palm House and Desert House combined ticket at the gate, €38 for adults."
+        },
+        {
+          "q": "How long is the tour?",
+          "a": "About 2.5 hours with the palace rooms, or 1 hour for the gardens only."
+        },
+        {
+          "q": "Is the palace tour guided?",
+          "a": "Yes, by a licensed guide speaking your chosen language."
+        },
+        {
+          "q": "How far is the zoo from the palace?",
+          "a": "About a 15-minute walk through the park, uphill towards the Gloriette side."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "vienna-pass",
+      "title": "Vienna PASS: 85+ Attractions incl. Schönbrunn Zoo & Palm House",
+      "kicker": "Best for big sightseeing days",
+      "operator": "Vienna PASS",
+      "summary": "Zoo, Palm House, palace, Gloriette and maze plus hop-on hop-off buses from €109",
+      "scores": {
+        "value": 6,
+        "sights": 9,
+        "ease": 8,
+        "winter": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-schonbrunn-palace.webp",
+          "alt": "Schönbrunn Palace seen from the upper deck of a sightseeing bus",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-stop-staatsoper.webp",
+          "alt": "Hop-on hop-off bus stop by the Vienna State Opera",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 109,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 3258,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-pass-all-of-vienna-on-one-card-t50028/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🐼",
+          "label": "Zoo + Palm House",
+          "detail": "Schönbrunn Zoo (normally €30) and the Palm House (normally €9) are both included. At the Palm House, show the pass at the ticket desk for a standard ticket."
+        },
+        {
+          "icon": "🏰",
+          "label": "Palace included",
+          "detail": "Schönbrunn Palace is included; book your palace time slot online first."
+        },
+        {
+          "icon": "🌳",
+          "label": "Gloriette & maze",
+          "detail": "Gloriette, maze, Privy Garden and Orangery Garden come with fast-track entry."
+        },
+        {
+          "icon": "🚌",
+          "label": "Hop-on hop-off",
+          "detail": "Unlimited rides on up to 4 bus routes, which include a Schönbrunn stop."
+        },
+        {
+          "icon": "🎡",
+          "label": "85+ attractions",
+          "detail": "Also the Giant Ferris Wheel, Belvedere, Kunsthistorisches Museum, Albertina, Hofburg and more, each once."
+        },
+        {
+          "icon": "📱",
+          "label": "Digital pass",
+          "detail": "Starts on first use, shown on your phone. Service centre at Opernring 3 to 5, daily 9:00 to 18:00."
+        },
+        {
+          "icon": "👶",
+          "label": "Kids under 6 free",
+          "detail": "Children under 6 go free with an adult pass holder; ages 6 to 18 need the junior pass."
+        }
+      ],
+      "pick": "You will do the zoo and the palace plus two or three other paid sights in the same days, and want the bus between them.",
+      "skip": "Your plan is the zoo and the Palm House only; the €38 combined ticket at the gate is cheaper, and it adds the Desert House.",
+      "why": "<p>The only option here that pays for the zoo, the Palm House and the palace in one go, and it adds the buses that get you out to Schönbrunn. Those three alone come to about €67 at the gate, so the €109 pass pays off once you add a second big sight such as the Giant Ferris Wheel or the Belvedere.</p>",
+      "questions": [
+        {
+          "q": "Is the Palm House included?",
+          "a": "Yes. Show the pass at the Palm House ticket desk and you get a standard entry ticket."
+        },
+        {
+          "q": "Is Schönbrunn Zoo included?",
+          "a": "Yes, one visit."
+        },
+        {
+          "q": "Do I need to book the palace?",
+          "a": "Yes, book a time slot online for Schönbrunn Palace before you go."
+        },
+        {
+          "q": "When does it start?",
+          "a": "On first use, not on the day you buy it."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "panorama-train",
+      "title": "Schönbrunn Panorama Train (Christmas Express in winter)",
+      "kicker": "Best for kids & cold days",
+      "operator": "Vienna Sightseeing",
+      "summary": "€9 day pass on the little train linking the palace, Hietzinger Tor and the zoo",
+      "scores": {
+        "value": 8,
+        "sights": 6,
+        "ease": 9,
+        "winter": 9,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/schonbrunn-zoo-palm-house/palm-house-schonbrunn-exterior-winter.webp",
+          "alt": "The Great Palm House at Schönbrunn on a sunny winter day",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gardens-hop-off.webp",
+          "alt": "Schönbrunn Palace and its gardens",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 9,
+        "currency": "EUR",
+        "unit": "person"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/wien-panorama-zug-tickets-fur-die-erkundung-von-schloss-schonbrunn-t178766/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 1602,
+          "url": "https://www.getyourguide.com/vienna-l7/wien-panorama-zug-tickets-fur-die-erkundung-von-schloss-schonbrunn-t178766/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚂",
+          "label": "Hop on, hop off",
+          "detail": "A day pass: ride as often as you like on the day you use it."
+        },
+        {
+          "icon": "🎄",
+          "label": "Christmas Express",
+          "detail": "From 6 November 2026 to 6 January 2027 the train runs as the Christmas Express between the palace (by the Christmas market), the Carriage Museum, Hietzinger Tor and the zoo main entrance."
+        },
+        {
+          "icon": "🌴",
+          "label": "Stops at the Palm House",
+          "detail": "Hietzinger Tor is the gate next to the Palm House and the Desert House, so the train saves you the walk from the palace."
+        },
+        {
+          "icon": "🎧",
+          "label": "Audio guide",
+          "detail": "Commentary in English, German, French, Italian, Spanish, Polish, Hebrew and Chinese."
+        },
+        {
+          "icon": "🕙",
+          "label": "Daily 10:00 to 16:00",
+          "detail": "The listing gives daily rides between 10:00 and 16:00. The rest of the year the Panoramabahn runs a longer loop through the park."
+        },
+        {
+          "icon": "👶",
+          "label": "Strollers welcome",
+          "detail": "Strollers are allowed on board. Pets are not, except assistance dogs."
+        },
+        {
+          "icon": "↩️",
+          "label": "Free cancellation",
+          "detail": "Cancel up to 24 hours ahead for a full refund."
+        }
+      ],
+      "pick": "You are visiting with small children or older relatives in winter and want the palace, the Palm House and the zoo without walking the whole park twice.",
+      "skip": "You are happy to walk; the park is free and the Palm House is only about 10 minutes on foot from the palace.",
+      "why": "<p>For €9 the train joins the three things most people want at Schönbrunn: the palace and its Christmas market, the Palm House at Hietzinger Tor and the zoo entrance. On a cold December afternoon that is worth more than it sounds.</p>",
+      "questions": [
+        {
+          "q": "Does the ticket include zoo entry?",
+          "a": "No, only the train. Zoo and Palm House tickets are bought at their own gates."
+        },
+        {
+          "q": "Does it stop at the Palm House?",
+          "a": "In winter it stops at Hietzinger Tor, the gate right next to the Palm House and the Desert House."
+        },
+        {
+          "q": "Is it the same train all year?",
+          "a": "From 6 November to 6 January it runs as the shorter Christmas Express; the rest of the year as the Panoramabahn loop."
+        },
+        {
+          "q": "Can I take a stroller?",
+          "a": "Yes, strollers are allowed."
+        },
+        {
+          "q": "How long is the ticket valid?",
+          "a": "One full day from your first ride."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "christmas-lights-bus",
+      "title": "Christmas Bus Tour & Imperial Lights at Schönbrunn",
+      "kicker": "Best December evening",
+      "operator": "Big Bus Vienna",
+      "summary": "Evening bus past the lit Ring, Schönbrunn Christmas market and Imperial Lights, €49",
+      "scores": {
+        "value": 7,
+        "sights": 5,
+        "ease": 8,
+        "winter": 10,
+        "ratings": 7
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Schönbrunn Palace gate where the Christmas market is held",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp",
+          "alt": "Upper deck of a Big Bus with a glass roof",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 49,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/wien-weihnachtsabend-tour-mit-den-lichtern-von-schloss-schonbrunn-t1142875/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.2,
+          "count": 192,
+          "url": "https://www.getyourguide.com/vienna-l7/wien-weihnachtsabend-tour-mit-den-lichtern-von-schloss-schonbrunn-t1142875/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "✨",
+          "label": "Imperial Lights entry",
+          "detail": "Entry to Imperial Lights, the light trail in the palace gardens including the Crown Prince Garden, is included."
+        },
+        {
+          "icon": "🎄",
+          "label": "Guided market visit",
+          "detail": "Your guide shows you round the Christmas market in front of the palace."
+        },
+        {
+          "icon": "🚌",
+          "label": "Lit-up Ring by bus",
+          "detail": "About 60 to 70 minutes on a double-decker past the illuminated Ringstrasse sights."
+        },
+        {
+          "icon": "🚐",
+          "label": "Hotel pickup + shuttle",
+          "detail": "Hotel pickup and return are included, and a shuttle takes you back to the centre at 19:30."
+        },
+        {
+          "icon": "📅",
+          "label": "6 Nov to 3 Jan",
+          "detail": "Runs daily in the 2026 season, from 6 November 2026 to 3 January 2027."
+        },
+        {
+          "icon": "📍",
+          "label": "Albertina, 16:15",
+          "detail": "Meet at Big Bus stop 1 opposite Albertinaplatz 1 by 16:15; the bus leaves at 16:30."
+        },
+        {
+          "icon": "🎧",
+          "label": "Guide + audio",
+          "detail": "English-speaking guide, plus an audio guide in 9 languages on the bus."
+        }
+      ],
+      "pick": "You are in Vienna between November and early January and want the palace Christmas market and the light trail in one easy evening, with transport sorted.",
+      "skip": "You want time inside the zoo or the Palm House; both close around 16:30 to 17:00, before this tour reaches Schönbrunn.",
+      "why": "<p>Best paired with a daytime zoo and Palm House visit on another day. For €49 you get the Ring lit up, the market with a guide, the Imperial Lights entry and the ride back, which is hard to match on your own after dark.</p>",
+      "questions": [
+        {
+          "q": "Is the Imperial Lights ticket included?",
+          "a": "Yes."
+        },
+        {
+          "q": "Does it include zoo entry?",
+          "a": "No, the zoo is closed by the time the tour reaches Schönbrunn."
+        },
+        {
+          "q": "Where does it start?",
+          "a": "Big Bus stop 1 opposite Albertinaplatz 1. Be there by 16:15."
+        },
+        {
+          "q": "How do I get back?",
+          "a": "A shuttle returns to the city centre at 19:30."
+        },
+        {
+          "q": "What should I wear?",
+          "a": "Warm layers: most of the evening is outdoors."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "lights-concert",
+      "title": "Imperial Lights Garden + Classical Concert at Schönbrunn",
+      "kicker": "Best for couples",
+      "operator": "Palace Concerts Schoenbrunn",
+      "summary": "Light trail entry plus an evening concert in the Orangery, from €84",
+      "scores": {
+        "value": 6,
+        "sights": 5,
+        "ease": 6,
+        "winter": 10,
+        "ratings": 6
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Schönbrunn Palace gardens with a fountain",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-palace-gate.webp",
+          "alt": "Schönbrunn Palace main gate",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 84,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/wien-weihnachtsmarkt-schonbrunn-und-klassisches-konzert-t1551643/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.8,
+          "count": 17,
+          "url": "https://www.getyourguide.com/vienna-l7/wien-weihnachtsmarkt-schonbrunn-und-klassisches-konzert-t1551643/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "✨",
+          "label": "Light garden entry",
+          "detail": "Flexible entry to the Imperial Lights garden on any opening day of the season, entered at Meidlinger Tor. Allow 60 to 90 minutes."
+        },
+        {
+          "icon": "🎻",
+          "label": "Concert at 20:30",
+          "detail": "A classical concert with two opera singers in the Orangery Schönbrunn, doors from 20:00, ending around 22:15."
+        },
+        {
+          "icon": "🥂",
+          "label": "Sparkling wine",
+          "detail": "Categories A and VIP include a glass of sparkling wine; VIP adds priority entry, a welcome drink, a programme and free cloakroom."
+        },
+        {
+          "icon": "📅",
+          "label": "6 Nov to 6 Jan",
+          "detail": "The garden is open daily from 6 November 2026 to 6 January 2027, except 24 December."
+        },
+        {
+          "icon": "🎟️",
+          "label": "Pick up from 16:15",
+          "detail": "Collect tickets at the Orangery box office from 16:15."
+        },
+        {
+          "icon": "↩️",
+          "label": "Free cancellation",
+          "detail": "Cancel up to 24 hours ahead for a full refund."
+        }
+      ],
+      "pick": "You want a dressed-up evening at Schönbrunn after a day at the zoo and the Palm House, and like opera and Strauss.",
+      "skip": "You are travelling with young children; the concert ends after 22:00.",
+      "why": "<p>The light trail and a concert in the Orangery are a natural end to a Schönbrunn day in Advent: you are already in the park when the zoo and the Palm House close. The higher categories add sparkling wine.</p>",
+      "questions": [
+        {
+          "q": "Where is the concert?",
+          "a": "In the Orangery Schönbrunn, Schönbrunner Schloßstraße 47, or on some dates in the palace."
+        },
+        {
+          "q": "When can I visit the light garden?",
+          "a": "Any opening day of the season; the booking date is the concert date."
+        },
+        {
+          "q": "Is a drink included?",
+          "a": "In categories A and VIP, a glass of sparkling wine."
+        },
+        {
+          "q": "What time does it end?",
+          "a": "Around 22:15."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "Yes, free up to 24 hours before."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "vienna-city-card",
+      "title": "Vienna City Card: Public Transport + Discounts",
+      "kicker": "Best on a budget",
+      "operator": "Vienna City Card",
+      "summary": "Unlimited U4 rides to Schönbrunn plus a cheaper zoo ticket, from €19",
+      "scores": {
+        "value": 7,
+        "sights": 4,
+        "ease": 6,
+        "winter": 7,
+        "ratings": 8
+      },
+      "photos": [
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/vienna-sightseeing-bus-ringstrasse-opera.webp",
+          "alt": "Sightseeing bus on the Ringstrasse by the Opera",
+          "own": false
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-flowerbeds.webp",
+          "alt": "Flowerbeds in the Schönbrunn Palace gardens",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 19,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/vienna-city-card-public-transport-including-200-discounts-t695898/"
+      },
+      "ratings": [
+        {
+          "site": "GetYourGuide",
+          "score": 4.4,
+          "count": 1602,
+          "url": "https://www.getyourguide.com/vienna-l7/vienna-city-card-public-transport-including-200-discounts-t695898/"
+        }
+      ],
+      "pills": [
+        {
+          "icon": "🚇",
+          "label": "Unlimited transport",
+          "detail": "Free rides on Vienna public transport, including the U4 to Hietzing and Schönbrunn."
+        },
+        {
+          "icon": "🐼",
+          "label": "Zoo for €25",
+          "detail": "City Card holders pay €25 for the zoo day ticket instead of €30, at the zoo ticket office."
+        },
+        {
+          "icon": "🌴",
+          "label": "Palm House discount",
+          "detail": "About €1 off the €9 Palm House ticket."
+        },
+        {
+          "icon": "🚂",
+          "label": "20% off the train",
+          "detail": "20% off the Schönbrunn Christmas Express when you buy on site."
+        },
+        {
+          "icon": "🧒",
+          "label": "1 child rides free",
+          "detail": "One child under 15 travels free with each card."
+        },
+        {
+          "icon": "📅",
+          "label": "1 to 7 days",
+          "detail": "Choose 24 hours, 48 hours, 72 hours or 7 days."
+        },
+        {
+          "icon": "🎫",
+          "label": "Voucher to redeem",
+          "detail": "You get a voucher code to redeem on the official site as an app or print ticket. Non-refundable."
+        }
+      ],
+      "pick": "You are staying 2 or more days, will ride the U-Bahn anyway and want a few euros off the zoo, the Palm House and the train.",
+      "skip": "You need free cancellation; this one is non-refundable.",
+      "why": "<p>It is a transport ticket first: the zoo and Palm House savings are small (€5 and about €1), but if you need a transit pass anyway, they come on top for free.</p>",
+      "questions": [
+        {
+          "q": "Does it include zoo entry?",
+          "a": "No, it gives a discount: €25 instead of €30 for adults."
+        },
+        {
+          "q": "Which line goes to Schönbrunn?",
+          "a": "The U4: Schönbrunn station for the palace, Hietzing for the Palm House and the zoo."
+        },
+        {
+          "q": "Can kids ride free?",
+          "a": "One child under 15 per card."
+        },
+        {
+          "q": "Can I cancel?",
+          "a": "No, it is non-refundable."
+        },
+        {
+          "q": "Is it the same as the Vienna PASS?",
+          "a": "No. The City Card is transport plus discounts; the Vienna PASS includes entries."
+        }
+      ],
+      "tested": false
+    },
+    {
+      "id": "zoo-ticket",
+      "title": "Schönbrunn Zoo Skip-the-Line Admission Ticket",
+      "kicker": "Zoo ticket booked ahead",
+      "operator": "Tiergarten Schönbrunn",
+      "summary": "Prepaid skip-the-line zoo entry, booked before the trip",
+      "scores": {
+        "value": 4,
+        "sights": 6,
+        "ease": 8,
+        "winter": 6,
+        "ratings": 3
+      },
+      "photos": [
+        {
+          "src": "/images/schonbrunn-zoo-palm-house/palm-house-schonbrunn-exterior-winter.webp",
+          "alt": "The Great Palm House at Schönbrunn, next to the zoo",
+          "own": true
+        },
+        {
+          "src": "/images/best-hop-on-hop-off-bus-vienna/schonbrunn-gardens-fountain.webp",
+          "alt": "Schönbrunn Palace gardens near the zoo",
+          "own": false
+        }
+      ],
+      "price": {
+        "from": 30,
+        "currency": "EUR",
+        "unit": "adult"
+      },
+      "book": {
+        "url": "https://www.getyourguide.com/vienna-l7/schonbrunn-zoo-tickets-vienna-t7525/"
+      },
+      "ratings": [],
+      "pills": [
+        {
+          "icon": "🐼",
+          "label": "Zoo entry",
+          "detail": "Skip-the-line admission to Schönbrunn Zoo: around 500 species on 17 hectares, including the giant pandas, the Polarium and the Tyrolean farm."
+        },
+        {
+          "icon": "🐼",
+          "label": "Giant pandas",
+          "detail": "Lan Yun and He Feng, who arrived in April 2025, are in the renovated panda house next to the Emperor's Pavilion."
+        },
+        {
+          "icon": "🕘",
+          "label": "9:00 to 16:30 in winter",
+          "detail": "From October to January the zoo opens 9:00 to 16:30, with last entry at 16:00. From April to September it stays open until 18:30."
+        },
+        {
+          "icon": "🚇",
+          "label": "U4 Hietzing",
+          "detail": "The main entrance at Hietzinger Tor is a short walk from Hietzing station, past the Palm House and the Desert House."
+        },
+        {
+          "icon": "🧒",
+          "label": "Under 6 free",
+          "detail": "Children under 6 enter free; ages 6 to 18 pay the child rate, with photo ID."
+        },
+        {
+          "icon": "🏜️",
+          "label": "Desert House extra",
+          "detail": "The Desert House next to the Palm House belongs to the zoo but needs its own ticket (€9), or the €33.50 zoo and Desert House combination at the gate."
+        }
+      ],
+      "pick": "You want the zoo paid and settled before the trip, with the option to cancel if the weather turns.",
+      "skip": "You are fine buying at the gate, or you want the Palm House too: the zoo, Palm House and Desert House combined ticket is €38.",
+      "why": "<p>The zoo-only ticket, paid before you travel so you walk straight in. If you also want the Palm House, the €38 combined ticket at the gate or the <a href=\"#vienna-pass\">Vienna PASS</a> is the better deal.</p>",
+      "questions": [
+        {
+          "q": "How much is it?",
+          "a": "The adult day ticket is €30 at the gate; check the live price for your date."
+        },
+        {
+          "q": "Does it include the Palm House?",
+          "a": "No, zoo only."
+        },
+        {
+          "q": "Are there long queues at the zoo?",
+          "a": "Rarely outside summer weekends and holidays."
+        },
+        {
+          "q": "Which entrance should I use?",
+          "a": "The main entrance at Hietzinger Tor is closest to the Palm House and the U4 at Hietzing."
+        },
+        {
+          "q": "Are children free?",
+          "a": "Under 6 go free; ages 6 to 18 pay the child rate."
+        }
+      ],
+      "tested": false
+    }
+  ]
+}

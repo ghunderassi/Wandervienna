@@ -10,6 +10,9 @@ heroAlt: Crowds and the giant Christmas tree at the Rathausplatz Christmas marke
 author: Balázs Sipos
 cards: vienna-christmas-markets
 related:
+  - title: 'Schönbrunn Zoo & Palm House: Tickets and Prices'
+    href: /schonbrunn-zoo-palm-house
+    image: /images/schonbrunn-zoo-palm-house/palm-house-schonbrunn-exterior-winter.webp
   - title: Best Hop-On Hop-Off Bus in Vienna
     href: /best-hop-on-hop-off-bus-vienna
     image: /images/best-hop-on-hop-off-bus-vienna/big-bus-upper-deck-glass-roof-riesenrad.webp
@@ -89,7 +92,7 @@ The Wiener Christkindlmarkt on Rathausplatz is the one most people picture: a gi
 ## Which market should you visit?
 
 - **Only one evening:** Rathausplatz for the size and the lights, then walk about 15 minutes to Spittelberg for the craft stalls.
-- **The prettiest setting:** Schönbrunn, with the palace behind the stalls and an ice rink in the courtyard. The [market and concert ticket](#schonbrunn-concert) adds a mug, a drink and a dish.
+- **The prettiest setting:** Schönbrunn, with the palace behind the stalls and an ice rink in the courtyard. Come early and warm up in the [Palm House or the zoo](/schonbrunn-zoo-palm-house) first; both are a short walk through the park. The [market and concert ticket](#schonbrunn-concert) adds a mug, a drink and a dish.
 - **Handmade gifts:** Spittelberg, with 122 stalls in narrow Biedermeier lanes, the most of any market. Weekday stalls open at 14:00.
 - **With kids:** Rathausplatz, with a two-tier carousel, an ice rink and play stations in the Rathauspark. Schönbrunn has an ice rink and carousel too.
 - **Cheap punch and fewer tourists:** Türkenschanzpark (€4 punch, €2 deposit) or Am Hof (from €4).
